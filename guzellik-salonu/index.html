@@ -179,7 +179,7 @@ a{color:var(--erik)}
 .puan b{font:600 2rem var(--bodoni);margin-right:6px}
 .pasif{color:var(--ikincil)}
 
-/* sorular: randevu evresine göre, hepsi açık */
+/* sorular: randevu evresine göre, akordeon (Mahir 4086) */
 .evre dt,.evre dd,.evre h3{overflow-wrap:anywhere}
 .evre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:40px}
 .evre h3{font-size:1.65rem;padding-bottom:12px;border-bottom:2px solid var(--erik)}
@@ -269,6 +269,7 @@ footer .alt-ad{margin:0}
   .portre .ayna{border-radius:100px 100px 8px 8px}
   .giris h1{font-size:2.1rem;hyphens:auto}
 }
+.evre details{border-bottom:1px solid currentColor}.evre summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;font-weight:600;padding:10px 0}.evre summary::-webkit-details-marker{display:none}.evre summary::after{content:"";flex:none;width:11px;height:11px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg);margin:0 6px 6px 0;transition:transform .2s}.evre details[open] summary::after{transform:rotate(-135deg);margin:6px 6px 0 0}.evre details p{margin:0 0 14px;color:var(--ikincil)}
 </style>
 </head>
 <body>
@@ -356,18 +357,18 @@ footer .alt-ad{margin:0}
     <h2>Randevudan önce, sırasında, sonra</h2>
     <p style="margin:14px 0 0;color:var(--ikincil)">Burada olmayanı <a href="https://wa.me/?text=Merhaba%2C%20bir%20sorum%20var%3A">WhatsApp'tan</a> sorun.</p>
     <div class="evre">
-      <div><h3>Randevudan önce</h3><dl>
-        <dt>Kimlere uygun değil?</dt><dd>Hamilelik, aktif cilt enfeksiyonu, yeni güneş yanığı ya da yakın zamanda yapılmış bir cilt işlemi varsa randevudan önce yazın. Uygun değilse işlem yapılmaz, başka zamana alınır. İlk gelişte kısa bir ön görüşme yaparız. Kirpik liftingde göz enfeksiyonu, ağdada varis ya da yeni lazer/peeling, kalıcı ojede tırnak mantarı varsa da önce yazın.</dd>
-        <dt>Randevumu iptal edebilir miyim?</dt><dd>Randevudan 3 saat önceye kadar <a href="https://wa.me/?text=Merhaba%2C%20bir%20sorum%20var%3A">WhatsApp'tan</a> yazmanız yeterli, ücret alınmaz.</dd>
-      </dl></div>
-      <div><h3>Randevuda</h3><dl>
-        <dt>İlk cilt bakımında ne oluyor?</dt><dd>İlk 10 dakika cildinize bakıp ne kullandığınızı konuşuruz, sonra bakım başlar. Toplam 60-75 dakika sürer.</dd>
-        <dt>Malzemeler tek kullanımlık mı?</dt><dd>Ağda spatulası, eldiven ve manikür törpüsü tek kullanımlıktır; metal aletler her müşteriden sonra temizlenip dezenfekte edilir.</dd>
-      </dl></div>
-      <div><h3>Randevudan sonra</h3><dl>
-        <dt>Nasıl ödeme yapabilirim?</dt><dd>Nakit, kart ya da havale. Ödeme işlem bitince alınır.</dd>
-        <dt>İade var mı?</dt><dd>Tek seanslık çalışırız, paket satmayız. Ödeme işlemden sonra alınır; işlem yapılmadıysa ücret alınmaz. Sonuçtan memnun kalmazsanız 3 gün içinde yazın, ücretsiz rötuş yaparız (örnek koşul).</dd>
-      </dl></div>
+      <div><h3>Randevudan önce</h3><div class="sss">
+        <details><summary>Kimlere uygun değil?</summary><p>Hamilelik, aktif cilt enfeksiyonu, yeni güneş yanığı ya da yakın zamanda yapılmış bir cilt işlemi varsa randevudan önce yazın. Uygun değilse işlem yapılmaz, başka zamana alınır. İlk gelişte kısa bir ön görüşme yaparız. Kirpik liftingde göz enfeksiyonu, ağdada varis ya da yeni lazer/peeling, kalıcı ojede tırnak mantarı varsa da önce yazın.</p></details>
+        <details><summary>Randevumu iptal edebilir miyim?</summary><p>Randevudan 3 saat önceye kadar <a href="https://wa.me/?text=Merhaba%2C%20bir%20sorum%20var%3A">WhatsApp'tan</a> yazmanız yeterli, ücret alınmaz.</p></details>
+      </div></div>
+      <div><h3>Randevuda</h3><div class="sss">
+        <details><summary>İlk cilt bakımında ne oluyor?</summary><p>İlk 10 dakika cildinize bakıp ne kullandığınızı konuşuruz, sonra bakım başlar. Toplam 60-75 dakika sürer.</p></details>
+        <details><summary>Malzemeler tek kullanımlık mı?</summary><p>Ağda spatulası, eldiven ve manikür törpüsü tek kullanımlıktır; metal aletler her müşteriden sonra temizlenip dezenfekte edilir.</p></details>
+      </div></div>
+      <div><h3>Randevudan sonra</h3><div class="sss">
+        <details><summary>Nasıl ödeme yapabilirim?</summary><p>Nakit, kart ya da havale. Ödeme işlem bitince alınır.</p></details>
+        <details><summary>İade var mı?</summary><p>Tek seanslık çalışırız, paket satmayız. Ödeme işlemden sonra alınır; işlem yapılmadıysa ücret alınmaz. Sonuçtan memnun kalmazsanız 3 gün içinde yazın, ücretsiz rötuş yaparız (örnek koşul).</p></details>
+      </div></div>
     </div>
   </div>
 </section>
