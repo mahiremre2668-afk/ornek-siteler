@@ -361,6 +361,9 @@ footer{margin-top:104px;background:var(--beyaz);border-top:2px solid var(--antra
 @media (max-width:360px){.lejant li,.pafta-notlar *,.foy *,.olcu span{min-width:0;overflow-wrap:anywhere}.olcu span{white-space:normal}.kutular{grid-template-columns:minmax(0,1fr)}.foy-bas{display:block}}
 .pafta-notlar details{min-width:0}.pafta-notlar summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}.pafta-notlar summary::-webkit-details-marker{display:none}.pafta-notlar summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg);margin:0 6px 6px 0;transition:transform .2s}.pafta-notlar details[open] summary::after{transform:rotate(-135deg);margin:6px 6px 0 0}.pafta-notlar summary h3{margin-top:0}.pafta-notlar details p{margin-top:10px}
 
+.kesit-cubuk{position:absolute;left:12px;right:12px;bottom:10px;z-index:4;display:flex;align-items:center;gap:8px;padding:4px 10px;background:rgba(20,22,26,.82);color:#fff;font:700 15px var(--bas);border-radius:4px}.kesit .kesit-cubuk input{position:static;inset:auto;flex:1;width:auto;height:36px;min-height:36px;opacity:1;pointer-events:auto;accent-color:#e85d1a;cursor:pointer;margin:0}
+.alt-eylem{display:none}@media (max-width:760px){.alt-eylem{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fbfaf7;border-top:2px solid #1d2026}.alt-eylem a{display:flex;align-items:center;justify-content:center;min-height:52px;font:800 1.1rem var(--bas);text-decoration:none;border:2px solid #1d2026;color:#1d2026;background:#fff}.alt-eylem a.wa{background:var(--turuncu);border-color:var(--turuncu);color:#fff}body{padding-bottom:80px}.ornek-kose{bottom:84px!important}}
+.kesit-hat b:last-child{display:none}
 </style>
 </head>
 <body>
@@ -735,6 +738,13 @@ window.addEventListener('load',function(){
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('h-gorundu');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
 document.querySelectorAll('[data-belir]').forEach(function(el){io.observe(el)});
 var emn=0;addEventListener('scroll',function(){clearTimeout(emn);emn=setTimeout(function(){document.querySelectorAll('[data-belir]:not(.h-gorundu)').forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('h-gorundu')})},250)},{passive:true})})();
+</script>
+<nav class="alt-eylem" aria-label="Hızlı iletişim"><a href="tel:+902160000000">Ara</a><a class="wa" href="#kesif">WhatsApp</a></nav>
+<script>
+document.querySelectorAll('.kesit').forEach(function(k){var ic=k.querySelector('input');if(!ic)return;var d=document.createElement('label');d.className='kesit-cubuk';d.innerHTML='<span>Önce</span><input type="range" min="0" max="100" aria-label="Kaydırın: önce ile sonra arası"><span>Sonra</span>';var r=d.querySelector('input');r.value=ic.value||50;k.appendChild(d);
+['pointerdown','touchstart','mousedown'].forEach(function(t){d.addEventListener(t,function(e){e.stopPropagation()})});
+r.addEventListener('input',function(){ic.value=r.value;ic.dispatchEvent(new Event('input',{bubbles:true}))});
+new MutationObserver(function(){if(document.activeElement!==r){var v=parseInt(k.style.getPropertyValue('--x'));if(!isNaN(v))r.value=v}}).observe(k,{attributes:true,attributeFilter:['style']})});
 </script>
 <p class="ornek-kose" style="position:fixed;right:8px;bottom:8px;z-index:9999;margin:0;padding:4px 10px;border-radius:6px;background:#111;color:#fff;font:600 13px/1.4 system-ui,-apple-system,sans-serif;pointer-events:none;opacity:.92;border:1px solid rgba(255,255,255,.7)">Bu bir örnek sitedir</p>
 </body>
