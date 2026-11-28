@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#23262B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Schibsted+Grotesk:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Schibsted+Grotesk:wght@500;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"GeneralContractor","@id":"https://kalfayapi.com/#isletme","name":"Kalfa Yapı Tadilat","description":"Mutfak, banyo ve komple daire tadilatı. Ücretsiz keşif, yazılı teklif ve sözleşme.","image":"https://kalfayapi.com/img/tad-sonra.jpg","url":"https://kalfayapi.com/","telephone":"+90-216-000-0000","address":{"@type":"PostalAddress","streetAddress":"Örnek Sokak No: 3","addressLocality":"Ataşehir","addressRegion":"İstanbul","addressCountry":"TR"},"areaServed":["Ataşehir","Kadıköy","Ümraniye","Maltepe","Üsküdar"],
@@ -40,7 +40,7 @@
 .cubuk,.cetele td.sure,.talep-liste b,.gun-baslik{font-variant-numeric:lining-nums tabular-nums}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-body{margin:0;color:var(--metin);font:400 var(--govde)/1.6 Newsreader,Georgia,serif;
+body{margin:0;color:var(--metin);font:400 var(--govde)/1.6 "IBM Plex Sans",system-ui,sans-serif;
   background:var(--kagit) linear-gradient(var(--izgara) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,var(--izgara) 1px,transparent 1px) 0 0/24px 24px;background-color:var(--kagit)}
 ::selection{background:var(--turuncu);color:#fff}
 :focus-visible{outline:3px solid var(--turuncu);outline-offset:3px}
@@ -96,7 +96,7 @@ section[id],footer[id]{scroll-margin-top:72px}
 .gorunus .kesit{aspect-ratio:auto;flex:1;min-height:420px}
 .cizim-bas{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin-bottom:12px;font:700 1.125rem var(--bas)}
 .cizim-bas span:first-child{border-bottom:2px solid var(--antrasit);padding-bottom:2px}
-.cizim-bas span:nth-child(2){font:italic 400 1.125rem Newsreader,serif;color:var(--ikincil)}
+.cizim-bas span:nth-child(2){font:400 1.125rem "IBM Plex Sans",system-ui,sans-serif;color:var(--ikincil)}
 .h-var [data-belir="maske"]{clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.7,0,.2,1)}
 .h-var [data-belir="maske"]:not(.h-gorundu){clip-path:inset(0 0 100% 0)}
 .kesit{position:relative;aspect-ratio:3/2;overflow:hidden;--x:50%;touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
@@ -144,7 +144,7 @@ section[id],footer[id]{scroll-margin-top:72px}
 
 /* keşif föyü */
 .foy-bas{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 24px;border-bottom:2px solid var(--antrasit);font:800 1.4rem var(--bas)}
-.foy-bas small{font:400 1.125rem Newsreader,serif;color:var(--ikincil);align-self:center}
+.foy-bas small{font:400 1.125rem "IBM Plex Sans",system-ui,sans-serif;color:var(--ikincil);align-self:center}
 .kutular{position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,100%),1fr));gap:0;border-top:1px solid var(--cizgi);border-left:1px solid var(--cizgi)}
 .kutular input{position:absolute;width:1px;height:1px;margin:-1px;opacity:0;clip-path:inset(50%);pointer-events:none}
 .kutular label{position:relative;display:flex;align-items:center;min-height:56px;padding:6px 12px 6px 48px;border-right:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);cursor:pointer;font:500 1.125rem/1.25 var(--bas);background:var(--beyaz)}
@@ -171,7 +171,7 @@ section[id],footer[id]{scroll-margin-top:72px}
 .adim-cetvel button{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;align-items:center;width:100%;min-height:68px;padding:8px 12px 16px;border:0;background:var(--beyaz) repeating-linear-gradient(90deg,var(--antrasit) 0 1.5px,transparent 1.5px 12px) 0 100%/100% 6px no-repeat;color:var(--metin);text-align:left;cursor:pointer;font:700 1.125rem/1.2 var(--bas)}
 .adim-cetvel .no{grid-row:1/3;width:2.1em;height:2.1em;display:grid;place-items:center;border:2px solid currentColor;font-weight:900}
 .adim-cetvel .ad{min-width:0;overflow-wrap:normal;word-break:normal}
-.adim-cetvel .durum{font:italic 400 1.125rem/1.2 Newsreader,serif;color:var(--ikincil)}
+.adim-cetvel .durum{font:400 1.125rem/1.2 "IBM Plex Sans",system-ui,sans-serif;color:var(--ikincil)}
 .adim-cetvel button:hover{background-color:var(--siva)}
 .adim-cetvel li.su button{background-color:var(--antrasit);color:#fff;background-image:repeating-linear-gradient(90deg,#fff 0 1.5px,transparent 1.5px 12px)}
 .adim-cetvel li.su .durum{color:#fff}
@@ -189,7 +189,7 @@ section[id],footer[id]{scroll-margin-top:72px}
 .bekle[hidden],.adim[hidden],.diger-alan[hidden]{display:none}
 .diger-alan{margin:14px 0 0;display:flex;flex-direction:column;gap:6px;max-width:440px}
 .diger-alan label{font:700 1.125rem var(--bas)}
-.diger-alan small{font:400 1.125rem Newsreader,serif;color:var(--ikincil)}
+.diger-alan small{font:400 1.125rem "IBM Plex Sans",system-ui,sans-serif;color:var(--ikincil)}
 .diger-alan input{min-height:52px;font:500 1.125rem var(--bas);border:2px solid var(--antrasit);border-radius:0;padding:0 12px;background:var(--beyaz);color:var(--metin)}
 .bekle.vurgu{border-style:solid;background:var(--turuncu-acik);font-weight:700}
 .semt-bas{margin:18px 0 10px;font:700 1.15rem var(--bas)}
@@ -359,6 +359,8 @@ footer{margin-top:104px;background:var(--beyaz);border-top:2px solid var(--antra
 .cetele{table-layout:fixed}.cetele th,.cetele td{overflow-wrap:anywhere}.cetele td.sure{white-space:normal}
 .cetele thead th:last-child,.cetele td.sure{width:6.5em}.revizyon .cetele thead th:last-child{width:9em}
 @media (max-width:360px){.lejant li,.pafta-notlar *,.foy *,.olcu span{min-width:0;overflow-wrap:anywhere}.olcu span{white-space:normal}.kutular{grid-template-columns:minmax(0,1fr)}.foy-bas{display:block}}
+.pafta-notlar details{min-width:0}.pafta-notlar summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}.pafta-notlar summary::-webkit-details-marker{display:none}.pafta-notlar summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg);margin:0 6px 6px 0;transition:transform .2s}.pafta-notlar details[open] summary::after{transform:rotate(-135deg);margin:6px 6px 0 0}.pafta-notlar summary h3{margin-top:0}.pafta-notlar details p{margin-top:10px}
+
 </style>
 </head>
 <body>
@@ -596,16 +598,16 @@ footer{margin-top:104px;background:var(--beyaz);border-top:2px solid var(--antra
 
 <section class="bol" id="sss">
   <div class="kap">
-    <div class="bol-bas"><h2>Akla gelen detaylar</h2><p>Paftanın notları gibi: hepsi açık, sırayla okunur.</p></div>
+    <div class="bol-bas"><h2>Akla gelen detaylar</h2><p>Soruya dokunun, cevabı açılır.</p></div>
     <ol class="pafta-notlar" data-iddia-ok>
-      <li><h3>Keşif ücretli mi?</h3><p>Hayır. Ataşehir, Kadıköy, Ümraniye, Maltepe ve Üsküdar'da keşif ücretsizdir; ölçü alınır, ardından yazılı teklif gelir.</p></li>
-      <li><h3>Banyo tadilatı kaç gün sürer?</h3><p>Standart bir banyo 8-10 iş gününde biter. Teslim günü teklifte yazılıdır.</p></li>
-      <li><h3>Malzemeyi kim alıyor?</h3><p>İki seçenek var: malzemeyi biz alırız ve faturasını veririz, ya da siz seçersiniz, biz yalnız işçilik alırız.</p></li>
-      <li><h3>Sözleşme yapıyor musunuz?</h3><p>Evet. İşe başlamadan kapsam, malzeme, ödeme planı ve teslim tarihi yazılı sözleşmeye geçer. İş sırasında teklifte olmayan bir şey çıkarsa önce size yazılı sorulur; onayınız olmadan yapılmaz.</p></li>
-      <li><h3>Evime zarar gelirse? Moloz ve temizlik kimde?</h3><p>Moloz torbalanıp apartmandan bizim tarafımızdan çıkarılır. Kapı, zemin ve ortak alanlar işe başlamadan korunur; iş bitince kaba temizlik yapılır. Söküm ve gürültülü işlerden önce apartman yönetimine biz haber veririz. İşten kaynaklı bir hasar olursa yazılı olarak tespit edilip bizim tarafımızdan giderilir.</p></li>
-      <li><h3>Neleri yapmıyoruz?</h3><p>Doğalgaz tesisatını yetkili gaz firması yapar, biz yapmayız. Taşıyıcı duvar, cephe ya da ruhsat gerektiren işlere girmeyiz.</p></li>
-      <li><h3>Garanti veriyor musunuz?</h3><p>Su yalıtımı ve tesisat işçiliği için garanti kapsamı ve süresi teklifte ve sözleşmede yazılı verilir.</p></li>
-      <li><h3>Ödeme nasıl?</h3><p>Başta malzeme payı, iş ortasında bir ara ödeme, kalan teslimde. Oranlar teklifte yazılıdır.</p></li>
+      <li><details><summary><h3>Keşif ücretli mi?</h3></summary><p>Hayır. Ataşehir, Kadıköy, Ümraniye, Maltepe ve Üsküdar'da keşif ücretsizdir; ölçü alınır, ardından yazılı teklif gelir.</p></details></li>
+      <li><details><summary><h3>Banyo tadilatı kaç gün sürer?</h3></summary><p>Standart bir banyo 8-10 iş gününde biter. Teslim günü teklifte yazılıdır.</p></details></li>
+      <li><details><summary><h3>Malzemeyi kim alıyor?</h3></summary><p>İki seçenek var: malzemeyi biz alırız ve faturasını veririz, ya da siz seçersiniz, biz yalnız işçilik alırız.</p></details></li>
+      <li><details><summary><h3>Sözleşme yapıyor musunuz?</h3></summary><p>Evet. İşe başlamadan kapsam, malzeme, ödeme planı ve teslim tarihi yazılı sözleşmeye geçer. İş sırasında teklifte olmayan bir şey çıkarsa önce size yazılı sorulur; onayınız olmadan yapılmaz.</p></details></li>
+      <li><details><summary><h3>Evime zarar gelirse? Moloz ve temizlik kimde?</h3></summary><p>Moloz torbalanıp apartmandan bizim tarafımızdan çıkarılır. Kapı, zemin ve ortak alanlar işe başlamadan korunur; iş bitince kaba temizlik yapılır. Söküm ve gürültülü işlerden önce apartman yönetimine biz haber veririz. İşten kaynaklı bir hasar olursa yazılı olarak tespit edilip bizim tarafımızdan giderilir.</p></details></li>
+      <li><details><summary><h3>Neleri yapmıyoruz?</h3></summary><p>Doğalgaz tesisatını yetkili gaz firması yapar, biz yapmayız. Taşıyıcı duvar, cephe ya da ruhsat gerektiren işlere girmeyiz.</p></details></li>
+      <li><details><summary><h3>Garanti veriyor musunuz?</h3></summary><p>Su yalıtımı ve tesisat işçiliği için garanti kapsamı ve süresi teklifte ve sözleşmede yazılı verilir.</p></details></li>
+      <li><details><summary><h3>Ödeme nasıl?</h3></summary><p>Başta malzeme payı, iş ortasında bir ara ödeme, kalan teslimde. Oranlar teklifte yazılıdır.</p></details></li>
     </ol>
   </div>
 </section>
