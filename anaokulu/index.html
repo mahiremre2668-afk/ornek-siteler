@@ -276,11 +276,14 @@ p{margin:0 0 14px;text-wrap:pretty}
 
 /* uyum */
 .uyum{display:grid;gap:18px}
-.olcek{display:none}
+.uyum-not{margin:0;font-weight:700;color:var(--murekkep-2);font-size:16px}
+.olcek-k{position:relative;height:24px;margin-top:4px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--murekkep-2)}
+.olcek-k span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.olcek-k span:before{content:"";position:absolute;left:50%;top:-4px;width:2px;height:4px;background:var(--murekkep-2)}
 .uyum-satir{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:16px;transition:transform .2s,border-color .2s}
 .uyum-satir .hafta{font-weight:800;color:var(--kiremit-yazi)}
 .uyum-satir h3{margin:2px 0 0}
-.serit{position:relative;height:44px;border:2px solid var(--murekkep-2);border-radius:10px;background:var(--krem);overflow:hidden}
+.serit{position:relative;height:44px;border:2px solid var(--murekkep-2);border-radius:10px;background:repeating-linear-gradient(135deg,var(--krem) 0 6px,#D3C5A8 6px 8px);overflow:hidden}
 .serit u{position:absolute;top:0;bottom:0;width:1px;background:var(--cizgi)}
 .serit i{position:absolute;top:0;bottom:0;background:var(--murdum);border-radius:7px;transform-origin:left;display:flex;align-items:center;justify-content:center}
 .serit-yazi{font-weight:800;font-variant-numeric:tabular-nums}
@@ -448,9 +451,6 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
   .giris-foto{align-self:end}
   .ziyaret-kutu{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
   .kart-yer{position:sticky;top:76px}
-  .olcek{display:grid;grid-template-columns:300px minmax(0,1fr) 300px;gap:24px;font-weight:700;color:var(--murekkep-2)}
-  .olcek div{position:relative;height:28px}
-  .olcek div span{position:absolute;top:0;transform:translateX(-50%)}
   .uyum-satir{grid-template-columns:300px minmax(0,1fr) 300px;gap:24px;align-items:center;padding:18px 22px}
   .mozaik{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"a a b" "a a c" "d e e";gap:20px}
   .mozaik .m-a{grid-area:a}.mozaik .m-b{grid-area:b}.mozaik .m-c{grid-area:c}.mozaik .m-d{grid-area:d}.bahce-defteri{grid-area:e}
@@ -588,7 +588,7 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
   <h2 id="s-uyum">İlk üç hafta: okula yavaş yavaş</h2>
   <p class="giris-yazi">Çocuk okula bir günde bırakılmaz. Okulda kaldığı süre her hafta biraz uzar. Ne zaman ayrılacağınıza öğretmenle birlikte karar verirsiniz.</p>
   <div class="uyum" id="uyum-liste">
-    <div class="olcek" aria-hidden="true"><span></span><div id="olcek"></div><span></span></div>
+    <p class="uyum-not"><b>Dolu kısım</b> çocuğun okulda olduğu saatler. <b>Çizgili kısım</b> evde geçen saatler.</p>
   </div>
 </section>
 
@@ -885,9 +885,9 @@ $('#kural').innerHTML=`<b>Aylık ücret</b> = yaş grubunun yarım gün ücreti,
 
 // uyum: şerit, açılış–kapanış ölçeğinde
 (function(){const a=dk(OKUL.acilis),z=dk(OKUL.kapanis),L=$('#uyum-liste');
- const yuz=t=>(t-a)/(z-a)*100,oc=[],cz=[];for(let h=Math.ceil(a/60)*60;h<=z;h+=60){cz.push(`<u style="left:${yuz(h)}%"></u>`);if((h/60)%2===0)oc.push(`<span style="left:${yuz(h)}%">${String(h/60).padStart(2,'0')}:00</span>`);}$('#olcek').innerHTML=oc.join('');
+ const yuz=t=>(t-a)/(z-a)*100,oc=[],cz=[];for(let h=Math.ceil(a/60)*60;h<=z;h+=60){cz.push(`<u style="left:${yuz(h)}%"></u>`);if([8,12,16].includes(h/60))oc.push(`<span style="left:${yuz(h)}%">${String(h/60).padStart(2,'0')}:00</span>`);}
  OKUL.uyum.forEach((u,i)=>{const b=dk(u.bas),e=dk(u.bit);const d=document.createElement('div');d.className='uyum-satir';
-  d.innerHTML=`<div><span class="hafta">${i+1}. hafta</span><h3>${u.ad}</h3></div><div><div class="serit" aria-hidden="true">${cz.join('')}<i style="left:${(b-a)/(z-a)*100}%;width:${(e-b)/(z-a)*100}%"></i></div><p class="serit-yazi" style="margin:6px 0 0">Okulda ${u.bas}–${u.bit}, ${sureYaz(e-b)}</p></div><dl><dt>Siz</dt><dd>${u.siz}</dd><dt>Öğretmen</dt><dd>${u.ogr}</dd></dl>`;
+  d.innerHTML=`<div><span class="hafta">${i+1}. hafta</span><h3>${u.ad}</h3></div><div><div class="serit" aria-hidden="true">${cz.join('')}<i style="left:${(b-a)/(z-a)*100}%;width:${(e-b)/(z-a)*100}%"></i></div><div class="olcek-k" aria-hidden="true">${oc.join('')}</div><p class="serit-yazi" style="margin:6px 0 0">Okulda ${u.bas}–${u.bit}, ${sureYaz(e-b)}</p></div><dl><dt>Siz</dt><dd>${u.siz}</dd><dt>Öğretmen</dt><dd>${u.ogr}</dd></dl>`;
   L.appendChild(d);});})();
 
 // bahçe defteri: bu ay işaretli
