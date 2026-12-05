@@ -9,7 +9,7 @@
 <meta property="og:title" content="Bakırköy LGS ve YKS hazırlık | Yay Payı Kurs Merkezi">
 <meta property="og:description" content="Sınıfta en fazla 8 öğrenci. Ücretsiz seviye tespitine iki dokunuşla yer ayırın.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://mahiremre2668-afk.github.io/ornek-siteler/sinav-kursu/img/kucuk-sinif.jpg">
+<meta property="og:image" content="https://mahiremre2668-afk.github.io/ornek-siteler/sinav-kursu/og.png">
 <meta name="theme-color" content="#F6F3EC">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231E1F22'/%3E%3Cpath d='M16 5 9 27M16 5l7 22' stroke='%23F6F3EC' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='6' r='2.6' fill='%23C42B2B'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -364,6 +364,90 @@ body.dugme-gorunur .cubuk{visibility:hidden}
   .blok{min-width:0}
   .gun.bos .bloklar::after{content:"Ders yok";color:var(--grafit);font-size:18px;padding:4px 2px;font-weight:500}
 }
+
+/* ===== SANAT YÖNETİMİ 2026-12-05: yayın evi / sınav kitapçığı dili; fotoğraf yok, tek kırmızı ===== */
+:root{--kagit:#F5F2EB;--beyaz:#FDFCF9;--kalem:#B0241D;--kalem-koyu:#8C1A14;--cizgi:#D4CDBE}
+body{background-image:none;background:var(--kagit)}
+h2{font-size:clamp(40px,10vw,72px);font-weight:900;font-stretch:72%;letter-spacing:-.005em;line-height:.98}
+.giris h1{font-size:clamp(48px,13.6vw,104px);line-height:.92;font-stretch:68%;letter-spacing:-.01em}
+.giris .alt{font-size:20px;margin-top:18px}
+.b{padding-top:112px}
+.giris-yazi{font-size:19px;line-height:1.6;font-weight:400}
+.ust{border-bottom:1px solid var(--cizgi)}
+.bolumler{border-bottom:1px solid var(--murekkep)}
+.bolumler a[aria-current="true"]{border-bottom-width:2px}
+.ornek{background:transparent;border:1px solid var(--cizgi);font-weight:500}
+/* bölüm numarası */
+main{counter-reset:bol}
+.b>h2::before,.ucret-bant h2::before,.etut-kutu h2::before{counter-increment:bol;content:counter(bol,decimal-leading-zero);display:block;font:600 18px/1 var(--govde);letter-spacing:.14em;color:var(--kalem);margin-bottom:16px;padding-top:14px;border-top:1px solid currentColor;width:56px}
+/* bilet: gölgesiz, ince */
+.bilet{border:1px solid var(--murekkep);border-radius:4px;box-shadow:0 24px 48px -32px rgba(30,31,34,.5);margin-right:0}
+.bilet-bas{border-bottom:1px solid var(--cizgi)}
+.damga{transform:none;border-width:1px;border-radius:999px;padding:6px 12px;letter-spacing:.12em;font-size:18px}
+.dugme{border-radius:4px}
+/* masa kompozisyonu */
+.masa{position:relative;margin:0;padding:8px 0 0}
+.masa svg{position:relative;display:block;width:100%;max-width:520px;margin:0 auto;height:auto}
+.masa-sayi{position:absolute;left:50%;top:50%;transform:translate(-50%,-58%);font:900 clamp(150px,44vw,260px)/1 var(--dar);font-stretch:62%;color:var(--murekkep);pointer-events:none}
+.masa .m-no{font:700 15px var(--govde);fill:var(--murekkep)}
+.masa .m-tahta{font:600 15px var(--govde);fill:var(--kalem);letter-spacing:.1em}
+.masa figcaption{text-align:center;font-size:18px;color:var(--grafit);max-width:36ch;margin:6px auto 0}
+.masa figcaption b{color:var(--murekkep)}
+/* etüt saat */
+.etut{display:grid;gap:0}
+.etut-saat{margin:0;background:var(--koyu);color:var(--kagit);border-radius:4px;padding:28px 22px 26px}
+.es-bas{margin:0;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9D4CA;font-size:18px}
+.es-sayi{margin:10px 0 18px;display:flex;align-items:center;gap:12px;font:900 clamp(56px,17vw,120px)/1 var(--dar);font-stretch:66%}
+.es-sayi i{font-style:normal;color:#E0897F;font-weight:600}
+.es-cetvel{position:relative;height:34px;border-top:2px solid var(--kagit);margin:0 22px 20px 0}
+.es-cetvel b{position:absolute;top:8px;transform:translateX(-50%);font:600 18px/1 var(--govde);white-space:nowrap}
+.es-cetvel b:first-child{transform:none}.es-cetvel b:last-child{transform:translateX(-100%)}
+.es-cetvel b::before{content:"";position:absolute;top:-14px;left:50%;height:10px;border-left:2px solid var(--kagit)}
+.es-cetvel b:first-child::before{left:0}.es-cetvel b:last-child::before{left:100%}
+.etut-saat figcaption{color:#E2DED6}
+.etut-kutu{margin:0;border:0;border-radius:0;background:transparent;padding:28px 0 0}
+/* kadro: monogram */
+.monogram{display:grid;place-items:center;aspect-ratio:1;width:100%;max-width:200px;border:1px solid var(--murekkep);border-radius:50%;font:900 clamp(44px,13vw,72px)/1 var(--dar);font-stretch:70%;letter-spacing:.02em;margin-bottom:10px;background:var(--beyaz)}
+.ogr:first-child .monogram{background:var(--kalem);color:#fff;border-color:var(--kalem)}
+.etiket-koc{border-width:1px;border-radius:999px;padding:3px 8px;font-size:15px}
+.koc-soz{border-left:2px solid var(--kalem)}
+.koc-soz p{font:800 clamp(28px,7vw,40px)/1.12 var(--dar);font-stretch:78%}
+.blok{border-width:1px;border-radius:3px}
+.yorum.buyuk{border-top:1px solid var(--murekkep);border-bottom:1px solid var(--cizgi)}
+.formul span{border-radius:4px;border-width:1px}
+.makbuz{border-radius:2px}
+.deneme-bant{border-top:1px solid var(--murekkep);border-bottom:1px solid var(--murekkep);background:var(--beyaz)}
+/* yer tutucu: ikincil */
+.yt{font-variant-numeric:tabular-nums;color:var(--grafit);white-space:nowrap}
+.yt i{font:500 15px/1 var(--govde);font-style:normal;margin-left:7px;padding:2px 7px;border:1px solid var(--cizgi);border-radius:999px;vertical-align:2px;color:var(--grafit)}
+@media (min-width:1000px){
+ .masa{padding-top:20px}
+ .etut{grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+ .etut-kutu{padding:0}
+ .pano{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+
+.ogr>.monogram{font:900 clamp(48px,14vw,68px)/1 var(--dar);font-stretch:70%;color:var(--murekkep);max-width:150px}
+.ogr:first-child>.monogram{color:#fff}
+.es-sayi{font-size:clamp(48px,12.5vw,112px);gap:8px}
+
+/* tur2 */
+body{background:#F7F6F2}
+.masa svg polygon:first-child{stroke-width:3}
+.masa .m-tahta{font-size:17px;font-weight:700}
+.ogr>.monogram{border-radius:2px;aspect-ratio:4/5;align-items:end;justify-items:start;padding:12px 14px;max-width:none;font-size:clamp(44px,12vw,64px);background:linear-gradient(var(--beyaz),var(--beyaz)) padding-box;border:1px solid var(--murekkep);position:relative}
+.ogr>.monogram::before{content:"";position:absolute;left:14px;right:14px;top:16px;border-top:2px solid var(--kalem)}
+.ogr:first-child>.monogram{background:var(--kalem)}
+.ogr:first-child>.monogram::before{border-color:#fff}
+
+/* tur3: kadro plaka listesi */
+.ogr>.monogram{display:none}
+.pano{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--murekkep)}
+.ogr{grid-template-columns:minmax(0,1fr);padding:16px 0;border-bottom:1px solid var(--cizgi);gap:2px}
+.ogr b{font-size:26px}
+@media (min-width:760px){.pano{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+@media (min-width:1000px){.pano{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pano .koc-nasil{padding:18px;margin-top:16px;border:1px solid var(--murekkep);border-radius:4px}
 </style>
 </head>
 <body>
@@ -432,14 +516,14 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 </form>
 
 <div class="foto">
-<figure class="foto-cerceve">
-<img src="img/kucuk-sinif.jpg" alt="Küçük derslik, sekizgen masa ve beyaz tahta (örnek görsel, yapay zekâ)" width="1216" height="832" fetchpriority="high">
-<span class="ornek">Örnek görsel</span>
-<div class="olcu" aria-hidden="true"><i></i><span>En fazla 8 öğrenci</span><i></i></div>
+<figure class="masa" aria-label="Sekizgen ders masası, çevresinde 8 sandalye: sınıfta en fazla 8 öğrenci">
+<div class="masa-sayi" aria-hidden="true">8</div>
+<svg viewBox="0 0 400 300" aria-hidden="true"><polygon points="285.0,179.1 235.2,220.2 164.8,220.2 115.0,179.1 115.0,120.9 164.8,79.8 235.2,79.8 285.0,120.9" fill="none" stroke="var(--murekkep)" stroke-width="1.5"/><polygon points="273.9,174.5 230.6,209.1 169.4,209.1 126.1,174.5 126.1,125.5 169.4,90.9 230.6,90.9 273.9,125.5" fill="none" stroke="var(--murekkep)" stroke-width=".8" opacity=".5"/><circle cx="249.0" cy="50.2" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="249.0" y="55.7" text-anchor="middle" class="m-no">1</text><circle cx="318.3" cy="108.7" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="318.3" y="114.2" text-anchor="middle" class="m-no">2</text><circle cx="318.3" cy="191.3" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="318.3" y="196.8" text-anchor="middle" class="m-no">3</text><circle cx="249.0" cy="249.8" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="249.0" y="255.3" text-anchor="middle" class="m-no">4</text><circle cx="151.0" cy="249.8" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="151.0" y="255.3" text-anchor="middle" class="m-no">5</text><circle cx="81.7" cy="191.3" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="81.7" y="196.8" text-anchor="middle" class="m-no">6</text><circle cx="81.7" cy="108.7" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="81.7" y="114.2" text-anchor="middle" class="m-no">7</text><circle cx="151.0" cy="50.2" r="13" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="1.5"/><text x="151.0" y="55.7" text-anchor="middle" class="m-no">8</text><line x1="140" y1="18" x2="260" y2="18" stroke="var(--kalem)" stroke-width="3"/><text x="200" y="12" text-anchor="middle" class="m-tahta">tahta</text></svg>
+<figcaption><b>Sınıfta en fazla 8 öğrenci.</b> Herkes tahtayı ve öğretmeni aynı masadan görür.</figcaption>
 </figure>
 </div>
 <ul class="guven">
-<li><svg class="ik" aria-hidden="true"><use href="#i-kalkan"/></svg><span>MEB izinli özel öğretim kursu<small>Kurum kodu 000000 (örnek), izin belgesi kurumda asılı.</small></span></li>
+<li><svg class="ik" aria-hidden="true"><use href="#i-kalkan"/></svg><span>MEB izinli özel öğretim kursu<small>İzin belgesi kurumda asılı. Kurum kodu <span class="yt">000000<i>örnek</i></span></small></span></li>
 <li><svg class="ik" aria-hidden="true"><use href="#i-saat"/></svg><span>2012'den beri Bakırköy'de<small>Hafta içi akşam ve hafta sonu sınıfları.</small></span></li>
 <li><svg class="ik" aria-hidden="true"><use href="#i-konum"/></svg><span>Marmaray'a 6 dakika yürüme<small>Fişekhane Caddesi, 2. kat.</small></span></li>
 </ul>
@@ -520,7 +604,12 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 </section>
 
 <section class="kap etut" aria-labelledby="s-etut">
-<figure style="margin:0;position:relative"><img src="img/etut.jpg" alt="Akşam etüt odası, ışıklı ahşap bölmeler, pencereden Marmara (örnek görsel, yapay zekâ)" width="1216" height="832" loading="lazy"><figcaption class="ornek" style="position:absolute;left:10px;top:10px">Örnek görsel</figcaption></figure>
+<figure class="etut-saat" aria-label="Etüt odası 16:30'dan 21:00'e kadar açık">
+<p class="es-bas">Etüt odası, hafta içi</p>
+<p class="es-sayi"><span>16:30</span><i aria-hidden="true">→</i><span>21:00</span></p>
+<div class="es-cetvel" aria-hidden="true"><b style="left:0">16:30</b><b style="left:33.3%">18:00</b><b style="left:66.6%">19:30</b><b style="left:100%">21:00</b></div>
+<figcaption>Ders bitince kapanmaz: iki branş öğretmeni nöbette.</figcaption>
+</figure>
 <div class="etut-kutu">
 <h2 id="s-etut">Ders bitince ne olur?</h2>
 <p>Etüt odası hafta içi 21:00'e kadar açık. Her akşam iki branş öğretmeni nöbette kalır, soru çözer; kaçırılan ders de nöbette telafi edilir.</p>
@@ -531,8 +620,8 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 <h2 id="s-ogr">On branş öğretmeni ve bir rehber öğretmen</h2>
 <p class="giris-yazi">Her ders kendi branş öğretmeninde; programda her dersin altında adı yazar. Koç görüşmelerini Nurten Hanım ile rehber öğretmen Gamze Hanım yapar.</p>
 <blockquote class="koc-soz"><p>"Denemeden sonraki 20 dakika, dersten daha çok iş görür. O masada öğrenci yanlışını kendi ağzıyla anlatır."</p><cite>Nurten Ekin, kimya öğretmeni ve koçluk sorumlusu</cite></blockquote>
-<ul class="pano"><li class="ogr"><img src="img/p-nurten.jpg" alt="Nurten Ekin, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Nurten Ekin <span class="etiket-koc">KOÇ</span></b><span>Kimya · 22 yıl</span><small class="gunler" data-ogr="Nurten Ekin"></small></li><li class="ogr"><img src="img/p-kerem.jpg" alt="Kerem Aydın, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Kerem Aydın</b><span>Matematik, LGS ve lise · 17 yıl</span><small class="gunler" data-ogr="Kerem Aydın"></small></li><li class="ogr"><img src="img/p-ozan.jpg" alt="Ozan Erdem, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Ozan Erdem</b><span>Matematik ve Geometri · 9 yıl</span><small class="gunler" data-ogr="Ozan Erdem"></small></li><li class="ogr"><img src="img/p-selin.jpg" alt="Selin Uçar, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Selin Uçar</b><span>Türkçe ve Edebiyat · 11 yıl</span><small class="gunler" data-ogr="Selin Uçar"></small></li><li class="ogr"><img src="img/p-elif.jpg" alt="Elif Karaca, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Elif Karaca</b><span>Fen ve Biyoloji · 13 yıl</span><small class="gunler" data-ogr="Elif Karaca"></small></li><li class="ogr"><img src="img/p-burak.jpg" alt="Burak Sezer, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Burak Sezer</b><span>Fizik · 8 yıl</span><small class="gunler" data-ogr="Burak Sezer"></small></li><li class="ogr"><img src="img/p-hakan.jpg" alt="Hakan Tuna, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Hakan Tuna</b><span>İnkılap Tarihi ve Tarih · 15 yıl</span><small class="gunler" data-ogr="Hakan Tuna"></small></li><li class="ogr"><img src="img/p-deniz.jpg" alt="Deniz Aktaş, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Deniz Aktaş</b><span>İngilizce · 10 yıl</span><small class="gunler" data-ogr="Deniz Aktaş"></small></li><li class="ogr"><img src="img/p-yusuf.jpg" alt="Yusuf Demir, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Yusuf Demir</b><span>Din Kültürü, yarı zamanlı · 12 yıl</span><small class="gunler" data-ogr="Yusuf Demir"></small></li><li class="ogr"><img src="img/p-ayla.jpg" alt="Ayla Şen, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Ayla Şen</b><span>Coğrafya, yarı zamanlı · 6 yıl</span><small class="gunler" data-ogr="Ayla Şen"></small></li><li class="ogr"><img src="img/p-gamze.jpg" alt="Gamze Ilgın, örnek portre (yapay zekâ)" width="512" height="640" loading="lazy"><b>Gamze Ilgın <span class="etiket-koc">KOÇ</span></b><span>Rehber öğretmen · 7 yıl</span><small class="gunler" data-ogr="Gamze Ilgın"></small></li><li class="ogr koc-nasil"><b>Koç görüşmesi nasıl geçer?</b><span>Haftada bir, 20 dakika, birebir. Son denemenin karnesi masada; öğrenci kaybettiği konuyu kendisi anlatır, koç o haftanın etüt planını yazar.</span></li></ul>
-<p class="pasif" style="margin-top:14px">Portreler örnek görseldir.</p>
+<ul class="pano"><li class="ogr"><span class="monogram" aria-hidden="true">NE</span><b>Nurten Ekin <span class="etiket-koc">KOÇ</span></b><span>Kimya · 22 yıl</span><small class="gunler" data-ogr="Nurten Ekin"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">KA</span><b>Kerem Aydın</b><span>Matematik, LGS ve lise · 17 yıl</span><small class="gunler" data-ogr="Kerem Aydın"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">OE</span><b>Ozan Erdem</b><span>Matematik ve Geometri · 9 yıl</span><small class="gunler" data-ogr="Ozan Erdem"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">SU</span><b>Selin Uçar</b><span>Türkçe ve Edebiyat · 11 yıl</span><small class="gunler" data-ogr="Selin Uçar"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">EK</span><b>Elif Karaca</b><span>Fen ve Biyoloji · 13 yıl</span><small class="gunler" data-ogr="Elif Karaca"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">BS</span><b>Burak Sezer</b><span>Fizik · 8 yıl</span><small class="gunler" data-ogr="Burak Sezer"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">HT</span><b>Hakan Tuna</b><span>İnkılap Tarihi ve Tarih · 15 yıl</span><small class="gunler" data-ogr="Hakan Tuna"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">DA</span><b>Deniz Aktaş</b><span>İngilizce · 10 yıl</span><small class="gunler" data-ogr="Deniz Aktaş"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">YD</span><b>Yusuf Demir</b><span>Din Kültürü, yarı zamanlı · 12 yıl</span><small class="gunler" data-ogr="Yusuf Demir"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">AŞ</span><b>Ayla Şen</b><span>Coğrafya, yarı zamanlı · 6 yıl</span><small class="gunler" data-ogr="Ayla Şen"></small></li><li class="ogr"><span class="monogram" aria-hidden="true">GI</span><b>Gamze Ilgın <span class="etiket-koc">KOÇ</span></b><span>Rehber öğretmen · 7 yıl</span><small class="gunler" data-ogr="Gamze Ilgın"></small></li><li class="ogr koc-nasil"><b>Koç görüşmesi nasıl geçer?</b><span>Haftada bir, 20 dakika, birebir. Son denemenin karnesi masada; öğrenci kaybettiği konuyu kendisi anlatır, koç o haftanın etüt planını yazar.</span></li></ul>
+
 </section>
 
 <section class="b kap" aria-labelledby="s-yorum">
@@ -620,8 +709,8 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 </ol>
 <dl>
 <dt>Adres</dt><dd>Zeytinlik Mah. Fişekhane Cad. No: 0 Kat: 2, Bakırköy / İstanbul. Bakırköy Marmaray durağından 6 dakika.</dd>
-<dt>Telefon</dt><dd>0212 000 00 00</dd>
-<dt>MEB izni</dt><dd>MEB Kurum Kodu: 000000, izin tarihi: 00.00.0000</dd>
+<dt>Telefon</dt><dd><span class="yt">0212 000 00 00<i>örnek</i></span></dd>
+<dt>MEB izni</dt><dd>MEB Kurum Kodu: <span class="yt">000000<i>örnek</i></span><br>İzin tarihi: <span class="yt">00.00.0000<i>örnek</i></span></dd>
 <dt>Pazartesi, Salı, Çarşamba, Perşembe, Cuma</dt><dd>10:00 – 21:00</dd>
 <dt>Cumartesi, Pazar</dt><dd>09:30 – 18:00</dd>
 </dl>
