@@ -588,7 +588,7 @@ function rotaCiz(){
   s+=`<rect x="${x-15}" y="${y-15}" width="30" height="30" fill="${sec?'#132B4F':'#fff'}" stroke="#132B4F" stroke-width="2"/>`+yazi(x,y+6,String(i+1),{a:'middle',w:700,f:sec?'#fff':'#132B4F'});});
  const kx=X(YURT.sahanlik[0]),ky=Y(YURT.sahanlik[1]);
  s+=`<rect id="sahanlik-halka" x="${kx-19}" y="${ky-19}" width="38" height="38" fill="none" stroke="#132B4F" stroke-width="2" style="transform-box:fill-box;transform-origin:center"/>`;
- s+=`<rect x="${kx-15}" y="${ky-15}" width="30" height="30" fill="#F5C518" stroke="#132B4F" stroke-width="3"/>`+yazi(kx,ky+6,"K",{a:'middle',w:800});
+ s+=`<rect x="${kx-15}" y="${ky-15}" width="30" height="30" fill="#F5C518" stroke="#132B4F" stroke-width="3"/>`+yazi(kx,ky+6,"S",{a:'middle',w:800});
  // plakalar kampüs işaretlerinin de üstüne binmesin: işaretler engel listesinde (rakip kıyası 12-05: telefonda "4" Sahanlık plakasının altında kalıyordu)
  const kut=[...YURT.kampus.map(k=>[k.x,k.y]),YURT.sahanlik].map(([x,y])=>({x:X(x)-21,y:Y(y)-21,w:42,h:42}));
  const carpar=(bx,by,w,h)=>kut.some(b=>bx<b.x+b.w&&bx+w>b.x&&by<b.y+b.h&&by+h>b.y);
