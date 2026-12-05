@@ -276,17 +276,23 @@ p{margin:0 0 14px;text-wrap:pretty}
 
 /* uyum */
 .uyum{display:grid;gap:18px}
-.uyum-not{margin:0;font-weight:700;color:var(--murekkep-2);font-size:16px}
-.olcek-k{position:relative;height:24px;margin-top:4px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--murekkep-2)}
+.uyum-not{margin:0;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--murekkep);font-size:18px}
+.uyum-not .an{display:inline-flex;align-items:center;gap:8px}
+.sw{display:inline-block;width:34px;height:20px;border:2px solid var(--murekkep-2);border-radius:6px}
+.sw-dolu{background:var(--murdum)}
+.sw-cizgi{background:repeating-linear-gradient(135deg,var(--krem) 0 4px,#B9A98A 4px 6px)}
+.olcek-k{position:relative;height:30px;margin-top:5px;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--murekkep-2)}
 .olcek-k span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
-.olcek-k span:before{content:"";position:absolute;left:50%;top:-4px;width:2px;height:4px;background:var(--murekkep-2)}
-.uyum-satir{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:var(--kagit);border:2px solid var(--cizgi);border-radius:18px;padding:16px;transition:transform .2s,border-color .2s}
+.olcek-k span:before{content:"";position:absolute;left:50%;top:-7px;width:3px;height:6px;margin-left:-1px;background:var(--murekkep)}
+.olcek-k span.bas{transform:none}.olcek-k span.bas:before{left:0;margin-left:0}
+.olcek-k span.son{transform:translateX(-100%)}.olcek-k span.son:before{left:auto;right:0;margin-left:0}
+.uyum-satir{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:var(--kagit);border:2px solid #CDBF9F;border-radius:18px;padding:16px;transition:transform .2s,border-color .2s}
 .uyum-satir .hafta{font-weight:800;color:var(--kiremit-yazi)}
 .uyum-satir h3{margin:2px 0 0}
-.serit{position:relative;height:44px;border:2px solid var(--murekkep-2);border-radius:10px;background:repeating-linear-gradient(135deg,var(--krem) 0 6px,#D3C5A8 6px 8px);overflow:hidden}
-.serit u{position:absolute;top:0;bottom:0;width:1px;background:var(--cizgi)}
+.serit{position:relative;height:44px;border:2px solid var(--murekkep-2);border-radius:10px;background:repeating-linear-gradient(135deg,var(--krem) 0 5px,#B9A98A 5px 7px);overflow:hidden}
+.serit u{display:none}
 .serit i{position:absolute;top:0;bottom:0;background:var(--murdum);border-radius:7px;transform-origin:left;display:flex;align-items:center;justify-content:center}
-.serit-yazi{font-weight:800;font-variant-numeric:tabular-nums}
+.serit-yazi{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
 .uyum-satir dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px}
 .uyum-satir dt{font-weight:800}.uyum-satir dd{margin:0;color:var(--murekkep-2);font-weight:500}
 
@@ -588,7 +594,7 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
   <h2 id="s-uyum">İlk üç hafta: okula yavaş yavaş</h2>
   <p class="giris-yazi">Çocuk okula bir günde bırakılmaz. Okulda kaldığı süre her hafta biraz uzar. Ne zaman ayrılacağınıza öğretmenle birlikte karar verirsiniz.</p>
   <div class="uyum" id="uyum-liste">
-    <p class="uyum-not"><b>Dolu kısım</b> çocuğun okulda olduğu saatler. <b>Çizgili kısım</b> evde geçen saatler.</p>
+    <p class="uyum-not"><span class="an"><i class="sw sw-dolu"></i><b>Dolu</b> okulda</span><span class="an"><i class="sw sw-cizgi"></i><b>Çizgili</b> evde</span></p>
   </div>
 </section>
 
@@ -884,8 +890,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-yas],[data
 $('#kural').innerHTML=`<b>Aylık ücret</b> = yaş grubunun yarım gün ücreti, tam günse <b>+ ${tl(U.tamFark)}</b>. Dönem ${U.donemAy} aydır (Eylül–Haziran). Peşin ödemede <b>%${U.pesinYuzde} indirim</b>; kredi kartına ${U.taksit} taksit. Dönem ortasında başlayan yalnız kalan ayları öder. ${(()=>{const e=Object.values(S).reduce((a,v)=>v.yarim>a.yarim?v:a);const d=Object.values(S).reduce((a,v)=>v.yarim<a.yarim?v:a);return e.yarim>d.yarim?`${e.ad} sınıfı ${e.mevcut} çocukla daha küçüktür; bu yüzden yarım günü ${tl(e.yarim-d.yarim)} fazladır.`:"";})()}`;
 
 // uyum: şerit, açılış–kapanış ölçeğinde
-(function(){const a=dk(OKUL.acilis),z=dk(OKUL.kapanis),L=$('#uyum-liste');
- const yuz=t=>(t-a)/(z-a)*100,oc=[],cz=[];for(let h=Math.ceil(a/60)*60;h<=z;h+=60){cz.push(`<u style="left:${yuz(h)}%"></u>`);if([8,12,16].includes(h/60))oc.push(`<span style="left:${yuz(h)}%">${String(h/60).padStart(2,'0')}:00</span>`);}
+(function(){const a=dk(OKUL.gunBas),z=dk('17:00'),L=$('#uyum-liste');
+ const yuz=t=>(t-a)/(z-a)*100,oc=[],cz=[];for(let h=Math.ceil(a/60)*60;h<=z;h+=60){cz.push(`<u style="left:${yuz(h)}%"></u>`);if(h/60===8)oc.push(`<span class="bas" style="left:0">08:00</span>`);if(h/60===12)oc.push(`<span style="left:${yuz(h)}%">12:00</span>`);}oc.push(`<span class="son" style="left:100%">17:00</span>`);
  OKUL.uyum.forEach((u,i)=>{const b=dk(u.bas),e=dk(u.bit);const d=document.createElement('div');d.className='uyum-satir';
   d.innerHTML=`<div><span class="hafta">${i+1}. hafta</span><h3>${u.ad}</h3></div><div><div class="serit" aria-hidden="true">${cz.join('')}<i style="left:${(b-a)/(z-a)*100}%;width:${(e-b)/(z-a)*100}%"></i></div><div class="olcek-k" aria-hidden="true">${oc.join('')}</div><p class="serit-yazi" style="margin:6px 0 0">Okulda ${u.bas}–${u.bit}, ${sureYaz(e-b)}</p></div><dl><dt>Siz</dt><dd>${u.siz}</dd><dt>Öğretmen</dt><dd>${u.ogr}</dd></dl>`;
   L.appendChild(d);});})();
