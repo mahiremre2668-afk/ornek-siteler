@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ornek-site" content="1">
+<title>Beşiktaş Yıldız Kız Öğrenci Yurdu, Odalar ve Ücretler | Sahanlık</title>
+<meta name="description" content="Beşiktaş Yıldız'da Gençlik ve Spor Bakanlığı izinli kız öğrenci yurdu. Okulunu seç, yürüme süresini gör. Oda tipini seç, kattaki yerini ve kalan ayların ücretini hesapla.">
+<meta property="og:title" content="Sahanlık Kız Öğrenci Yurdu, Beşiktaş Yıldız">
+<meta property="og:description" content="Okuluna kaç dakika, oda nasıl, ne kadar tutar: seç, hemen gör. Yerinde ya da görüntülü gezi.">
+<meta property="og:image" content="https://mahiremre2668-afk.github.io/ornek-siteler/ogrenci-yurdu/img/oda-iki.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23132B4F'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3Cpath d='M16 25a7 7 0 0 1 7-7' fill='none' stroke='%23F5C518' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Özel Sahanlık Kız Öğrenci Yurdu","description":"Beşiktaş Yıldız'da Gençlik ve Spor Bakanlığı izinli kız öğrenci yurdu: 1, 2 ve 4 kişilik odalar, kahvaltı ve akşam yemeği dahil.","telephone":"+902120000000","address":{"@type":"PostalAddress","streetAddress":"Abbasağa Mah. Yıldız Cad. No: 27","addressLocality":"Beşiktaş","addressRegion":"İstanbul","addressCountry":"TR"}}
+</script>
+<style>
+:root{
+  --kagit:#EEF2F5; --beyaz:#FFFFFF; --murekkep:#132B4F; --murekkep-2:#2E3E55;
+  --sari:#F5C518; --sari-acik:#FFF4C2; --cizgi:#8FA0B5; --cizgi-2:#C8D2DE; --su:#D6E1EC;
+  --bas:"Overpass",system-ui,sans-serif; --mono:"Overpass",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px;scroll-padding-bottom:96px;scroll-behavior:smooth}
+body{margin:0;font-variant-numeric:tabular-nums;background:var(--kagit);color:var(--murekkep);font:400 18px/1.6 var(--bas);padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--murekkep);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--murekkep);outline-offset:3px;box-shadow:0 0 0 6px var(--sari)}
+.kap{max-width:1200px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:var(--bas);font-weight:800;margin:0;line-height:1.08;text-wrap:balance;overflow-wrap:break-word;letter-spacing:-.01em}
+h1{font-size:clamp(36px,9.6vw,66px)}
+h2{font-size:clamp(30px,6.4vw,46px)}
+h3{font-size:26px}
+p{margin:0 0 14px;text-wrap:pretty}
+.ornek{display:inline-block;font:600 18px/1.3 var(--mono);color:var(--murekkep);background:var(--sari-acik);border:2px solid var(--murekkep);padding:2px 8px}
+
+/* üst */
+.ust{padding:12px 0 0}
+.ust .kap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 14px}
+.marka{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:800;font-size:20px;text-decoration:none;color:var(--murekkep)}
+.marka svg{flex:none}
+
+/* tabela: belediye yol levhası dili */
+.tabela{display:inline-block;background:var(--murekkep);color:#fff;border-radius:6px;padding:12px 18px 10px;box-shadow:inset 0 0 0 4px var(--murekkep),inset 0 0 0 6px #fff;max-width:100%}
+.tabela b{display:block;font-weight:800;font-size:clamp(19px,4.6vw,24px);letter-spacing:.03em;text-transform:uppercase;line-height:1.2}
+.tabela>span{display:block;font:500 18px/1.4 var(--mono);margin-top:4px}
+
+/* bölüm başlığı: pafta satırı */
+.pafta{display:flex;align-items:center;gap:12px;font:600 18px/1.2 var(--mono);color:var(--murekkep-2);margin:0 0 10px;text-transform:uppercase;letter-spacing:.04em}
+.pafta::after{content:"";flex:1;height:0;border-top:2px solid var(--murekkep)}
+.pafta i{font-style:normal;color:var(--murekkep);font-size:18px}
+section.b{padding-top:72px}
+.giris-yazi{font-size:19px;color:var(--murekkep-2);max-width:62ch;margin:12px 0 0;font-weight:500}
+
+/* düğmeler */
+.dugme{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 20px;border:2px solid var(--murekkep);border-radius:4px;background:var(--sari);color:var(--murekkep);font:800 19px/1.2 var(--bas);text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.dugme:hover{background:var(--murekkep);color:#fff}
+.dugme:active{transform:translateY(1px)}
+.dugme svg{flex:none}
+.secenekler{display:flex;flex-wrap:wrap;gap:10px;min-width:0}
+.sec{appearance:none;position:relative;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:8px 14px;background:var(--beyaz);color:var(--murekkep);border:2px solid var(--murekkep);border-radius:0;font:600 18px/1.25 var(--bas);cursor:pointer;text-align:left;transition:background .15s,color .15s}
+.sec:hover{background:var(--sari-acik)}
+.sec input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.sec:has(input:checked),.sec[aria-pressed="true"]{background:var(--murekkep);color:#fff;box-shadow:inset 0 0 0 3px var(--murekkep),inset 0 0 0 5px #fff}
+.hizli-bas{margin:18px 0 10px;font-weight:700}.hizli{margin:0 0 8px}
+.giris-foto{margin:14px 0 0}.giris-foto img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover;border:2px solid var(--murekkep)}.giris-foto figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;color:var(--murekkep-2);font-weight:500}
+.sec[aria-pressed="true"]::before,.sec:has(input:checked)::before{content:"✓";position:absolute;top:-13px;right:-13px;width:24px;height:24px;display:grid;place-items:center;background:var(--sari);color:var(--murekkep);border:2px solid var(--murekkep);font:800 18px/1 var(--bas);z-index:1}
+.isaretli::before{content:"✓ ";font-weight:800}
+.sec:has(input:focus-visible){outline:3px solid var(--murekkep);outline-offset:3px}
+.sec .no{font:600 18px/1 var(--mono);border:2px solid currentColor;min-width:30px;height:30px;display:inline-grid;place-items:center}
+.sec small{font-size:18px;font-weight:400}
+#odemeler .sec{flex-direction:column;align-items:flex-start;gap:0}#odemeler .sec small.tutar{display:block;font-weight:600}
+.soru{font-weight:800;font-size:19px;margin:0 0 10px}
+.cizim{background:var(--beyaz);border:2px solid var(--murekkep);box-shadow:0 0 0 5px var(--kagit),0 0 0 6px var(--murekkep);margin:6px}
+.cizim svg{display:block;width:100%;height:auto}
+.antet{display:flex;flex-wrap:wrap;margin:0;border-top:2px solid var(--murekkep);font:500 18px/1.3 var(--mono)}
+.antet>span{padding:8px 12px;border-right:1px solid var(--cizgi);flex:1 1 auto}
+.antet>span:last-child{border-right:0}
+.lejant{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:14px 0 0;padding:0}
+.lejant li{display:inline-flex;align-items:center;gap:8px}
+.lejant svg{flex:none}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+
+/* giriş */
+.giris{padding-top:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.giris h1{margin-top:18px}
+.giris .alt{font-size:20px;max-width:34ch;margin:14px 0 18px}
+.kisa{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:22px 0 0;border-top:2px solid var(--murekkep)}
+.kisa div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--cizgi)}
+.kisa dt{font-weight:600}.kisa dd{margin:0;font:600 18px/1.6 var(--mono);text-align:right}
+.rota-kutu .secenekler{gap:8px}
+.rota-kutu .sec{flex:1 1 170px;justify-content:flex-start}
+.rota-kutu .sec b,.rota-kutu .sec small{display:block}.rota-kutu .sec b{font-weight:800}
+.rota-sonuc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;margin:14px 0 0;min-height:84px}
+.rota-sonuc .dk{font:800 44px/1 var(--bas);white-space:nowrap;margin:0}
+.rota-sonuc .dk small{font-size:20px}
+.rota-sonuc p{margin:0}
+
+/* odalar */
+.oda-duzen{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}
+.oda-kart{background:var(--beyaz);border:2px solid var(--murekkep);padding:16px}
+.oda-kart figure{margin:0}
+.oda-kart img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--cizgi-2)}
+.oda-kart figcaption{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:8px;color:var(--murekkep-2);font-weight:500}
+.oda-bas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 14px;margin-top:14px}
+.oda-fiyat{font:800 30px/1.1 var(--bas)}
+.oda-fiyat small{font:400 18px var(--bas);color:var(--murekkep-2)}
+.yataklar{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.yataklar i{width:18px;height:26px;border:2px solid var(--murekkep);background:var(--beyaz)}
+.yataklar i.dolu{background:var(--murekkep)}
+.ozellik{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin:16px 0 0;border-top:2px solid var(--murekkep)}
+.ozellik dt,.ozellik dd{padding:9px 0;border-bottom:1px solid var(--cizgi);margin:0}
+.ozellik dt{font-weight:800;padding-right:18px}
+.kiyas{width:100%;border-collapse:collapse;margin-top:6px}
+.kiyas th,.kiyas td{text-align:left;padding:10px 8px 10px 0;border-bottom:1px solid var(--cizgi);vertical-align:top}
+.kiyas thead th{font:600 18px var(--mono);color:var(--murekkep-2);border-bottom:2px solid var(--murekkep)}
+.kiyas td.tl{font:600 18px var(--mono);white-space:nowrap}
+.ozellik:empty{display:none}
+.kucukler{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:0 0 14px}
+.sec.kucuk{flex-direction:column;align-items:stretch;gap:6px;padding:4px 4px 8px;text-align:center}
+.kucuk img{width:100%;aspect-ratio:3/2;object-fit:cover}
+#saat-tablo td.tl{white-space:normal}
+.ipucu{background:var(--sari-acik);border-left:6px solid var(--murekkep);padding:10px 14px;margin:0 0 14px;font-weight:600}
+
+/* ücret */
+.ucret-duzen{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}
+.ucret-duzen fieldset{margin:0 0 20px}
+.hesap{background:var(--beyaz);border:2px solid var(--murekkep)}
+.hesap-bas{background:var(--murekkep);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.hesap-bas b{font-size:22px}
+.hesap-bas span{font:500 18px var(--mono)}
+.hesap dl{margin:0;padding:4px 16px 0}
+.hesap dl div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 16px;padding:10px 0;border-bottom:1px solid var(--cizgi)}
+.hesap dt{font-weight:600}
+.hesap dd{margin:0;font:600 18px/1.5 var(--mono);text-align:right}
+.hesap dd small{display:block;font:400 18px var(--mono);color:var(--murekkep-2)}
+.hesap .toplam{border-bottom:0;border-top:3px double var(--murekkep);margin-top:4px}
+.hesap .toplam dt{font-size:20px;font-weight:800}
+.hesap .toplam dd{font:800 30px/1.2 var(--bas)}
+.hesap .kural{padding:12px 16px 16px;margin:0;color:var(--murekkep-2);border-top:1px solid var(--cizgi);font-weight:500}
+.liste{list-style:none;margin:10px 0 0;padding:0;border-top:2px solid var(--murekkep)}
+.liste li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--cizgi)}
+.liste li::before{font:800 20px/1.3 var(--mono)}
+.liste.dahil li::before{content:"✓"}
+.liste.ek li::before{content:"+"}
+.liste.ek span{color:var(--murekkep-2);font-weight:500}
+.iki-liste{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:22px}
+
+/* ziyaret */
+.ziyaret-duzen{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}
+.ziyaret-duzen fieldset{margin:0 0 22px}
+legend{font-weight:800;font-size:19px;padding:0;margin:0 0 10px}
+.gunler .sec{flex-direction:column;align-items:center;gap:0;min-width:84px;padding:6px 10px}
+.gunler .sec b{font:800 26px/1.1 var(--bas)}
+.turler .sec{flex:1 1 240px;align-items:flex-start;flex-direction:column;gap:2px;padding:12px 14px}
+.turler .sec b{font-size:19px}
+.turler .sec span{font-weight:400}
+.alan{display:block;font-weight:800;font-size:19px;margin:0 0 8px}
+select,input[type=text]{width:100%;min-height:56px;font:400 18px var(--bas);color:var(--murekkep);background:var(--beyaz);border:2px solid var(--murekkep);border-radius:0;padding:10px 12px}
+.yan-yana{display:grid;grid-template-columns:minmax(0,1fr);gap:0 20px}
+.yan-yana>div{margin-bottom:20px}
+.yanki{margin:0 0 22px;padding:10px 14px;border-left:6px solid var(--murekkep);background:var(--beyaz);font-weight:600}
+.kvkk{margin:10px 0 0;color:var(--murekkep-2);font-weight:500}
+.uyari{display:none;font-weight:800;margin:0 0 16px;padding:12px 14px;border:3px solid var(--murekkep);background:var(--sari-acik)}
+.uyari.goster{display:block}
+.kart{background:var(--beyaz);border:2px solid var(--murekkep)}
+.kart-bas{background:var(--murekkep);color:#fff;padding:12px 16px;font:600 18px var(--mono);letter-spacing:.06em;box-shadow:inset 0 -4px 0 var(--sari);margin:0}
+.kart-ic{padding:16px}
+.kart-ana{font:800 28px/1.2 var(--bas);margin:0 0 12px}
+.kart-ana.bos{font:600 19px/1.5 var(--bas);color:var(--murekkep-2);border:2px dashed var(--murekkep-2);padding:12px}
+.kart dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0 0 14px}
+.kart dt{font-weight:800}.kart dd{margin:0}
+.mesajda{background:var(--kagit);border-left:6px solid var(--murekkep);padding:10px 12px;margin:0 0 14px;overflow-wrap:break-word}
+.mesajda b{display:block;font:600 18px var(--mono)}
+.kart .dugme{width:100%}
+.not{color:var(--murekkep-2);margin:12px 0 0;font-weight:500}
+
+/* saatler */
+.saat-duzen{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:22px}
+.simdi{background:var(--murekkep);color:#fff;padding:14px 16px;margin:0 0 16px}
+.simdi b{display:block;font:600 18px var(--mono);letter-spacing:.04em}
+.kurallar{list-style:none;margin:0;padding:0;counter-reset:k;border-top:2px solid var(--murekkep)}
+.kurallar li{counter-increment:k;display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid var(--cizgi)}
+.kurallar li::before{content:counter(k) ".";font:600 18px/1.6 var(--mono)}
+
+/* güven: pafta notları */
+.notlar{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:2px solid var(--murekkep)}
+.notlar li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;padding:16px 0;border-bottom:1px solid var(--cizgi)}
+.notlar .n{font:600 18px/1.5 var(--mono);color:var(--murekkep-2)}
+.notlar b{display:block;font-size:20px;margin-bottom:2px}
+.notlar p{margin:0;color:var(--murekkep-2);font-weight:500}
+.yonetici{margin:22px 0 0;padding:16px;border:2px solid var(--murekkep);background:var(--beyaz);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.yonetici b{font-size:22px}
+
+/* yaşam */
+.yasam{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;margin-top:22px}
+.yasam figure{margin:0}
+.yasam-iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-top:32px}.yasam-iki figure{margin:0}.yasam-iki img{width:100%;height:auto;display:block;border:2px solid var(--murekkep)}.yasam-iki figcaption{margin-top:8px;color:var(--murekkep-2);font-weight:500}
+.yasam img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--cizgi-2)}
+.yasam figcaption{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:8px;color:var(--murekkep-2);font-weight:500}
+.olanak{list-style:none;margin:0;padding:0;border-top:2px solid var(--murekkep)}
+.olanak li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--cizgi)}
+.olanak svg{width:28px;height:28px;margin-top:2px}
+.olanak b{display:block}
+.olanak span{color:var(--murekkep-2);font-weight:500}
+
+/* yorumlar */
+.yorumlar{margin:22px 0 0;padding:0;list-style:none}
+@media (min-width:1000px){.yorumlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}}
+.yorum{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 28px;padding:18px 0;border-top:2px solid var(--murekkep)}
+.yorum blockquote{margin:0;font-size:22px;line-height:1.45;font-weight:600}
+.yorum cite{font:500 18px/1.5 var(--mono);font-style:normal;color:var(--murekkep-2)}
+
+/* sss */
+.sss{margin-top:20px;border-top:2px solid var(--murekkep)}
+.sss details{border-bottom:1px solid var(--cizgi)}
+.acilir{border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);margin-bottom:18px}.acilir summary{min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:700;list-style:none}.acilir summary::-webkit-details-marker{display:none}.acilir summary::before{content:"+";display:grid;place-items:center;width:28px;height:28px;border:2px solid var(--murekkep);font-weight:800}.acilir[open] summary::before{content:"−"}
+.sss summary{list-style:none;cursor:pointer;padding:16px 48px 16px 0;font-weight:800;font-size:19px;position:relative;min-height:56px}
+.sss summary::-webkit-details-marker{display:none}
+.sss summary::after{content:"+";position:absolute;right:6px;top:10px;font:600 30px/1 var(--mono);width:34px;height:34px;display:grid;place-items:center;border:2px solid var(--murekkep)}
+.sss details[open] summary::after{content:"−";background:var(--murekkep);color:#fff}
+.sss details p{padding:0 0 16px;margin:0;color:var(--murekkep-2);max-width:70ch;font-weight:500}
+
+/* alt bilgi */
+footer{margin-top:80px;background:var(--murekkep);color:#fff;padding:36px 0 30px}
+footer a{color:#fff}
+footer .tabela{padding:16px 20px}
+.alt-bilgi{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:22px 0 0;border-top:2px solid #fff}
+.alt-bilgi div{display:grid;grid-template-columns:minmax(0,1fr);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.4)}
+.alt-bilgi dt{font:600 18px var(--mono);color:#E3E9F1}
+.alt-bilgi dd{margin:0;overflow-wrap:break-word}
+footer details{margin-top:18px;border:2px solid #fff;padding:0 14px}
+footer summary{cursor:pointer;padding:12px 0;font-weight:800;min-height:48px}
+footer details p{color:#E3E9F1}
+.ornek-not{margin:20px 0 0;color:#E3E9F1}
+
+/* alt çubuk (telefon) */
+.cubuk{position:sticky;bottom:0;margin-top:32px;z-index:40;background:var(--murekkep);padding:9px 12px calc(9px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;transition:transform .25s,visibility .25s;box-shadow:inset 0 4px 0 var(--sari)}
+.cubuk .dugme{flex:1;min-height:52px}
+.cubuk .ara{flex:0 0 96px;background:transparent;color:#fff;border-color:#fff}
+body[data-ornek] .gizle-ornek{display:none}
+body.dugme-gorunur .cubuk{transform:translateY(110%);visibility:hidden}
+.ust-yapiskan{display:none}
+
+@media (max-width:300px){
+  .kap{padding-left:12px;padding-right:12px}
+  .rota-kutu .sec,.turler .sec{flex-basis:100%}
+  .gunler .sec{min-width:72px}
+  .notlar li,.kurallar li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .rota-sonuc{grid-template-columns:minmax(0,1fr)}
+  .tabela{padding:10px 12px}
+  .cubuk .dugme{font-size:18px;padding:8px 10px}
+  .ozellik{grid-template-columns:minmax(0,1fr)}.ozellik dt{border-bottom:0;padding-bottom:0}
+  .kiyas td,.kiyas th{display:block;padding-right:0}.kiyas thead{display:none}
+  .kisa div{flex-direction:column;gap:0}.kisa dd{text-align:left}
+  .kart dl,.hesap dl div{grid-template-columns:minmax(0,1fr);gap:0 0}.kart dd{margin-bottom:6px}.kart-ic,.oda-kart{padding:12px}.hesap dd{text-align:left}
+}
+@media (min-width:700px){
+  .iki-liste{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+  .notlar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:36px}
+  .yorum blockquote{max-width:46ch}
+  .alt-bilgi{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px}
+}
+@media (min-width:1000px){
+  body{padding-bottom:0}
+  .cubuk{display:none}
+  .giris{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:48px;align-items:start;padding-top:28px}
+  .giris .sol{position:sticky;top:84px}
+  .oda-duzen{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:36px;align-items:start}
+  .ucret-duzen{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+  .ziyaret-duzen{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}
+  .ziyaret-duzen .kart{position:sticky;top:96px}
+  .yan-yana{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .saat-duzen{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+  .yasam{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:start}
+  .ust-yapiskan{display:flex;position:fixed;top:0;left:0;right:0;z-index:50;background:var(--kagit);border-bottom:2px solid var(--murekkep);padding:8px max(20px,calc((100vw - 1160px)/2));justify-content:space-between;align-items:center;transform:translateY(-110%);visibility:hidden;transition:transform .25s,visibility .25s}
+  .ust-yapiskan.acik{transform:none;visibility:visible}
+  .ust-yapiskan .dugme{min-height:48px;padding:8px 18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body class="sayfa-basi" data-ornek>
+<!-- Arayüz ikonları: Lucide (ISC lisansı, lucide.dev), tek set, kalınlık 2 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-catal" class="lucide lucide-utensils" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-kitap" class="lucide lucide-book-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-wifi" class="lucide lucide-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+    <symbol id="i-gomlek" class="lucide lucide-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></symbol>
+    <symbol id="i-anahtar" class="lucide lucide-key-round" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-kalkan" class="lucide lucide-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  </defs>
+</svg>
+
+<nav class="ust-yapiskan" id="ust-yapiskan" aria-label="Hızlı eylem"><span class="marka">Sahanlık Kız Öğrenci Yurdu</span><a class="dugme" href="#ziyaret">Yurdu gör: gün seç</a></nav>
+
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="#giris"><svg width="34" height="34" viewBox="0 0 34 34" role="img" aria-label="Sahanlık işareti"><rect x="2" y="2" width="30" height="30" rx="4" fill="#132B4F"/><rect x="6" y="6" width="22" height="22" rx="2" fill="none" stroke="#fff" stroke-width="1.5"/><rect x="10" y="10" width="14" height="14" fill="#2C4A78"/><path d="M17 24a7 7 0 0 1 7-7" fill="none" stroke="#F5C518" stroke-width="2.5"/><path d="M17 24v-7h7" fill="none" stroke="#fff" stroke-width="2"/></svg>Sahanlık Kız Öğrenci Yurdu</a>
+    <span class="ornek">Örnek site</span>
+  </div>
+</header>
+
+<main>
+<section class="giris kap" id="giris" aria-labelledby="baslik">
+  <div class="sol">
+    <p class="tabela" style="margin:0"><b>Özel Sahanlık Kız Öğrenci Yurdu</b><span>Gençlik ve Spor Bakanlığı izinli</span></p>
+    <h1 id="baslik">Beşiktaş Yıldız'da kız öğrenci yurdu</h1>
+    <p class="alt">Yıldız Teknik'e <b data-v="ytuDk">8</b> dakika yürüyerek. <span data-v="odaTipleri">1, 2 ve 4</span> kişilik odalar. Kahvaltı ve akşam yemeği ücrete dahil.</p>
+    <a class="dugme" id="giris-dugme" href="#ziyaret">Yurdu gör: gün seç</a>
+    <p class="hizli-bas" id="hizli-bas">Ya da en yakın saate dokun:</p>
+    <div class="secenekler hizli" id="hizli" role="group" aria-labelledby="hizli-bas"></div>
+    <figure class="giris-foto"><img src="img/oda-tek.jpg" alt="Boş tek kişilik oda: gri battaniyeli yatak, pencere önünde meşe masa ve siyah lamba, meşe boy dolap" width="1216" height="832" fetchpriority="high"><figcaption><span class="ornek">Örnek görsel</span>1 kişilik oda, 12 m², banyo odada.</figcaption></figure>
+    <dl class="kisa">
+      <div><dt>Toplam yatak</dt><dd data-v="toplamYatak">72</dd></div>
+      <div><dt>Şu an boş yatak</dt><dd data-v="toplamBos">9</dd></div>
+      <div><dt>Aylık ücret</dt><dd data-v="fiyatAralik">34.000–54.000 TL</dd></div>
+      <div><dt>Son giriş, hafta içi</dt><dd data-v="sonGirisIci">23:30</dd></div>
+    </dl>
+  </div>
+
+  <div class="rota-kutu" id="ulasim" aria-labelledby="s-rota">
+    <p class="pafta"><i>■</i>Ulaşım</p>
+    <h2 id="s-rota" style="font-size:clamp(26px,5.4vw,34px)">Okulunu seç: yolunu ve süresini gör</h2>
+    <div class="secenekler" id="uniler" role="group" aria-label="Üniversite seç" style="margin-top:14px"></div>
+    <div class="cizim" style="margin-top:16px"><div id="rota"></div>
+      <p class="antet"><span>Çizim: Sahanlık'tan kampüslere</span><span>Ölçeksiz şema</span></p>
+    </div>
+    <ul class="lejant" aria-label="Çizgi türleri">
+      <li><svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true"><line x1="2" y1="6" x2="42" y2="6" stroke="#132B4F" stroke-width="5"/></svg>Düz çizgi: yürüme</li>
+      <li><svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true"><line x1="2" y1="6" x2="42" y2="6" stroke="#132B4F" stroke-width="5" stroke-dasharray="10 6"/></svg>Kesikli çizgi: otobüs</li>
+    </ul>
+    <div class="rota-sonuc" id="rota-sonuc" aria-live="polite"></div>
+  </div>
+</section>
+
+<div class="govde">
+<section class="b kap" id="odalar" aria-labelledby="s-oda">
+  <p class="pafta"><i>■</i>Odalar</p>
+  <h2 id="s-oda">Oda tipini seç: katta yerini gör</h2>
+  <p class="giris-yazi"><span data-v="katSayi">4</span> katın hepsi aynı plan. Seçtiğin oda tipi planda taralı ve ✓ işaretli görünür.</p>
+  <div class="secenekler" id="oda-sec" role="group" aria-label="Oda tipi" style="margin-top:16px"></div>
+  <div class="oda-duzen">
+    <div>
+      <div class="cizim"><div id="plan"></div>
+        <p class="antet"><span>Çizim: kat planı</span><span>Katlar: 1–<span data-v="katSayi">4</span></span><span>Zemin kat: ortak alanlar</span></p>
+      </div>
+      <ul class="lejant" id="plan-lejant" aria-label="Plandaki işaretler"></ul>
+      <dl class="ozellik" id="oda-ozellik"></dl>
+    </div>
+    <div class="oda-kart" id="oda-kart" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="b kap" id="ucret" aria-labelledby="s-ucret">
+  <h2 id="s-ucret">Bir dönem kaç lira tutar?</h2>
+  <p class="giris-yazi">Fiyatlar 2026-27 dönemi içindir, KDV dahil. Bakanlığa bildirilen ücretten fazlası istenmez.</p>
+  <div class="ucret-duzen">
+    <div>
+      <fieldset><legend>1. Oda tipi</legend><div class="secenekler" id="oda-sec2" role="group" aria-label="Oda tipi"></div></fieldset>
+      <fieldset><legend>2. Hangi ay giriyorsun?</legend><div class="secenekler" id="aylar" role="group" aria-label="Giriş ayı"></div></fieldset>
+      <fieldset><legend>3. Nasıl ödersin?</legend><div class="secenekler" id="odemeler" role="group" aria-label="Ödeme şekli"></div></fieldset>
+      <p class="soru" style="margin-top:6px">Fiyatlar neden farklı?</p>
+      <table class="kiyas" id="kiyas"><thead><tr><th scope="col">Oda</th><th scope="col">Aylık</th><th scope="col">Neden</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div>
+      <div class="hesap" id="hesap" aria-live="polite"></div>
+      <div class="iki-liste">
+        <div><p class="soru">Ücrete dahil</p><ul class="liste dahil" id="dahil"></ul></div>
+        <div><p class="soru">İstersen, ayrıca</p><ul class="liste ek" id="ek"></ul><p class="not">Listede olmayan bir ücret istenmez.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="b kap" id="ziyaret" aria-labelledby="s-ziyaret">
+  <p class="pafta"><i>■</i>Ziyaret</p>
+  <h2 id="s-ziyaret">Yurdu gör: gün ve saat seç</h2>
+  <p class="giris-yazi">Gezi <span data-v="turDk">30</span> dakika sürer. Odayı, banyoyu, yemekhaneyi ve etüt salonunu görürsün. Uzaktaysan görüntülü gezebilirsin.</p>
+  <form class="ziyaret-duzen" id="ziyaret-form" novalidate aria-labelledby="s-ziyaret">
+    <div>
+      <p class="uyari" id="uyari" role="alert">Önce gün ve saat seç. Aşağıdaki günlerden birine dokun.</p>
+      <fieldset><legend>1. Nasıl gezmek istersin?</legend><div class="secenekler turler" id="turler" role="group" aria-label="Gezi türü"></div></fieldset>
+      <fieldset><legend id="gun-bas">2. Gün</legend><div class="secenekler gunler" id="gunler" role="group" aria-label="Gün"></div></fieldset>
+      <div class="yan-yana">
+      <fieldset><legend>3. Saat</legend><div class="secenekler" id="saatler-sec" role="group" aria-label="Saat"></div></fieldset>
+      <fieldset><legend>4. Oda tipi (isteğe bağlı)</legend><div class="secenekler" id="oda-sec3" role="group" aria-label="Oda tipi"></div></fieldset>
+      </div>
+      <p class="yanki" id="yanki" aria-live="polite"></p>
+      <div class="yan-yana">
+      <div><label class="alan" for="uni">5. Üniversiten (isteğe bağlı)</label>
+      <select id="uni" name="uni"></select></div>
+      <div><label class="alan" for="ad">6. Adın (isteğe bağlı)</label>
+      <input type="text" id="ad" name="ad" autocomplete="given-name" placeholder="Örneğin: Zeynep"></div>
+      </div>
+      <p class="kvkk">Adını yalnız bu ziyaret için kullanırız. <a href="#kvkk">KVKK aydınlatma metni</a></p>
+    </div>
+    <div class="kart" id="kart">
+      <p class="kart-bas">ZİYARET KARTI</p>
+      <div class="kart-ic">
+        <p class="kart-ana bos" id="kart-ana">Gün ve saat seçince kartın burada hazırlanır.</p>
+        <dl>
+          <dt>Gezi</dt><dd id="kart-tur"></dd>
+          <dt>Oda</dt><dd id="kart-oda"></dd>
+          <dt>Üniversite</dt><dd id="kart-uni"></dd>
+        </dl>
+        <p class="mesajda" id="mesajda" aria-live="polite"></p>
+        <button type="submit" class="dugme" id="ziyaret-dugme">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          <span>Yurdu gör: WhatsApp'tan yaz</span>
+        </button>
+        <p class="not">WhatsApp açılır, mesaj yazılı gelir. Göndermek sana kalır. Yurt mesajına yanıt verir, saati birlikte kesinleştirirsiniz.</p>
+      </div>
+    </div>
+  </form>
+</section>
+
+<section class="b kap" id="saatler" aria-labelledby="s-saat">
+  <p class="pafta"><i>■</i>Saatler</p>
+  <h2 id="s-saat">Bir günün saatleri</h2>
+  <p class="giris-yazi">Gün türünü seç. Çubukta yemek, ziyaret, sessiz saat ve son giriş birlikte görünür. Sessiz saat son girişten yarım saat önce başlar: geç gelen sessizce odasına geçer.</p>
+  <div class="saat-duzen">
+    <div>
+      <div class="secenekler" id="gun-turu" role="group" aria-label="Gün türü" style="margin-bottom:16px"></div>
+      <div class="cizim"><div id="saat-cizim"></div>
+        <p class="antet"><span>Çizim: 24 saat</span><span>07:00'den ertesi 07:00'ye</span></p>
+      </div>
+    </div>
+    <div>
+      <div class="simdi" id="simdi" aria-live="polite"></div>
+      <details class="acilir"><summary>Saatleri tablo olarak gör</summary><table class="kiyas" id="saat-tablo" style="margin-bottom:18px"></table></details>
+      <ol class="kurallar" id="kurallar"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="b kap" id="guven" aria-labelledby="s-guven">
+  <h2 id="s-guven">Gece kim nöbette, veli neyi görür?</h2>
+  <ul class="notlar" id="notlar"></ul>
+  <p class="yonetici"><b data-v="mudur">Ayşe Demirci</b><span>Yurt müdürü. Kayıtta veliyle tanışır, telefonu velide durur.</span></p>
+</section>
+
+<section class="b kap" id="yasam" aria-labelledby="s-yasam">
+  <p class="pafta"><i>■</i>Yaşam</p>
+  <h2 id="s-yasam">Yemek, etüt, salon, çamaşır</h2>
+  <div class="yasam">
+    <figure><img src="img/etut.jpg" alt="Boş etüt salonu: bölmeli meşe masalar, her yerde siyah masa lambası, yan duvarda kitaplık" width="1216" height="832" loading="lazy"><figcaption><span class="ornek">Örnek görsel</span>Etüt salonu, zemin kat. Gece de açık.</figcaption></figure>
+    <ul class="olanak" id="olanak"></ul>
+  </div>
+  <div class="yasam-iki">
+    <figure><img src="img/yemek.jpg" alt="Boş yemekhane: meşe masalar, siyah sandalyeler, arka duvarda çelik servis tezgâhı ve su sebili" width="1216" height="832" loading="lazy"><figcaption><span class="ornek">Örnek görsel</span>Yemekhane, zemin kat. Kahvaltı ve akşam yemeği burada.</figcaption></figure>
+    <figure><img src="img/salon.jpg" alt="Boş ortak salon: gri kanepe, meşe sehpada kutu oyunları, duvarda televizyon, köşede su ısıtıcılı mutfak tezgâhı" width="1216" height="832" loading="lazy"><figcaption><span class="ornek">Örnek görsel</span>Ortak salon, zemin kat. Misafirler de burada ağırlanır.</figcaption></figure>
+  </div>
+</section>
+
+<section class="b kap" id="yorumlar" aria-labelledby="s-yorum">
+  <p class="pafta"><i>■</i>Kalanlar</p>
+  <h2 id="s-yorum">Kalanlar ne diyor?</h2>
+  <p style="margin:12px 0 0"><span class="ornek">Örnek yorumlar</span></p>
+  <ul class="yorumlar">
+    <li class="yorum"><blockquote>Derse yürüyerek gidiyorum. Kahvaltı yapıp çıkınca ilk derse rahat yetişiyorum.</blockquote><cite>Z. K., Endüstri Müh. 2. sınıf</cite></li>
+    <li class="yorum"><blockquote>Kızım Ankara'dayken görüntülü gezdik. Gelince oda gördüğümüzün aynısıydı.</blockquote><cite>N. T., veli</cite></li>
+    <li class="yorum"><blockquote>Final haftasında etüt salonu gece de sessiz. Oda arkadaşımla da ilk ayda anlaştık.</blockquote><cite>E. A., Mimarlık 3. sınıf</cite></li>
+  </ul>
+</section>
+
+<section class="b kap" id="sss" aria-labelledby="s-sss">
+  <h2 id="s-sss">En çok sorulan 10 soru</h2>
+  <div class="sss" id="sss-liste"></div>
+</section>
+<nav class="cubuk" aria-label="Hızlı iletişim">
+  <a class="dugme ara gizle-ornek" id="ara" href="tel:+902120000000">Ara</a>
+  <a class="dugme" id="cubuk-dugme" href="#ziyaret">Yurdu gör: gün seç</a>
+</nav>
+</div>
+</main>
+
+<footer id="bilgi">
+  <div class="kap">
+    <p class="tabela" style="margin:0"><b>Özel Sahanlık Kız Öğrenci Yurdu</b><span>Beşiktaş Yıldız</span></p>
+    <dl class="alt-bilgi">
+      <div><dt>Adres</dt><dd data-v="adres">Abbasağa Mah. Yıldız Cad. No: 27, Beşiktaş / İstanbul</dd></div>
+      <div><dt>Telefon</dt><dd data-v="tel">0212 000 00 00</dd></div>
+      <div><dt>İzin</dt><dd>Gençlik ve Spor Bakanlığı izni: <span data-v="izinNo">000000</span></dd></div>
+      <div><dt>Veri sorumlusu</dt><dd>Sahanlık Kız Öğrenci Yurdu</dd></div>
+    </dl>
+    <details id="kvkk"><summary>KVKK aydınlatma metni</summary>
+      <p>Veri sorumlusu: Sahanlık Kız Öğrenci Yurdu. Ziyaret formunda yazdığın ad yalnız randevu için kullanılır, başka bir yere verilmez. Bina girişinde ve koridorlarda kamera vardır; odalarda ve banyolarda kamera yoktur. Kayıtlar <span data-v="kameraGun">30</span> gün saklanır, sonra silinir. Haklarını sormak için yurt müdürlüğüne yazabilirsin.</p>
+    </details>
+    <p class="ornek-not">Bu bir örnek sitedir. Yurt, kişiler, fiyatlar ve yorumlar kurgusaldır.</p>
+  </div>
+</footer>
+
+
+<script>
+// KURUM: gerçek teslimde doldurulur. Örnek modda telefon yok → numarasız wa.me (KARARLAR:37 bilinçli karar).
+const KURUM={ad:"Sahanlık Kız Öğrenci Yurdu",tel:"0212 000 00 00",wa:"",ornek:true};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const AZ=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(KURUM.ornek)document.body.setAttribute('data-ornek','');
+if(KURUM.tel)$('#ara').href='tel:+90'+KURUM.tel.replace(/\D/g,'').replace(/^0/,'');
+
+// TEK VERİ TABLOSU: odalar, saatler, kampüs süreleri, yemek, dahil/ek, depozito. Sayfadaki bütün sayılar buradan türer.
+const YURT={
+ resmiAd:"Özel Sahanlık Kız Öğrenci Yurdu",
+ adres:"Abbasağa Mah. Yıldız Cad. No: 27, Beşiktaş / İstanbul",
+ izinNo:"000000",depremTarih:"00.00.0000",mudur:"Ayşe Demirci",katSayi:4,kameraGun:30,
+ oda:{
+  tek:{ad:"1 kişilik",kisi:1,perKat:2,boy:3,m2:12,aylik:54000,bos:2,banyo:"Odada, duşlu",calisma:"Pencere önünde 1 masa",dolap:"1 boy dolap",
+   neden:"Oda yalnız senin, banyo odada.",img:"img/oda-tek.jpg",alt:"Boş tek kişilik yurt odası: gri battaniyeli yatak, pencere önünde meşe masa ve siyah lamba, meşe boy dolap"},
+  iki:{ad:"2 kişilik",kisi:2,perKat:4,boy:4,m2:18,aylik:42000,bos:3,banyo:"Odada, duşlu",calisma:"Pencere önünde 2 masa",dolap:"Kişi başı 1 boy dolap",
+   neden:"Banyo odada, odayı 2 kişi paylaşır.",img:"img/oda-iki.jpg",alt:"Boş iki kişilik yurt odası: karşılıklı iki yatak, pencere önünde yan yana iki meşe masa, iki boy dolap"},
+  dort:{ad:"4 kişilik",kisi:4,perKat:2,boy:5.2,m2:26,aylik:34000,bos:4,banyo:"Kat banyosunda, 3 duş",calisma:"Pencere önünde uzun ortak masa",dolap:"Kişi başı 1 kilitli dolap",
+   neden:"Banyo koridorda, odayı 4 kişi paylaşır.",img:"img/oda-dort.jpg",alt:"Boş dört kişilik yurt odası: iki meşe ranza, pencere önünde uzun ortak masa ve sandalyeler, meşe dolaplar"}
+ },
+ donem:{basAy:8,ay:10,pesinYuzde:6,taksit:4,depozitoAy:1,odemeGun:5,secenekAy:4,iadeGun:10},
+ dahil:["Kahvaltı ve akşam yemeği","Elektrik, su ve ısınma","İnternet, her katta","Haftada bir oda temizliği","Çamaşır: haftada 2 makine","Etüt salonu, gece de açık"],
+ ek:[["Yaz kalışı (Temmuz, Ağustos)","Ayrı sözleşme, aylık ücret aynı"],["Kayıp giriş kartı","Yenisi 250 TL"]],
+ saat:{
+  ici:{ad:"Hafta içi",kahvalti:["07:00","09:30"],aksam:["18:30","20:30"],ziyaret:["10:00","21:00"],sessiz:["23:00","07:00"],sonGiris:"23:30"},
+  sonu:{ad:"Hafta sonu",kahvalti:["08:30","11:00"],aksam:["18:30","20:30"],ziyaret:["10:00","21:00"],sessiz:["00:00","07:00"],sonGiris:"00:30"}
+ },
+ turSaat:["11:00","16:00","19:00"],turGun:6,turDk:30,
+ // kampüsler: x,y şema konumu (0-1); bacak: [tür, [[x,y],...]]
+ kampus:[
+  {k:"ytu",ad:"Yıldız Teknik",tam:"Yıldız Teknik Üniversitesi, Yıldız kampüsü",dk:8,tur:"yuru",x:.33,y:.27,
+   tarif:"Yıldız Caddesi'nden yokuş yukarı yürü. Kampüs kapısı Barbaros Bulvarı'nda.",bacak:[["yuru",[[.46,.56],[.41,.45],[.36,.35],[.33,.27]]]]},
+  {k:"bau",ad:"Bahçeşehir",tam:"Bahçeşehir Üniversitesi, Beşiktaş kampüsü",dk:12,tur:"yuru",x:.62,y:.75,
+   tarif:"Yıldız Caddesi'nden aşağı in, Çırağan Caddesi'nde sağa dön.",bacak:[["yuru",[[.46,.56],[.52,.66],[.57,.71],[.62,.75]]]]},
+  {k:"gsu",ad:"Galatasaray",tam:"Galatasaray Üniversitesi, Ortaköy",dk:16,tur:"otobus",yuruDk:6,hat:"22, 25E",x:.76,y:.50,
+   tarif:"Çırağan Caddesi'ne 6 dakika yürü. Sahil otobüsüyle (22, 25E) Ortaköy yönüne git.",bacak:[["yuru",[[.46,.56],[.52,.66],[.58,.70]]],["otobus",[[.58,.70],[.66,.63],[.72,.55],[.76,.50]]]]},
+  {k:"itu",ad:"İTÜ Maçka",tam:"İstanbul Teknik Üniversitesi, Maçka kampüsü",dk:20,tur:"yuru",x:.12,y:.62,
+   tarif:"Beşiktaş'tan Maçka'ya yokuş yukarı yürü. Yol boyunca kaldırım var.",bacak:[["yuru",[[.46,.56],[.40,.64],[.30,.67],[.20,.65],[.12,.62]]]]},
+  {k:"msgsu",ad:"Mimar Sinan",tam:"Mimar Sinan Güzel Sanatlar Üniversitesi, Fındıklı",dk:22,tur:"otobus",yuruDk:9,hat:"22, 25E",x:.16,y:.88,
+   tarif:"Beşiktaş merkeze 9 dakika yürü. Kabataş yönüne otobüse bin (22, 25E), sonra kısa yürü.",bacak:[["yuru",[[.46,.56],[.45,.68],[.42,.79]]],["otobus",[[.42,.79],[.32,.85],[.22,.88]]],["yuru",[[.22,.88],[.16,.88]]]]},
+  {k:"bou",ad:"Boğaziçi",tam:"Boğaziçi Üniversitesi, Güney kampüs",dk:32,tur:"otobus",yuruDk:6,hat:"22, 25E",x:.80,y:.12,
+   tarif:"Çırağan Caddesi'ne 6 dakika yürü. Sahil otobüsüyle (22, 25E) Bebek yönüne git, sonra yokuş yukarı yürü.",bacak:[["yuru",[[.46,.56],[.52,.66],[.58,.70]]],["otobus",[[.58,.70],[.66,.63],[.74,.51],[.80,.36],[.85,.20]]],["yuru",[[.85,.20],[.80,.12]]]]}
+ ],
+ sahanlik:[.46,.56]
+};
+
+const AYLAR=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const tl=n=>n.toLocaleString('tr-TR',{maximumFractionDigits:2})+" TL";
+const O=YURT.oda, S=YURT.saat;
+const yatak=k=>O[k].kisi*O[k].perKat*YURT.katSayi;
+const toplamYatak=Object.keys(O).reduce((t,k)=>t+yatak(k),0);
+const toplamBos=Object.values(O).reduce((t,o)=>t+o.bos,0);
+const fiyatlar=Object.values(O).map(o=>o.aylik);
+const V={izinNo:YURT.izinNo,ytuDk:YURT.kampus.find(c=>c.k==="ytu").dk,odaTipleri:Object.values(O).map(o=>o.kisi).join(", ").replace(/, (\d+)$/," ve $1"),
+ toplamYatak,toplamBos,fiyatAralik:`${Math.min(...fiyatlar).toLocaleString('tr-TR')}–${Math.max(...fiyatlar).toLocaleString('tr-TR')} TL`,
+ sonGirisIci:S.ici.sonGiris,katSayi:YURT.katSayi,turDk:YURT.turDk,mudur:YURT.mudur,adres:YURT.adres,tel:KURUM.tel,kameraGun:YURT.kameraGun};
+$$('[data-v]').forEach(e=>{if(V[e.dataset.v]!==undefined)e.textContent=V[e.dataset.v];});
+
+const secim={dokundu:false,uni:"",oda:"iki",ay:"",odeme:"aylik",tur:"",gun:"",saat:"",gunTuru:([0,6].includes(new Date().getDay())?"sonu":"ici")};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const metinGen=(t,px=18,w=600)=>{const c=metinGen.c||(metinGen.c=document.createElement('canvas').getContext('2d'));c.font=`${w} ${px}px Overpass, system-ui, sans-serif`;return c.measureText(t).width;};
+function dugmeler(kap,liste,ad){kap.innerHTML=liste.map(([d,ic])=>`<button type="button" class="sec" data-${ad}="${d}" aria-pressed="false">${ic}</button>`).join('');}
+// ziyaret formu: gerçek radyo grupları (klavye oku, form doldurucular ve ekran okuyucu için)
+function radyolar(kap,liste,ad){kap.innerHTML=liste.map(([d,ic])=>`<label class="sec"><input type="radio" name="${ad}" value="${d}"${secim[ad]===d?' checked':''}>${ic}</label>`).join('');}
+function basili(ad,deger){$$(`[data-${ad}]`).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[ad]===deger)));}
+
+/* ---------- ROTA ---------- */
+dugmeler($('#uniler'),YURT.kampus.map((c,i)=>[c.k,`<span class="no" aria-hidden="true">${i+1}</span><span><b>${c.ad}</b><small>${c.dk} dk, ${c.tur==='yuru'?'yürüyerek':'otobüsle'}</small></span>`]),'uni');
+let rotaDongu=null;
+function rotaCiz(){
+ const kap=$('#rota');const W=Math.max(220,Math.round(kap.clientWidth));const H=Math.round(W*(W<340?1.2:W<600?0.98:0.74));const p=14;
+ const X=x=>p+x*(W-2*p), Y=y=>p+y*(H-2*p), P=([x,y])=>`${X(x).toFixed(1)},${Y(y).toFixed(1)}`;
+ const kiyi=[[-.05,1.05],[.05,1.0],[.30,.97],[.50,.88],[.64,.80],[.76,.62],[.86,.42],[.93,.20],[.98,.04],[1.05,-.05]];
+ const yol=[[.05,.93],[.30,.89],[.48,.80],[.58,.71],[.68,.60],[.77,.45],[.84,.27],[.89,.10]];
+ const c=YURT.kampus.find(k=>k.k===secim.uni);
+ const yazi=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-family="Overpass, system-ui, sans-serif" font-size="18" font-weight="${o.w||600}" fill="${o.f||'#132B4F'}" text-anchor="${o.a||'start'}"${o.h?' stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke"':''}>${esc(t)}</text>`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${c?`Şema: Sahanlık'tan ${esc(c.tam)}, ${c.dk} dakika`:'Şema: Sahanlık ve yakın kampüsler'}"><defs>
+  <pattern id="su-d" width="22" height="12" patternUnits="userSpaceOnUse"><path d="M2 6h9" stroke="#8FA0B5" stroke-width="2"/></pattern>
+  <pattern id="park-d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#8FA0B5"/></pattern></defs>`;
+ s+=`<rect width="${W}" height="${H}" fill="#fff"/>`;
+ const kp=`M${kiyi.map(P).join(' L')} L${X(1.05)},${Y(1.05)} Z`;
+ s+=`<path d="${kp}" fill="#D6E1EC"/><path d="${kp}" fill="url(#su-d)"/><path d="M${kiyi.map(P).join(' L')}" fill="none" stroke="#132B4F" stroke-width="2"/>`;
+ s+=`<path d="M${yol.map(P).join(' L')}" fill="none" stroke="#C8D2DE" stroke-width="10" stroke-linejoin="round"/>`;
+ const park=[[.47,.30],[.62,.27],[.70,.43],[.57,.49]];
+ s+=`<path d="M${park.map(P).join(' L')} Z" fill="url(#park-d)" stroke="#8FA0B5" stroke-width="2"/>`;
+ if(W>=520)s+=yazi(X(.585),Y(.39),"Yıldız Parkı",{a:'middle',w:600,f:'#3B4D66',h:1});
+ s+=yazi(X(.90),Y(.82),"Boğaz",{a:'middle',w:800,h:1});
+ if(c){c.bacak.forEach(([t,pt])=>{s+=`<polyline points="${pt.map(P).join(' ')}" fill="none" stroke="#132B4F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"${t==='otobus'?' stroke-dasharray="12 8"':''}/>`;});}
+ YURT.kampus.forEach((k,i)=>{const sec=k===c,x=X(k.x),y=Y(k.y);
+  s+=`<rect x="${x-15}" y="${y-15}" width="30" height="30" fill="${sec?'#132B4F':'#fff'}" stroke="#132B4F" stroke-width="2"/>`+yazi(x,y+6,String(i+1),{a:'middle',w:700,f:sec?'#fff':'#132B4F'});});
+ const kx=X(YURT.sahanlik[0]),ky=Y(YURT.sahanlik[1]);
+ s+=`<rect id="sahanlik-halka" x="${kx-19}" y="${ky-19}" width="38" height="38" fill="none" stroke="#132B4F" stroke-width="2" style="transform-box:fill-box;transform-origin:center"/>`;
+ s+=`<rect x="${kx-15}" y="${ky-15}" width="30" height="30" fill="#F5C518" stroke="#132B4F" stroke-width="3"/>`+yazi(kx,ky+6,"K",{a:'middle',w:800});
+ // plakalar kampüs işaretlerinin de üstüne binmesin: işaretler engel listesinde (rakip kıyası 12-05: telefonda "4" Sahanlık plakasının altında kalıyordu)
+ const kut=[...YURT.kampus.map(k=>[k.x,k.y]),YURT.sahanlik].map(([x,y])=>({x:X(x)-21,y:Y(y)-21,w:42,h:42}));
+ const carpar=(bx,by,w,h)=>kut.some(b=>bx<b.x+b.w&&bx+w>b.x&&by<b.y+b.h&&by+h>b.y);
+ const plaka=(x,y,satir,yon)=>{const w=Math.max(...satir.map(t=>metinGen(t,18,800)))+20,h=satir.length*24+12;
+  const sig=v=>Math.max(4,Math.min(W-w-4,v)),by0=Math.max(4,Math.min(H-h-4,y-h/2));
+  const yanlar=(yon==='sol'?[x-24-w,x+24]:[x+24,x-24-w]).map(sig);
+  let bx=yanlar[0],by=by0;const bul=()=>{for(const d of [0,.5,-.5,1,-1,1.5,-1.5,2,-2,3,-3])for(const v of [...yanlar,sig(x-w/2)]){const yy=Math.max(4,Math.min(H-h-4,by0+d*(h+8)));if(!carpar(v,yy,w,h))return [v,yy];}return null;};
+  const yer=bul();if(yer)[bx,by]=yer;
+  kut.push({x:bx,y:by,w,h});
+  return `<rect x="${bx}" y="${by}" width="${w}" height="${h}" fill="#fff" stroke="#132B4F" stroke-width="2"/>`+satir.map((t,i)=>yazi(bx+10,by+24+i*24,t,{w:i===0?800:600})).join('');};
+ s+=plaka(kx,ky,["Sahanlık"],'sol');
+ if(c){s+=plaka(X(c.x),Y(c.y),[c.ad,c.tur==='yuru'?`${c.dk} dk yürü`:`${c.dk} dk, otobüsle`],X(c.x)>W/2?'sol':'sag');
+  s+=`<circle id="yolcu" r="8" fill="#F5C518" stroke="#132B4F" stroke-width="3"/>`;}
+ kap.innerHTML=s+`</svg>`;
+ // sürekli hareket: K halkası (WAAPI) + yolcu noktası rota boyunca (rAF)
+ if(!AZ){const h=$('#sahanlik-halka');h&&h.animate([{transform:'scale(1)',opacity:1},{transform:'scale(1.9)',opacity:0}],{duration:2200,iterations:Infinity,easing:'ease-out'});}
+ cancelAnimationFrame(rotaDongu);
+ if(c){const nok=c.bacak.flatMap(([,pt],i)=>(i?pt.slice(1):pt)).map(([x,y])=>[X(x),Y(y)]);const dot=$('#yolcu');
+  if(AZ){const [x,y]=nok[nok.length-1];dot.style.transform=`translate(${x}px,${y}px)`;}
+  else{const uz=[0];for(let i=1;i<nok.length;i++)uz.push(uz[i-1]+Math.hypot(nok[i][0]-nok[i-1][0],nok[i][1]-nok[i-1][1]));
+   const top=uz[uz.length-1],sure=Math.max(2200,top*9),t0=performance.now();
+   const adim=t=>{let f=((t-t0)%(sure+700))/sure;if(f>1)f=1;const d=f*top;let i=1;while(i<uz.length-1&&uz[i]<d)i++;
+    const r=(d-uz[i-1])/((uz[i]-uz[i-1])||1),x=nok[i-1][0]+(nok[i][0]-nok[i-1][0])*r,y=nok[i-1][1]+(nok[i][1]-nok[i-1][1])*r;
+    dot.style.transform=`translate(${x}px,${y}px)`;rotaDongu=requestAnimationFrame(adim);};rotaDongu=requestAnimationFrame(adim);}}
+ const r=$('#rota-sonuc');
+ if(c)r.innerHTML=`<p class="dk">${c.dk}<small> dk</small></p><div><p><b>${esc(c.tam)}</b></p><p>${c.tur==='yuru'?'Yürüyerek. ':`${c.yuruDk} dk yürüme, sonra otobüs. `}${esc(c.tarif)}</p></div>`;
+ else r.innerHTML=`<p class="dk" aria-hidden="true">?</p><div><p><b>Bir okul seç.</b></p><p>Sahanlık'tan o kampüse yol çizilir, süresi yazılır.</p></div>`;
+}
+
+/* ---------- KAT PLANI ---------- */
+const ODA_SIRA=Object.keys(O);
+dugmeler($('#oda-sec'),ODA_SIRA.map(k=>[k,`${O[k].ad} <small>${O[k].aylik.toLocaleString('tr-TR')} TL</small>`]),'oda');
+dugmeler($('#oda-sec2'),ODA_SIRA.map(k=>[k,O[k].ad]),'oda');
+dugmeler($('#oda-sec3'),ODA_SIRA.map(k=>[k,O[k].ad]),'oda');
+const KAT={A:["tek","iki","iki","dort","banyo"],B:["tek","iki","iki","dort","merdiven"],boy:{banyo:3.4,merdiven:3.4},D:4.5,K:1.8};
+const boyu=t=>O[t]?O[t].boy:KAT.boy[t];
+// eşyalar yerel ölçüde: u = koridor boyunca (m), v = pencere duvarından derinlik (m)
+function esya(t,L){const r=[];
+ const yatak=(u,v,cift)=>{r.push(['rect',u,v,.9,2,'#fff']);r.push(['rect',u+.1,v+.1,.7,.35,'#fff']);if(cift)r.push(['line',u,v,u+.9,v+2]);};
+ const dolap=(u,v,w,h)=>{r.push(['rect',u,v,w,h,'#fff']);r.push(['line',u,v,u+w,v+h]);r.push(['line',u+w,v,u,v+h]);};
+ const banyo=(u,v,w,h)=>{r.push(['rect',u,v,w,h,'#fff',2.5]);r.push(['rect',u+.1,v+.1,.7,.7,'#fff']);r.push(['line',u+.1,v+.1,u+.8,v+.8]);r.push(['circ',u+w-.35,v+h-.35,.2]);};
+ if(t==='tek'){yatak(.1,.3);r.push(['rect',1.25,.1,1.2,.6,'#fff']);dolap(L-.7,1.4,.6,1.1);banyo(.1,2.9,1.5,1.5);}
+ if(t==='iki'){yatak(.1,.9);yatak(L-1,.9);r.push(['rect',1.1,.1,.85,.6,'#fff']);r.push(['rect',2.05,.1,.85,.6,'#fff']);dolap(1.2,3.8,.6,.6);dolap(1.8,3.8,.6,.6);banyo(.1,3,1,1.4);}
+ if(t==='dort'){yatak(.1,.6,1);yatak(L-1,.6,1);r.push(['rect',1.2,.1,2.8,.6,'#fff']);for(let i=0;i<4;i++)dolap(1.2+i*.6,3.8,.6,.6);}
+ if(t==='banyo'){for(let i=0;i<3;i++){r.push(['rect',.1+i*1.05,.1,.95,.95,'#fff',2.5]);r.push(['line',.1+i*1.05,.1,1.05+i*1.05,1.05]);}for(let i=0;i<3;i++)r.push(['circ',.6+i*1.05,1.9,.22]);}
+ if(t==='merdiven'){for(let i=0;i<=10;i++){r.push(['line',.3+i*.28,.3,.3+i*.28,2.0]);r.push(['line',.3+i*.28,2.3,.3+i*.28,4.0]);}r.push(['line',.3,2.15,3.1,2.15]);}
+ if(O[t])r.push(['kapi',L-1.0,.85]);
+ return r;}
+function planCiz(){
+ const kap=$('#plan');const W=Math.max(200,Math.round(kap.clientWidth));const dikey=W<600;const p=12,ek=dikey?34:0;
+ const L=KAT.A.reduce((t,x)=>t+boyu(x),0),Dk=KAT.D*2+KAT.K;
+ const sc=dikey?(W-2*p)/Dk:(W-2*p)/L;const H=Math.round(dikey?L*sc+2*p+2*ek:Dk*sc+2*p);
+ const harita=(yan,u0)=>(u,v)=>{const U=(u0+u)*sc,Vv=v*sc;
+  if(!dikey)return yan==='A'?[p+U,p+Vv]:[p+U,p+Dk*sc-Vv];
+  return yan==='A'?[p+Vv,p+ek+U]:[p+Dk*sc-Vv,p+ek+U];};
+ const kut=(m,u,v,w,h)=>{const a=m(u,v),b=m(u+w,v+h);return [Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.abs(b[0]-a[0]),Math.abs(b[1]-a[1])];};
+ const yazi=(x,y,t,a='middle')=>`<text x="${x}" y="${y}" font-family="Overpass, system-ui, sans-serif" font-size="18" font-weight="700" fill="#132B4F" text-anchor="${a}">${esc(t)}</text>`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${secim.oda?`Kat planı: ${O[secim.oda].ad} odalar taralı, bu katta ${O[secim.oda].perKat} tane`:'Kat planı: her katta 8 oda, kat banyosu ve merdiven'}"><defs><pattern id="tarama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#132B4F" stroke-width="2.5"/></pattern></defs><rect width="${W}" height="${H}" fill="#fff"/>`;
+ const kor=dikey?[p+KAT.D*sc,p+ek,KAT.K*sc,L*sc]:[p,p+KAT.D*sc,L*sc,KAT.K*sc];
+ s+=`<rect x="${kor[0]}" y="${kor[1]}" width="${kor[2]}" height="${kor[3]}" fill="#EEF2F5"/>`;
+ const plakalar=[];
+ ['A','B'].forEach(yan=>{let u0=0;KAT[yan].forEach(t=>{const Lb=boyu(t),m=harita(yan,u0);const [x,y,w,h]=kut(m,0,0,Lb,KAT.D);const sec=t===secim.oda;
+  if(sec)s+=`<rect class="tara" x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#tarama)" opacity=".38"/>`;
+  esya(t,Lb).forEach(e=>{
+   if(e[0]==='rect'){const [a,b,c,d]=kut(m,e[1],e[2],e[3],e[4]);s+=`<rect x="${a}" y="${b}" width="${c}" height="${d}" fill="${e[5]}" stroke="#132B4F" stroke-width="${e[6]||1.5}"/>`;}
+   if(e[0]==='line'){const a=m(e[1],e[2]),b=m(e[3],e[4]);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#132B4F" stroke-width="1.2"/>`;}
+   if(e[0]==='circ'){const a=m(e[1],e[2]);s+=`<circle cx="${a[0]}" cy="${a[1]}" r="${e[3]*sc}" fill="#fff" stroke="#132B4F" stroke-width="1.5"/>`;}
+   if(e[0]==='kapi'){const a=m(e[1],KAT.D),b=m(e[1]+e[2],KAT.D),c=m(e[1],KAT.D-e[2]);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="6"/><line x1="${a[0]}" y1="${a[1]}" x2="${c[0]}" y2="${c[1]}" stroke="#132B4F" stroke-width="1.5"/><path d="M${c[0]} ${c[1]} Q${b[0]+(c[0]-a[0])} ${b[1]+(c[1]-a[1])} ${b[0]} ${b[1]}" fill="none" stroke="#132B4F" stroke-width="1.2" stroke-dasharray="4 3"/>`;}
+  });
+  {const a=m(Lb*.25,0),b=m(Lb*.75,0);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="7"/><line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#132B4F" stroke-width="1.5"/>`;}
+  s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#132B4F" stroke-width="${sec?4:2.5}"/>`;
+  const etiket=O[t]?(sec?`✓ ${O[t].kisi} kişi`:`${O[t].kisi} kişi`):(t==='banyo'?'Banyo':'Merdiven');
+  const cm=m(Lb/2,O[t]?KAT.D*.5:KAT.D*.68);plakalar.push([cm[0],cm[1],etiket,sec]);
+  u0+=Lb;});});
+ plakalar.forEach(([x,y,t,sec])=>{const w=metinGen(t,18,800)+16,h=30,bx=Math.max(2,Math.min(W-w-2,x-w/2));
+  s+=`<rect class="plaka" x="${bx}" y="${y-h/2}" width="${w}" height="${h}" fill="${sec?'#132B4F':'#fff'}" stroke="#132B4F" stroke-width="2"/><text x="${bx+w/2}" y="${y+6}" font-family="Overpass, system-ui, sans-serif" font-size="18" font-weight="800" fill="${sec?'#fff':'#132B4F'}" text-anchor="middle">${esc(t)}</text>`;});
+ s+=`<rect x="${p}" y="${p+ek}" width="${dikey?Dk*sc:L*sc}" height="${dikey?L*sc:Dk*sc}" fill="none" stroke="#132B4F" stroke-width="5"/>`;
+ if(dikey){const cx=kor[0]+kor[2]/2;s+=`<line x1="${kor[0]+4}" y1="${p+ek}" x2="${kor[0]+kor[2]-4}" y2="${p+ek}" stroke="#fff" stroke-width="7"/><line x1="${kor[0]+4}" y1="${p+ek+L*sc}" x2="${kor[0]+kor[2]-4}" y2="${p+ek+L*sc}" stroke="#fff" stroke-width="7"/>`+yazi(cx,p+20,"↑ Çıkış")+yazi(cx,H-p+2,"↓ Yangın çıkışı");}
+ else{const cy=kor[1]+kor[3]/2;s+=`<line x1="${p}" y1="${kor[1]+4}" x2="${p}" y2="${kor[1]+kor[3]-4}" stroke="#fff" stroke-width="7"/><line x1="${p+L*sc}" y1="${kor[1]+4}" x2="${p+L*sc}" y2="${kor[1]+kor[3]-4}" stroke="#fff" stroke-width="7"/>`+yazi(p+10,cy+6,"← Çıkış",'start')+yazi(p+L*sc-10,cy+6,"Yangın çıkışı →",'end');}
+ kap.innerHTML=s+`</svg>`;
+ if(!AZ&&secim.oda)$$('#plan .tara').forEach((e,i)=>e.animate([{opacity:0},{opacity:.38}],{duration:500,delay:i*90,easing:'ease-out',fill:'backwards'}));
+}
+$('#plan-lejant').innerHTML=[
+ ['Yatak','<rect x="3" y="2" width="14" height="20" fill="#fff" stroke="#132B4F" stroke-width="1.5"/><rect x="5" y="4" width="10" height="5" fill="#fff" stroke="#132B4F" stroke-width="1.5"/>'],
+ ['Ranza','<rect x="3" y="2" width="14" height="20" fill="#fff" stroke="#132B4F" stroke-width="1.5"/><line x1="3" y1="2" x2="17" y2="22" stroke="#132B4F" stroke-width="1.2"/>'],
+ ['Masa','<rect x="1" y="8" width="20" height="9" fill="#fff" stroke="#132B4F" stroke-width="1.5"/>'],
+ ['Dolap','<rect x="3" y="4" width="16" height="16" fill="#fff" stroke="#132B4F" stroke-width="1.5"/><path d="M3 4 19 20M19 4 3 20" stroke="#132B4F" stroke-width="1.2"/>'],
+ ['Duş','<rect x="3" y="4" width="16" height="16" fill="#fff" stroke="#132B4F" stroke-width="2.5"/><path d="M3 4 19 20" stroke="#132B4F" stroke-width="1.2"/>'],
+ ['Pencere','<line x1="1" y1="8" x2="21" y2="8" stroke="#132B4F" stroke-width="2.5"/><line x1="1" y1="12" x2="21" y2="12" stroke="#132B4F" stroke-width="1.5"/><line x1="1" y1="16" x2="21" y2="16" stroke="#132B4F" stroke-width="2.5"/>'],
+ ['Seçili oda','<rect x="2" y="2" width="20" height="20" fill="url(#lj-t)" stroke="#132B4F" stroke-width="3"/>']
+].map(([a,g])=>`<li><svg width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Plan işareti: ${a}">${a==='Seçili oda'?'<defs><pattern id="lj-t" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#132B4F" stroke-width="2"/></pattern></defs>':''}${g}</svg>${a}</li>`).join('');
+
+function odaKartCiz(){
+ const k=secim.oda,c=$('#oda-kart');
+ if(!k){
+  c.innerHTML=`<p class="ipucu">Bir oda tipi seç: fotoğrafı ve ayrıntısı burada açılır.</p><div class="kucukler">${ODA_SIRA.map(x=>`<button type="button" class="sec kucuk" data-oda="${x}" aria-pressed="false"><img src="${O[x].img}" alt="" width="1216" height="832" loading="lazy"><span>${O[x].ad}</span></button>`).join('')}</div><table class="kiyas"><thead><tr><th scope="col">Oda</th><th scope="col">Aylık</th><th scope="col">Boş yatak</th></tr></thead><tbody>${ODA_SIRA.map(x=>`<tr><th scope="row">${O[x].ad}</th><td class="tl">${tl(O[x].aylik)}</td><td class="tl">${O[x].bos} / ${yatak(x)}</td></tr>`).join('')}</tbody></table>`;
+  $('#oda-ozellik').innerHTML=(`<dt>Her katta</dt><dd>${ODA_SIRA.map(x=>`${O[x].perKat} oda ${O[x].ad}`).join(', ')}</dd><dt>Toplam</dt><dd>${toplamYatak} yatak, ${toplamBos} tanesi boş</dd><dt>Zemin kat</dt><dd>Giriş, yemekhane, etüt ve misafir salonu</dd>`);
+  return;}
+ const o=O[k],dolu=yatak(k)-o.bos;
+ c.innerHTML=`<figure><img src="${o.img}" alt="${esc(o.alt)}" width="1216" height="832"><figcaption><span class="ornek">Örnek görsel</span>${o.ad} oda, ${o.m2} m².</figcaption></figure>
+  <div class="oda-bas"><h3>${o.ad} oda</h3><p class="oda-fiyat" style="margin:0">${tl(o.aylik)} <small>aylık, kişi başı</small></p></div>
+  <p style="margin:12px 0 0"><b>Boş yatak: ${o.bos} / ${yatak(k)}</b></p>
+  <div class="yataklar" aria-hidden="true">${Array.from({length:yatak(k)},(_,i)=>`<i class="${i<dolu?'dolu':''}"></i>`).join('')}</div>
+  <p class="not" style="margin-top:4px">İçi dolu kare: dolu yatak. İçi boş kare: boş yatak.</p>
+  <a class="dugme" href="#ziyaret" style="width:100%;margin-top:14px">Yurdu gör: gün seç</a>`;
+ $('#oda-ozellik').innerHTML=`<dt>Alan</dt><dd>${o.m2} m²</dd><dt>Yatak</dt><dd>${o.kisi===4?'2 ranza, 4 yatak':o.kisi===2?'2 tek kişilik yatak':'1 tek kişilik yatak'}</dd><dt>Banyo</dt><dd>${o.banyo}</dd><dt>Çalışma</dt><dd>${o.calisma}</dd><dt>Dolap</dt><dd>${o.dolap}</dd><dt>Bu katta</dt><dd>${o.perKat} oda; ${YURT.katSayi} katta ${o.perKat*YURT.katSayi} oda</dd>`;
+ if(!AZ)c.firstElementChild.animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});
+}
+
+/* ---------- ÜCRET ---------- */
+function girisAylari(){const b=new Date();let y=b.getFullYear(),m=b.getMonth();if(m>=5&&m<=7)m=YURT.donem.basAy;
+ const r=[];for(let i=0;i<YURT.donem.secenekAy;i++){const mm=(m+i)%12,yy=y+Math.floor((m+i)/12);if(mm>=5&&mm<=7)break;
+  const kalan=mm>=8?(12-mm)+6:6-mm;r.push({v:`${yy}-${mm}`,ad:AYLAR[mm],yil:yy,ay:mm,kalan});}return r;}
+const AY_SEC=girisAylari();secim.ay=AY_SEC[0].v;
+dugmeler($('#aylar'),AY_SEC.map(a=>[a.v,`${a.ad} <small>${a.kalan} ay</small>`]),'ay');
+const ODEME={pesin:`Peşin <small>%${YURT.donem.pesinYuzde} indirim</small>`,aylik:"Her ay",taksit:`${YURT.donem.taksit} taksit`};
+dugmeler($('#odemeler'),Object.entries(ODEME),'odeme');
+$('#kiyas tbody').innerHTML=ODA_SIRA.map(k=>`<tr><th scope="row">${O[k].ad}</th><td class="tl">${tl(O[k].aylik)}</td><td>${O[k].neden} ${O[k].m2} m².</td></tr>`).join('');
+$('#dahil').innerHTML=YURT.dahil.map(d=>`<li><span>${d}</span></li>`).join('');
+$('#ek').innerHTML=YURT.ek.map(([a,b])=>`<li><div><b>${a}</b><br><span>${b}</span></div></li>`).join('');
+function hesap(k,a,od){const o=O[k],D=YURT.donem,ay=AY_SEC.find(x=>x.v===a),n=ay.kalan,top=o.aylik*n,dep=o.aylik*D.depozitoAy;
+ const r={aylik:o.aylik,n,top,dep,ay};
+ if(od==='pesin'){r.ind=top*D.pesinYuzde/100;r.odenecek=top-r.ind;r.ilk=r.odenecek+dep;}
+ if(od==='aylik'){r.odenecek=top;r.ilk=o.aylik+dep;}
+ if(od==='taksit'){r.tk=top/D.taksit;r.odenecek=top;r.ilk=r.tk+dep;}
+ r.tam=o.aylik*D.ay;return r;}
+function hesapKural(r){const D=YURT.donem;return `<p class="kural"><b>Kural:</b> Dönem eylülden hazirana ${D.ay} aydır, yaz ayrıdır. Ücret = aylık ücret × kalan ay. Peşin ödersen %${D.pesinYuzde} indirim. Depozito ${D.depozitoAy} aylık ücrettir, çıkışta ${D.iadeGun} iş günü içinde geri verilir.${r?` Tam dönem: ${tl(r.tam)}.`:''}</p>`;}
+function odemeTutar(){// ödeme düğmelerinde tutar (kör tur 12-05: 'düğmede tutar yok, sonuç aşağıda')
+ $$('#odemeler [data-odeme]').forEach(btn=>{const od=btn.dataset.odeme;let s=btn.querySelector('.tutar');if(!s){s=document.createElement('small');s.className='tutar';btn.append(s);}
+  if(!secim.oda){s.textContent='';return;}const r=hesap(secim.oda,secim.ay,od);
+  s.textContent=od==='pesin'?`tek sefer ${tl(r.odenecek)}`:od==='aylik'?`ayda ${tl(r.aylik)}`:`${YURT.donem.taksit} × ${tl(r.tk)}`;});}
+function hesapCiz(){const h=$('#hesap'),D=YURT.donem;odemeTutar();
+ if(!secim.oda){h.innerHTML=`<div class="hesap-bas"><b>Hesap</b><span>KDV dahil</span></div><p class="kural" style="border-top:0">Önce oda tipini seç. Aylık ücret, kalan ay, indirim, taksit ve depozito burada hesaplanır.</p>`+hesapKural();return;}
+ const r=hesap(secim.oda,secim.ay,secim.odeme),o=O[secim.oda],son=AYLAR[(D.basAy+D.ay-1)%12];
+ let sat=`<div><dt>Aylık ücret</dt><dd>${tl(r.aylik)}</dd></div>
+  <div><dt>Kalan ay</dt><dd>${r.ay.ad}–${son}: ${r.n} ay</dd></div>
+  <div><dt>Dönem toplamı</dt><dd>${tl(r.top)}<small>${r.aylik.toLocaleString('tr-TR')} × ${r.n}</small></dd></div>`;
+ if(secim.odeme==='pesin')sat+=`<div><dt>Peşin indirimi %${D.pesinYuzde}</dt><dd>−${tl(r.ind)}</dd></div><div><dt>Peşin ödenecek</dt><dd>${tl(r.odenecek)}</dd></div>`;
+ if(secim.odeme==='aylik')sat+=`<div><dt>Her ay ödenecek</dt><dd>${tl(r.aylik)}<small>her ayın ${D.odemeGun}'ine kadar</small></dd></div>`;
+ if(secim.odeme==='taksit')sat+=`<div><dt>${D.taksit} taksit</dt><dd>${tl(r.tk)}<small>${r.top.toLocaleString('tr-TR')} ÷ ${D.taksit}</small></dd></div>`;
+ sat+=`<div><dt>Depozito</dt><dd>${tl(r.dep)}<small>çıkışta geri verilir</small></dd></div>
+  <div class="toplam"><dt>Kayıtta ödenen</dt><dd id="ilk-odeme">${tl(r.ilk)}</dd></div>`;
+ h.innerHTML=`<div class="hesap-bas"><b>${o.ad} oda</b><span>KDV dahil</span></div><dl>${sat}</dl>`+hesapKural(r);
+ if(!AZ)$('#ilk-odeme').animate([{transform:'translateY(-6px)',opacity:.2},{transform:'none',opacity:1}],{duration:320,easing:'ease-out'});
+}
+
+/* ---------- ZİYARET ---------- */
+const TUR={yerinde:["Yurda gel","Odayı ve ortak alanları görevliyle gez."],goruntulu:["Görüntülü gez","WhatsApp görüntülü arama: görevli gezdirir."]};
+radyolar($('#turler'),Object.entries(TUR).map(([k,[a,b]])=>[k,`<b>${a}</b><span>${b}</span>`]),'tur');
+const gunYaz=g=>{const d=new Date(g+"T12:00:00");return d.toLocaleDateString('tr-TR',{day:'numeric',month:'long'})+" "+d.toLocaleDateString('tr-TR',{weekday:'long'});};
+(function(){const b=new Date(),l=[];for(let i=1;i<=YURT.turGun;i++){const d=new Date(b);d.setDate(b.getDate()+i);l.push([d.toLocaleDateString('sv'),`<b>${d.getDate()}</b><span>${d.toLocaleDateString('tr-TR',{weekday:'short'})}</span>`]);}
+ radyolar($('#gunler'),l,'gun');})();
+radyolar($('#saatler-sec'),YURT.turSaat.map(s=>[s,s]),'saat');
+$('#uni').innerHTML=`<option value="">Seçmedim</option>`+YURT.kampus.map(c=>`<option value="${c.k}">${c.ad}</option>`).join('');
+const odaAd=()=>secim.odaSecildi&&secim.oda?O[secim.oda].ad:"henüz seçmedim";
+const uniAd=()=>{const c=YURT.kampus.find(k=>k.k===secim.uni);return c?c.ad:"henüz seçmedim";};
+function mesaj(){const ad=$('#ad').value.trim();
+ return `Merhaba ${KURUM.ad}, ${gunYaz(secim.gun)} saat ${secim.saat} için yurdu ${secim.tur==='goruntulu'?'görüntülü aramayla':'yerinde'} görmek istiyorum.${secim.odaSecildi?` Oda: ${odaAd()}.`:''}${secim.uni?` Üniversite: ${uniAd()}.`:''}${ad?` Adım: ${ad}.`:''}`;}
+const hazir=()=>!!(secim.gun&&secim.saat);
+const waUrl=()=>(KURUM.wa?`https://wa.me/${KURUM.wa.replace(/\D/g,'')}`:"https://wa.me/")+"?text="+encodeURIComponent(mesaj());
+function kartCiz(salla){const a=$('#kart-ana');
+ if(hazir()){a.classList.remove('bos');a.textContent=`${gunYaz(secim.gun)}, saat ${secim.saat}`;$('#mesajda').innerHTML=`<b>Mesajda:</b>${esc(mesaj())}`;}
+ else{a.classList.add('bos');a.textContent="Gün ve saat seçince kartın burada hazırlanır.";$('#mesajda').innerHTML=`<b>Mesajda:</b>Gün ve saat seçince mesajın burada yazılır.`;}
+ {const kd=$('#cubuk-dugme');if(kd)kd.textContent=hazir()?`WhatsApp'tan yaz: ${new Date(secim.gun+'T12:00:00').toLocaleDateString('tr-TR',{day:'numeric',month:'short'})} ${secim.saat}`:'Yurdu gör: gün seç';}
+ $('#yanki').textContent=hazir()?`Seçtiğin: ${gunYaz(secim.gun)}, saat ${secim.saat}`:(secim.gun?`Seçtiğin gün: ${gunYaz(secim.gun)}. Şimdi saat seç.`:(secim.saat?`Seçtiğin saat: ${secim.saat}. Şimdi gün seç.`:'Henüz gün ve saat seçmedin.'));
+ $('#kart-tur').textContent=(TUR[secim.tur]||TUR.yerinde)[0];$('#kart-oda').textContent=odaAd();$('#kart-uni').textContent=uniAd();
+ if(salla&&!AZ)a.animate([{transform:'scale(.9)',opacity:.3},{transform:'none',opacity:1}],{duration:380,easing:'cubic-bezier(.3,1.4,.5,1)'});}
+function uyar(){const u=$('#uyari');u.classList.add('goster');const uzak=Math.abs(u.getBoundingClientRect().top)>innerHeight*1.5;u.scrollIntoView({behavior:(AZ||uzak)?'instant':'smooth',block:'start'});// uzaktan gelince anında: uyarı yumuşak kaydırma bitmeden ekranda olsun (kapı S04, 12-05)
+ const g=$('#gunler input');g&&g.focus({preventScroll:true});}
+(function(){const b=new Date(),l=[];for(let i=1;l.length<3&&i<=YURT.turGun;i++){const d=new Date(b);d.setDate(b.getDate()+i);for(const t of YURT.turSaat){if(l.length<3)l.push([d.toLocaleDateString('sv'),t,d]);}}
+ $('#hizli').innerHTML=l.map(([g,t,d])=>`<button type="button" class="sec" data-hizli="${g}|${t}" aria-pressed="false"><b>${d.toLocaleDateString('tr-TR',{day:'numeric',month:'short'})}</b> ${d.toLocaleDateString('tr-TR',{weekday:'short'})} ${t}</button>`).join('');
+ $('#hizli').addEventListener('click',e=>{const k=e.target.closest('[data-hizli]');if(!k)return;const [g,t]=k.dataset.hizli.split('|');
+  secim.gun=g;secim.saat=t;secim.dokundu=true;$$('#hizli [data-hizli]').forEach(x=>x.setAttribute('aria-pressed',String(x===k)));
+  const gi=$(`#gunler input[value="${g}"]`),si=$(`#saatler-sec input[value="${t}"]`);gi&&(gi.checked=true);si&&(si.checked=true);
+  $('#uyari').classList.remove('goster');kartCiz(true);$('#kart').scrollIntoView({behavior:AZ?'auto':'smooth',block:'start'});});})();
+$('#cubuk-dugme').addEventListener('click',e=>{if(hazir()&&secim.dokundu){e.preventDefault();window.open(waUrl(),'_blank','noopener');}});
+$('#ziyaret-form').addEventListener('submit',e=>{e.preventDefault();if(!hazir()){uyar();return;}window.open(waUrl(),'_blank','noopener');});
+$('#ad').addEventListener('input',()=>kartCiz(false));
+$('#uni').addEventListener('change',e=>{secim.uni=e.target.value;hepsi();rotaCiz();kartCiz(false);});
+
+/* ---------- SAATLER ---------- */
+dugmeler($('#gun-turu'),Object.entries(S).map(([k,v])=>[k,v.ad]),'gunturu');
+const dk=hm=>{const [h,m]=hm.split(':').map(Number);return h*60+m;};
+const kay=hm=>{let v=dk(hm)/60-7;if(v<0)v+=24;return v;};           // 07:00 → 0
+const kaySon=hm=>{const v=kay(hm);return v===0?24:v;};
+function saatCiz(){
+ const kap=$('#saat-cizim'),W=Math.max(200,Math.round(kap.clientWidth)),G=S[secim.gunTuru],dar=W<330,bir=22,ust=16,H=24*bir+ust*2;
+ const cokDar=W<260,x0=dar?10:76,bw=cokDar?36:60,lw=bw/3,y=v=>ust+v*bir;
+ const yazi=(x,yy,t,o={})=>`<text x="${x}" y="${yy}" font-family="${o.m?'Overpass, system-ui, sans-serif':'Overpass, system-ui, sans-serif'}" font-size="18" font-weight="${o.w||600}" fill="#132B4F" text-anchor="${o.a||'start'}">${esc(t)}</text>`;
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${G.ad}: kahvaltı ${G.kahvalti.join('–')}, ziyaret ${G.ziyaret.join('–')}, akşam yemeği ${G.aksam.join('–')}, sessiz saat ${G.sessiz[0]}'da başlar, son giriş ${G.sonGiris}"><defs>
+  <pattern id="d-yemek" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#132B4F"/></pattern>
+  <pattern id="d-sessiz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#132B4F" stroke-width="2.5"/></pattern></defs><rect width="${W}" height="${H}" fill="#fff"/>`;
+ for(let h=0;h<=24;h+=3){const yy=y(h);s+=`<line x1="${x0}" y1="${yy}" x2="${x0+bw}" y2="${yy}" stroke="#C8D2DE" stroke-width="1"/>`;if(!dar)s+=yazi(x0-10,yy+6,`${String((h+7)%24).padStart(2,'0')}:00`,{m:1,a:'end',w:500});}
+ const parca=(lane,a,b,f)=>{const ya=y(kay(a)),yb=y(kaySon(b));return `<rect x="${x0+lane*lw}" y="${ya}" width="${lw}" height="${yb-ya}" fill="${f}" stroke="#132B4F" stroke-width="1.5"/>`;};
+ s+=parca(0,...G.kahvalti,'url(#d-yemek)')+parca(0,...G.aksam,'url(#d-yemek)')+parca(1,...G.ziyaret,'#C8D2DE')+parca(2,...G.sessiz,'url(#d-sessiz)');
+ s+=`<rect x="${x0}" y="${ust}" width="${bw}" height="${24*bir}" fill="none" stroke="#132B4F" stroke-width="2.5"/>`;
+ const ys=y(kay(G.sonGiris));s+=`<line x1="${x0-6}" y1="${ys}" x2="${x0+bw+6}" y2="${ys}" stroke="#132B4F" stroke-width="5"/>`;
+ const n=new Date(),nv=kay(`${n.getHours()}:${n.getMinutes()}`);s+=`<path d="M${x0+bw+2} ${y(nv)} l12 -8 v16 z" fill="#F5C518" stroke="#132B4F" stroke-width="2"/>`;
+ const et=[[kay(G.kahvalti[0]),'Kahvaltı',G.kahvalti.join('–'),'yemek'],[kay(G.ziyaret[0]),'Ziyaret saati',G.ziyaret.join('–'),'ziyaret'],[kay(G.aksam[0]),'Akşam yemeği',G.aksam.join('–'),'yemek'],[kay(G.sessiz[0]),'Sessiz saat',`${G.sessiz[0]}–${G.sessiz[1]}`,'sessiz'],[kay(G.sonGiris),'Son giriş',G.sonGiris,'son']].sort((a,b)=>a[0]-b[0]);
+ const lx=x0+bw+(dar?22:34);let son=-99;
+ et.forEach(([v,ad,zaman,d])=>{const ly=Math.max(y(v)-6,son+54);son=ly;
+  const sw=d==='son'?`<rect x="${lx}" y="${ly+3}" width="18" height="18" fill="#fff"/><line x1="${lx}" y1="${ly+12}" x2="${lx+18}" y2="${ly+12}" stroke="#132B4F" stroke-width="5"/>`:`<rect x="${lx}" y="${ly+3}" width="18" height="18" fill="${d==='yemek'?'url(#d-yemek)':d==='sessiz'?'url(#d-sessiz)':'#C8D2DE'}" stroke="#132B4F" stroke-width="1.5"/>`;
+  s+=`<path d="M${x0+bw+(d==='son'?6:0)} ${y(v)} L${lx-6} ${ly+12}" stroke="#3B4D66" stroke-width="1.2" fill="none"/>`+sw+(cokDar?'':yazi(lx+26,ly+19,ad,{w:800})+yazi(lx+26,ly+42,zaman,{m:1,w:500}));});
+ // çok dar ekranda (≤260 px) yazılar çizimin altında HTML listede: 18 px korunur, taşma olmaz
+ kap.innerHTML=s+`</svg>`+(cokDar?`<ul class="lejant" style="padding:0 10px 10px;flex-direction:column">${et.map(([,ad,zaman])=>`<li><b>${ad}</b> ${zaman}</li>`).join('')}</ul>`:'');
+ const nd=n.getHours()*60+n.getMinutes(),ara=([a,b])=>{const A=dk(a),B=dk(b);return A<=B?nd>=A&&nd<B:nd>=A||nd<B;};
+ const saatYaz=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`,gunAd=n.toLocaleDateString('tr-TR',{weekday:'long'});
+ const durum=[];if(ara(G.kahvalti))durum.push(`kahvaltı ${G.kahvalti[1]}'a kadar`);if(ara(G.aksam))durum.push(`akşam yemeği ${G.aksam[1]}'a kadar`);
+ durum.push(ara(G.ziyaret)?`ziyaret saati açık, ${G.ziyaret[1]}'e kadar`:`ziyaret saati kapalı, ${G.ziyaret[0]}'da açılır`);if(ara(G.sessiz))durum.push('sessiz saat');
+ saatTablo();
+ $('#simdi').innerHTML=`<b>ŞU AN ${saatYaz}, ${gunAd.toLocaleUpperCase('tr-TR')}</b>${G.ad} saatlerine göre ${durum.join('; ')}. Çubuktaki sarı üçgen şu anı gösterir.`;
+}
+function saatTablo(){const sat=[['Kahvaltı',g=>g.kahvalti.join('–')],['Akşam yemeği',g=>g.aksam.join('–')],['Ziyaret',g=>g.ziyaret.join('–')],['Sessiz saat',g=>g.sessiz.join('–')],['Son giriş',g=>g.sonGiris]];
+ $('#saat-tablo').innerHTML=`<thead><tr><th scope="col"></th>${Object.entries(S).map(([k,g])=>`<th scope="col"><span${k===secim.gunTuru?' class="isaretli"':''}>${g.ad}</span></th>`).join('')}</tr></thead><tbody>${sat.map(([a,f])=>`<tr><th scope="row">${a}</th>${Object.entries(S).map(([k,g])=>`<td class="tl"${k===secim.gunTuru?' style="font-weight:800"':''}>${f(g)}</td>`).join('')}</tr>`).join('')}</tbody>`;}
+$('#kurallar').innerHTML=[
+ `Son giriş hafta içi ${S.ici.sonGiris}, cuma ve cumartesi gecesi ${S.sonu.sonGiris}.`,
+ `Son girişe gelmeyen öğrenciyi görevli arar. Ulaşamazsa veliyi arar.`,
+ `Gece dışarıda kalmak için veli yazılı izin verir.`,
+ `Misafirler ${S.ici.ziyaret[0]}–${S.ici.ziyaret[1]} arası zemin kattaki misafir salonunda ağırlanır. Odalara misafir çıkmaz.`,
+ `Sessiz saatte koridorda ve odalarda yüksek ses olmaz. Etüt salonu açıktır.`
+].map(t=>`<li>${t}</li>`).join('');
+
+/* ---------- GÜVEN, YAŞAM, SSS ---------- */
+$('#notlar').innerHTML=[
+ ["İzin",`Gençlik ve Spor Bakanlığı izinli özel kız öğrenci yurdu. İzin no: ${YURT.izinNo}. Belge girişte asılı.`],
+ ["Deprem raporu",`Binanın deprem dayanıklılık raporu var. Rapor tarihi: ${YURT.depremTarih}. Ziyarette görebilirsin.`],
+ ["Kadın görevli","Girişte gece gündüz kadın güvenlik görevlisi var. Kapı kartla açılır."],
+ ["Kamera",`Bina girişinde ve koridorlarda kamera var. Odalarda ve banyolarda kamera yok. Kayıtlar ${YURT.kameraGun} gün saklanır.`],
+ ["Veliye bilgi","Geç girişte ve hastalıkta veli aranır. Veli, yurt müdürünün telefonunu kayıtta alır."],
+ ["Çıkışlar","Her katın iki ucunda çıkış var: merdiven ve yangın merdiveni. Kat planında ikisi de yazılı."]
+].map(([a,b],i)=>`<li><span class="n">NOT ${i+1}</span><div><b>${a}</b><p>${b}</p></div></li>`).join('');
+$('#olanak').innerHTML=[
+ ["catal","Kahvaltı ve akşam yemeği",`Yurdun kendi mutfağında yapılır. Akşam yemeği ${S.ici.aksam.join('–')}. Kahvaltı saati Saatler bölümünde.`],
+ ["kitap","Etüt salonu","Bölmeli masalar, her yerde lamba ve priz. Sessiz saatte de açık."],
+ ["wifi","İnternet","Her katta kablosuz bağlantı, etüt salonunda kablolu."],
+ ["gomlek","Çamaşır","Haftada 2 makine, kurutma odası ve ütü masası."],
+ ["anahtar","Temizlik","Odalar haftada bir, banyolar ve ortak alanlar her gün temizlenir."],
+ ["kalkan","Kartlı giriş","Her öğrencinin kendi giriş kartı var."]
+].map(([i,a,b])=>`<li><svg aria-hidden="true"><use href="#i-${i}"/></svg><div><b>${a}</b><span>${b}</span></div></li>`).join('');
+const D_=YURT.donem;
+$('#sss-liste').innerHTML=[
+ ["Ücrete ne dahil, ek ücret var mı?",`Dahil: ${YURT.dahil.join(', ').toLocaleLowerCase('tr-TR')}. Ayrıca ödenen yalnız istersen aldığın şeyler: ${YURT.ek.map(e=>e[0].toLocaleLowerCase('tr-TR')).join(' ve ')}. Listede olmayan bir ücret istenmez.`],
+ ["Son giriş saati kaç? Geç kalırsam ne olur?",`Hafta içi ${S.ici.sonGiris}, cuma ve cumartesi gecesi ${S.sonu.sonGiris}. Geç kalırsan görevli seni arar; ulaşamazsa veliyi arar.`],
+ ["Güvenlik nasıl?","Girişte gece gündüz kadın güvenlik görevlisi var, kapı kartla açılır. Girişte ve koridorlarda kamera var; odalarda ve banyolarda yok."],
+ ["Ailem ziyarete gelebilir mi, gece kalabilir mi?",`Ziyaret ${S.ici.ziyaret[0]}–${S.ici.ziyaret[1]} arası, zemin kattaki misafir salonunda. Misafir gece kalamaz.`],
+ ["Depozito ne zaman geri verilir?",`Depozito ${D_.depozitoAy} aylık ücrettir. Çıkışta oda hasarsız teslim edilince ${D_.iadeGun} iş günü içinde geri verilir.`],
+ ["Oda arkadaşımla anlaşamazsam oda değişir mi?","Boş yatak varsa değişir. Önce müdürle birlikte konuşursunuz, sonra oda değişikliği yapılır."],
+ ["Üniversiteme kaç dakika?",YURT.kampus.map(c=>`${c.ad} ${c.dk} dk`).join(', ')+". En üstteki çizimde okulunu seçince yol görünür."],
+ ["Yemek var mı, mutfak var mı?","Kahvaltı ve akşam yemeği ücrete dahil. Yurdun kendi mutfağında yapılır. Her katta çay ocağı ve buzdolabı var."],
+ ["Yurt izinli mi, kime bağlı?",`Gençlik ve Spor Bakanlığı izinli özel kız öğrenci yurdu. Başka bir kuruma ya da gruba bağlı değil. İzin no: ${YURT.izinNo}.`],
+ ["Bina depreme dayanıklı mı? Binayı görebilir miyim?",`Binanın deprem dayanıklılık raporu var, tarihi ${YURT.depremTarih}. Raporu ziyarette görebilirsin. Ziyaret için yukarıdan gün seç.`]
+].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* ---------- TEK SEÇİM DURUMU ---------- */
+function hepsi(){basili('uni',secim.uni);basili('oda',secim.oda);basili('ay',secim.ay);basili('odeme',secim.odeme);basili('gunturu',secim.gunTuru);$('#uni').value=secim.uni;}
+document.addEventListener('click',e=>{const b=e.target.closest('.sec');if(!b)return;const d=b.dataset;
+ if(d.uni!==undefined){secim.uni=d.uni;rotaCiz();kartCiz(false);}
+ if(d.oda!==undefined){secim.oda=d.oda;secim.odaSecildi=true;planCiz();odaKartCiz();hesapCiz();kartCiz(false);}
+ if(d.ay!==undefined){secim.ay=d.ay;hesapCiz();}
+ if(d.odeme!==undefined){secim.odeme=d.odeme;hesapCiz();}
+ if(d.gunturu!==undefined){secim.gunTuru=d.gunturu;saatCiz();}
+ if(hazir())$('#uyari').classList.remove('goster');
+ hepsi();});
+document.addEventListener('change',e=>{const t=e.target;if(t.type!=='radio'||!['tur','gun','saat'].includes(t.name))return;secim[t.name]=t.value;if(t.name!=='tur')secim.dokundu=true;kartCiz(t.name!=='tur');if(hazir())$('#uyari').classList.remove('goster');});
+function ciz(){rotaCiz();planCiz();saatCiz();}
+odaKartCiz();hesapCiz();kartCiz(false);hepsi();ciz();
+let gen=innerWidth;addEventListener('resize',()=>{if(innerWidth===gen)return;gen=innerWidth;clearTimeout(ciz.t);ciz.t=setTimeout(ciz,150);});
+document.fonts&&document.fonts.ready.then(ciz);
+
+/* ---------- KAYDIRMA, ÇUBUK, HAREKET ---------- */
+const ustMu=()=>document.body.classList.toggle('sayfa-basi',scrollY<80);ustMu();addEventListener('scroll',ustMu,{passive:true});
+{const uy=$('#ust-yapiskan');const f=()=>uy.classList.toggle('acik',scrollY>560);addEventListener('scroll',f,{passive:true});f();}
+if('IntersectionObserver' in window){
+ // çubuk, ziyaret bölümü ya da giriş düğmesi ekrandayken gizli (kör tur 12-05: ziyaret bölümünde aynı düğmeyi ikinci kez gösteriyordu)
+ const gorunen=new Set();const cio=new IntersectionObserver(es=>{es.forEach(x=>x.isIntersecting?gorunen.add(x.target):gorunen.delete(x.target));document.body.classList.toggle('dugme-gorunur',gorunen.size>0);},{threshold:0,rootMargin:'0px 0px -120px 0px'});
+ ['#ziyaret','#giris-dugme'].forEach(s=>{const e=$(s);e&&cio.observe(e);});
+ if(!AZ){const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;io.unobserve(x.target);
+   x.target.animate([{opacity:.001,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:500,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});}),{threshold:.15});
+  $$('.notlar li,.yorum,.olanak li,.yasam figure,.yasam-iki figure,.kurallar li').forEach(el=>io.observe(el));}
+}
+</script>
+</body>
+</html>
