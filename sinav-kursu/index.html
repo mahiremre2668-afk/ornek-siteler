@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@500..900&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Yay Payı Kurs Merkezi","description":"LGS ve YKS hazırlık, sınıfta en fazla 8 öğrenci","address":{"@type":"PostalAddress","streetAddress":"Zeytinlik Mah. Fişekhane Cad. No: 14 Kat: 2","addressLocality":"Bakırköy","addressRegion":"İstanbul","addressCountry":"TR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:30","closes":"18:00"}]}
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Yay Payı Kurs Merkezi","description":"LGS ve YKS hazırlık, sınıfta en fazla 8 öğrenci","address":{"@type":"PostalAddress","streetAddress":"Zeytinlik Mah. Fişekhane Cad. No: 0 Kat: 2","addressLocality":"Bakırköy","addressRegion":"İstanbul","addressCountry":"TR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"09:30","closes":"18:00"}]}
 </script>
 <style>
 :root{
@@ -155,6 +155,18 @@ h1,h2{hyphens:auto}
 .blok.deneme .saat,.blok.deneme .hoca{color:#E2DED6}
 .blok.koc{background:var(--beyaz);border-width:3px}
 .blok.koc strong::before{content:"KOÇ · ";font-weight:900}
+.blok.deneme strong::before{content:"DENEME · ";font-weight:900}
+/* hafta şeridi: hafta tek bakışta, güne dokun → o günün dersleri (kör tur 12-05: liste 3 ekran sürüyordu) */
+.serit-hafta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:10px;border-bottom:1.5px solid var(--murekkep);background:var(--kagit)}
+.serit-hafta button{appearance:none;display:grid;align-content:start;gap:2px;min-height:76px;padding:8px 6px;border:1.5px solid var(--murekkep);border-radius:8px;background:var(--beyaz);color:var(--murekkep);font:inherit;text-align:left;cursor:pointer}
+.serit-hafta button b{font:800 19px/1.1 var(--dar);font-stretch:90%}
+.serit-hafta button span{font-size:16px;font-weight:600;line-height:1.2;color:var(--grafit)}
+.serit-hafta button.yok{background:var(--kagit)}
+.serit-hafta button.yok span{font-weight:500}
+.serit-hafta button[aria-pressed="true"]{background:var(--koyu);color:var(--kagit);box-shadow:inset 0 0 0 2px var(--kagit)}
+.serit-hafta button[aria-pressed="true"] span{color:#E2DED6}
+@media (max-width:999px){.hafta .gun{display:none}.hafta .gun.secili{display:grid}}
+@media (min-width:1000px){.serit-hafta{grid-template-columns:repeat(7,minmax(0,1fr))}.serit-hafta{display:none}}
 .hafta-alt{display:grid;gap:10px;padding:14px;border-top:1.5px solid var(--murekkep);background:var(--kagit)}
 .bos-gunler{margin:0;font-size:18px;color:var(--grafit);font-weight:500}
 .ucret-satir{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px}
@@ -448,16 +460,16 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 <div><b id="o-deneme">0</b><span id="o-deneme-y">deneme</span></div>
 <div><b>1</b><span>birebir koç görüşmesi</span></div>
 </div>
+<div class="serit-hafta" id="serit-hafta" role="group" aria-label="Gün seç"></div>
 <div class="hafta" id="hafta"></div>
 <div class="hafta-alt">
 <p class="bos-gunler" id="bos-gunler"></p>
 <div class="ucret-satir"><span>Bu programın yıllık ücreti, KDV dahil</span><b id="o-ucret">0 TL</b></div>
 <span class="bos-gunler" id="o-taksit"></span>
-<div class="lejant" aria-hidden="true"><span><em class="l-d"></em>Sınıf dersi</span><span><em class="l-x"></em>Deneme sınavı</span><span><em class="l-k"></em>Birebir koç</span></div>
 </div>
 </div>
 <p class="bos-gunler" id="yks-not" style="margin-top:12px" hidden>Bu dönem açık YKS grupları: 11. sınıf sayısal, 12. sınıf sayısal ve eşit ağırlık, mezun sayısal. Sözel ve diğer gruplar 5 başvuru olunca açılır.</p>
-<div class="program-dugme"><a class="dugme" href="#tespit" id="programdan-tespit">Bu sınıfla randevu iste</a></div>
+<div class="program-dugme"><a class="dugme" href="#tespit" id="programdan-tespit">Bu sınıfı randevu formuna ekle</a></div>
 </section>
 
 <section class="b kap" id="karne" aria-labelledby="s-karne">
@@ -483,7 +495,7 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 <li><span>Matematik: olasılık</span><span>−2 net</span></li>
 </ul>
 </div>
-<p class="kalem-not">Koç notu: Perşembe 19:40 etütte üslü ifadeler, Ozan Bey'in nöbeti.</p>
+<p class="kalem-not">Koç notu: bu hafta etütte üslü ifadeler tekrarı, matematik öğretmeni Kerem Bey'le.</p>
 </div>
 <ol class="adimlar">
 <li><div><h3>Seviye tespiti</h3><p>Sınıfa göre seçilmiş sorularla 60 dakika. Hangi konuda kaç net kaybedildiği çıkar.</p></div></li>
@@ -566,7 +578,7 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 <div><h2 id="s-sss">Aklınıza takılan var mı?</h2><p class="giris-yazi">Cevabını bulamadığınız soruyu WhatsApp mesajınıza ekleyin, kurum aynı gün yazar.</p><a class="dugme sss-dugme" href="#tespit">Saat seçip randevu iste</a></div>
 <div class="sss">
 <details><summary>Neden derece yapan öğrenci listesi yok?</summary><p>Öğrencilerimizin adını, fotoğrafını ve puanını tanıtımda kullanmıyoruz. İlerlemeyi her öğrencinin kendi karnesiyle yalnız kendi velisine gösteriyoruz.</p></details>
-<details><summary>Seviye tespiti gerçekten ücretsiz mi?</summary><p>Evet, kayıt şartı yok. Tespitten hemen sonra nöbetçi koçla sonucu konuşursunuz. Hafta sonu nöbetçi koç Gamze Hanım'dır.</p></details>
+<details><summary>Seviye tespiti gerçekten ücretsiz mi?</summary><p>Evet, kayıt şartı yok. Tespitten hemen sonra nöbetçi koçla sonucu konuşursunuz. Hafta sonu da bir koç nöbettedir.</p></details>
 <details><summary>Okul saatleriyle çakışır mı?</summary><p>Hafta içi dersler okul çıkışı 16:30'da başlar. Hafta sonu sabah ve öğlen bloklar var. Mezun grubu hafta içi gündüz okur.</p></details>
 <details><summary>Bir ders kaç dakika, haftada kaç saat?</summary><p>Bir ders 80 dakika. Programa göre haftada 3 ile 9 ders arası; seçtiğiniz sınıfın haftası yukarıdaki programda yazar.</p></details>
 <details><summary>Ders kaçırılırsa ne olur?</summary><p>Konu, o dersin öğretmeninin etüt nöbetinde telafi edilir. Nöbet günleri her ay başında veliye yazılır.</p></details>
@@ -581,22 +593,22 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 
 <section class="b kap konum" id="konum" aria-labelledby="s-konum">
 <h2 id="s-konum">Adres ve saatler</h2>
-<figure class="kroki"><svg viewBox="0 0 640 300" role="img" aria-label="Kroki: Bakırköy Marmaray durağından Fişekhane Caddesi boyunca denize doğru 450 metre, sağda 14 numara, eczane üstü">
+<figure class="kroki"><svg viewBox="0 0 640 300" role="img" aria-label="Kroki: Bakırköy Marmaray durağından Fişekhane Caddesi boyunca denize doğru 450 metre, sağda 0 numara (örnek), eczane üstü">
 <rect x="0" y="0" width="640" height="300" fill="var(--kagit)"/>
 <path d="M0 252 C120 240 220 262 340 250 S560 238 640 248 L640 300 L0 300Z" fill="#E4DFD4"/>
 <text x="560" y="284" class="k-yazi k-ince">Marmara</text>
-<path d="M0 70 H640" stroke="var(--murekkep)" stroke-width="10" stroke-dasharray="26 10"/>
+<path d="M0 64 H640 M0 76 H640" stroke="var(--murekkep)" stroke-width="3"/>
 <text x="440" y="56" class="k-yazi k-ince">Marmaray hattı</text>
 <path d="M150 70 V246" stroke="var(--murekkep)" stroke-width="30" stroke-linecap="butt" opacity=".12"/>
 <path d="M150 70 V246" stroke="var(--murekkep)" stroke-width="2" fill="none"/>
 <text x="104" y="104" class="k-yazi k-ince" transform="rotate(90 104 104)">Fişekhane Cad.</text>
-<path d="M150 92 V206" stroke="var(--kalem)" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round" fill="none"/>
+<path d="M150 92 V206" stroke="var(--kalem)" stroke-width="5" stroke-linecap="round" fill="none"/>
 <path d="M141 196 L150 210 L159 196" stroke="var(--kalem)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="118" y="54" width="64" height="34" rx="6" fill="var(--murekkep)"/><text x="150" y="77" text-anchor="middle" class="k-yazi k-ters">1</text>
 <text x="196" y="102" class="k-yazi">Bakırköy Marmaray</text>
-<text x="196" y="150" class="k-yazi k-ince">450 m, 6 dakika</text>
+<rect x="137" y="128" width="26" height="28" rx="3" fill="var(--kalem)"/><text x="150" y="148" text-anchor="middle" class="k-yazi k-ters">2</text><text x="196" y="150" class="k-yazi k-ince">450 m düz, 6 dakika</text>
 <rect x="196" y="196" width="130" height="44" rx="4" fill="var(--beyaz)" stroke="var(--murekkep)" stroke-width="2.5"/>
-<text x="210" y="224" class="k-yazi">No: 14</text>
+<text x="210" y="224" class="k-yazi">No: 0</text>
 <rect x="290" y="204" width="26" height="28" rx="3" fill="var(--kalem)"/><text x="303" y="224" text-anchor="middle" class="k-yazi k-ters">3</text>
 <text x="340" y="214" class="k-yazi k-ince">Eczane üstü, 2. kat</text>
 <text x="340" y="238" class="k-yazi k-ince">zil "Yay Payı"</text>
@@ -604,10 +616,10 @@ body.dugme-gorunur .cubuk{visibility:hidden}
 <ol class="rota" aria-label="Marmaray'dan kuruma yürüme yolu">
 <li><b>Bakırköy Marmaray</b><span>Durağın Fişekhane Caddesi çıkışından çıkın.</span></li>
 <li><b>450 metre düz</b><span>Caddeyi denize doğru yürüyün, yaklaşık 6 dakika.</span></li>
-<li><b>No: 14, 2. kat</b><span>Köşedeki eczanenin üstü, zil "Yay Payı".</span></li>
+<li><b>No: 0, 2. kat</b><span>Köşedeki eczanenin üstü, zil "Yay Payı".</span></li>
 </ol>
 <dl>
-<dt>Adres</dt><dd>Zeytinlik Mah. Fişekhane Cad. No: 14 Kat: 2, Bakırköy / İstanbul. Bakırköy Marmaray durağından 6 dakika.</dd>
+<dt>Adres</dt><dd>Zeytinlik Mah. Fişekhane Cad. No: 0 Kat: 2, Bakırköy / İstanbul. Bakırköy Marmaray durağından 6 dakika.</dd>
 <dt>Telefon</dt><dd>0212 000 00 00</dd>
 <dt>MEB izni</dt><dd>MEB Kurum Kodu: 000000, izin tarihi: 00.00.0000</dd>
 <dt>Pazartesi, Salı, Çarşamba, Perşembe, Cuma</dt><dd>10:00 – 21:00</dd>
@@ -672,8 +684,9 @@ function sinifDugmeleri(){const k=$('#siniflar');k.innerHTML='';
 
 function haftaCiz(anim){
  const v=P[gorunen.sinif], p=v.p;
+ if(gorunen.gun===undefined||!p.some(x=>x[0]===gorunen.gun))gorunen.gun=(p.find(x=>!x[4])||p[0])[0];
  const ders=p.filter(x=>!x[4]).length, den=p.filter(x=>x[4]===1).length;
- $('#o-ders').textContent=ders;$('#o-ders-y').textContent=`ders (${ders*2} ders saati), haftada ${sure(ders)}${den?" + 3 sa deneme":""}`;
+ $('#o-ders').textContent=ders;$('#o-ders-y').textContent=`ders, haftada ${sure(ders)}`;
  $('#o-deneme').textContent=den||"–";$('#o-deneme-y').textContent=den?"deneme, her Pazar":"deneme yok, okul sınavlarına göre tekrar";
  $('#o-ucret').textContent=tl(v.ucret);const ay=new Date().getMonth(),kalan=ay>=8?10-(ay-8):ay<=5?6-ay:10;
  const kt=Math.round(v.ucret*kalan/10);
@@ -681,8 +694,14 @@ function haftaCiz(anim){
  const h=$('#hafta');h.innerHTML='';const bos=[];
  GUN.forEach((g,i)=>{if(!p.some(x=>x[0]===i&&x[4]!==2))bos.push(g);const bl=p.filter(x=>x[0]===i).sort((a,b)=>(a[1]||"99").localeCompare(b[1]||"99"));const r=document.createElement('div');r.className='gun'+(bl.length?'':' bos');
   r.innerHTML=`<b>${g}</b><div class="bloklar">${bl.map(x=>`<div class="blok${x[4]===1?" deneme":x[4]===2?" koc":""}"><span class="saat">${x[4]===2?"Saati koçla belirlenir":x[1]+(x[4]===1?", 3 saat":", 80 dk")}</span><strong>${x[2]}</strong>${x[3]?`<span class="hoca">${x[3]}</span>`:""}</div>`).join('')}</div>`;
-  h.appendChild(r);});
- $('#bos-gunler').textContent=bos.length?`Sınıf dersi olmayan günler: ${bos.join(", ")}. Etüt odası hafta içi her gün açık.`:"";
+  if(i===gorunen.gun)r.classList.add('secili');h.appendChild(r);});
+ // hafta şeridi: her gün tek kutu, içinde ne olduğu yazılı
+ const kisa=["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"];
+ $('#serit-hafta').innerHTML=GUN.map((g,i)=>{const bl=p.filter(x=>x[0]===i),d=bl.filter(x=>!x[4]).length,dn=bl.some(x=>x[4]===1),k=bl.some(x=>x[4]===2);
+  const t=[d?`${d} ders`:'',dn?'Deneme':'',k?'Koç':''].filter(Boolean);
+  return `<button type="button" data-gun="${i}" aria-pressed="${i===gorunen.gun}" class="${t.length?'':'yok'}" aria-label="${g}: ${t.join(', ')||'ders yok'}"><b>${kisa[i]}</b>${t.length?t.map(x=>`<span>${x}</span>`).join(''):'<span>ders yok</span>'}</button>`;}).join('');
+ const dersYok=GUN.filter((g,i)=>!p.some(x=>x[0]===i)),koc=GUN.filter((g,i)=>p.some(x=>x[0]===i)&&p.filter(x=>x[0]===i).every(x=>x[4]===2));
+ $('#bos-gunler').textContent=[dersYok.length?`Ders yok: ${dersYok.join(", ")}.`:'',koc.length?`${koc.join(", ")}: yalnız koç görüşmesi.`:'','Etüt odası hafta içi her gün açık.'].filter(Boolean).join(' ');
  if(anim&&!AZ)$$('#hafta .blok').forEach((el,i)=>el.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:300,delay:i*40,easing:'cubic-bezier(.2,.9,.3,1)',fill:'backwards'}));
  if(anim&&!AZ)$('#o-ucret').animate([{transform:'scale(1.12)'},{transform:'none'}],{duration:320,easing:'ease-out'});
 }
@@ -691,6 +710,7 @@ $$('.sekmeler [role=tab]').forEach(t=>t.addEventListener('click',()=>{
  gorunen.sinav=t.dataset.sinav;gorunen.sinif=SINAV[gorunen.sinav].v;
  $$('.sekmeler [role=tab]').forEach(x=>x.setAttribute('aria-selected',String(x===t)));sinifDugmeleri();haftaCiz(true);$('#yks-not').hidden=gorunen.sinav!=='yks';}));
 $('.sekmeler').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const t=$$('.sekmeler [role=tab]');let i=t.indexOf(document.activeElement);if(i<0)return;i=(i+(e.key==='ArrowRight'?1:t.length-1))%t.length;t[i].focus();t[i].click();e.preventDefault();});
+$('#serit-hafta').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;gorunen.gun=+b.dataset.gun;haftaCiz(true);});
 $('#siniflar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;gorunen.sinif=b.dataset.sinif;sinifDugmeleri();haftaCiz(true);});
 $('#programdan-tespit').addEventListener('click',()=>{$('#sinif').value=gorunen.sinif;guncelle();if(!secim.slot)$('#not').innerHTML=`Sınıf eklendi: <b>${sinifAdi(gorunen.sinif)}</b>. Şimdi bir gün ve saat seçin.`;});
 
@@ -726,7 +746,7 @@ if('IntersectionObserver' in window){
    x.target.querySelectorAll('.cubuk-ic').forEach((c,i)=>c.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:700,delay:i*90,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));}),{threshold:.35});
   io3.observe($('.karne'));
   const io4=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;io4.unobserve(x.target);
-   x.target.animate([{opacity:.001,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});}),{threshold:.15});
+   x.target.animate([{opacity:.35,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});}),{threshold:.15});
   $$('.pano .ogr,.liste,.yorum,.etut-kutu,.adimlar li').forEach(el=>io4.observe(el));
  }
 }

@@ -111,7 +111,7 @@
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Preschool","name":"Çam Pulu Çocuk Evi","description":"3-6 yaş anaokulu, 3 sınıf, sınıflarda 12-14 çocuk ve 2 öğretmen","telephone":"0216 000 00 00","address":{"@type":"PostalAddress","streetAddress":"Göztepe Mah. Tütüncü Mehmet Efendi Cad. No: 41","addressLocality":"Kadıköy","addressRegion":"İstanbul","addressCountry":"TR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:45","closes":"18:00"}]}
+{"@context":"https://schema.org","@type":"Preschool","name":"Çam Pulu Çocuk Evi","description":"3-6 yaş anaokulu, 3 sınıf, sınıflarda 12-14 çocuk ve 2 öğretmen","telephone":"0216 000 00 00","address":{"@type":"PostalAddress","streetAddress":"Göztepe Mah. Tütüncü Mehmet Efendi Cad. No: 0","addressLocality":"Kadıköy","addressRegion":"İstanbul","addressCountry":"TR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:45","closes":"18:00"}]}
 </script>
 <style>
 :root{
@@ -145,7 +145,7 @@ p{margin:0 0 14px;text-wrap:pretty}
 .marka{display:flex;align-items:center;gap:10px;min-height:48px;text-decoration:none;color:var(--murekkep);font:400 25px/1 var(--bas)}
 .marka small{display:block;font:600 18px/1.2 var(--govde);color:var(--murekkep-2);margin-top:4px}
 .marka svg{flex:none}
-.bolumler{position:sticky;top:0;z-index:30;background:rgba(251,246,236,.97);border-bottom:2px solid var(--murdum-koyu)}
+.bolumler{position:sticky;top:0;z-index:30;background:#FBF6EC;border-bottom:2px solid var(--murdum-koyu)}
 .bolumler .kap{display:flex;align-items:center;gap:12px}
 .bolumler ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
 .bolumler ul::-webkit-scrollbar{display:none}
@@ -289,12 +289,23 @@ p{margin:0 0 14px;text-wrap:pretty}
 .uyum-satir{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:var(--kagit);border:2px solid #CDBF9F;border-radius:18px;padding:16px;transition:transform .2s,border-color .2s}
 .uyum-satir .hafta{font-weight:800;color:var(--kiremit-yazi)}
 .uyum-satir h3{margin:2px 0 0}
-.serit{position:relative;height:44px;border:2px solid var(--murekkep-2);border-radius:10px;background:repeating-linear-gradient(135deg,var(--krem) 0 5px,#B9A98A 5px 7px);overflow:hidden}
+.serit{position:relative;height:46px;border:2px solid var(--murekkep);border-radius:10px;background:#fff;overflow:hidden}
+.uyum-saat{margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}.uyum-saat b{font:800 30px/1.1 var(--bas,inherit);font-variant-numeric:tabular-nums;letter-spacing:-.01em}.uyum-saat span{font-size:18px;font-weight:700;color:var(--murekkep)}
+.serit-et{position:absolute;top:0;bottom:0;display:flex;align-items:center;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 10px;color:var(--murekkep)}
+.serit-et.ic{color:#fff}
+.uyum-anahtar{margin:4px 0 0;font-size:18px;color:var(--murekkep-2);font-weight:500}.uyum-anahtar b{color:var(--murekkep)}
 .serit u{display:none}
-.serit i{position:absolute;top:0;bottom:0;background:var(--murdum);border-radius:7px;transform-origin:left;display:flex;align-items:center;justify-content:center}
+.serit i{position:absolute;top:0;bottom:0;background:var(--murdum);border-radius:0;transform-origin:left;display:flex;align-items:center;justify-content:center}
 .serit-yazi{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+.uyum-kiyas{background:#fff;border:2px solid var(--murekkep);border-radius:18px;padding:16px 16px 6px}
+.uk-bas{margin:0 0 10px;font-weight:800;font-size:19px}
+.uk-sat{margin:0 0 12px}
+.uk-sat p{margin:0 0 4px;font-size:18px;font-variant-numeric:tabular-nums}.uk-sat b{font-weight:800}
+.uk-iz{position:relative;height:28px;border:2px solid var(--murekkep);border-radius:6px;background:#fff;overflow:hidden}
+.uk-iz i{position:absolute;top:0;bottom:0;background:var(--murdum);transform-origin:left center}
+.uyum-kiyas .olcek-k{margin:-4px 0 8px}
 .uyum-satir dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px}
-.uyum-satir dt{font-weight:800}.uyum-satir dd{margin:0;color:var(--murekkep-2);font-weight:500}
+.uyum-satir dt{font-weight:700}.uyum-satir dd{margin:0;color:var(--murekkep-2);font-weight:400}
 
 /* okul */
 .mozaik{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
@@ -457,7 +468,7 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
   .giris-foto{align-self:end}
   .ziyaret-kutu{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
   .kart-yer{position:sticky;top:76px}
-  .uyum-satir{grid-template-columns:300px minmax(0,1fr) 300px;gap:24px;align-items:center;padding:18px 22px}
+  .uyum-satir{grid-template-columns:260px minmax(0,1fr) 280px;gap:28px;align-items:start;padding:20px 24px}
   .mozaik{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"a a b" "a a c" "d e e";gap:20px}
   .mozaik .m-a{grid-area:a}.mozaik .m-b{grid-area:b}.mozaik .m-c{grid-area:c}.mozaik .m-d{grid-area:d}.bahce-defteri{grid-area:e}
   .mozaik .m-a{display:flex;flex-direction:column}
@@ -594,7 +605,6 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
   <h2 id="s-uyum">İlk üç hafta: okula yavaş yavaş</h2>
   <p class="giris-yazi">Çocuk okula bir günde bırakılmaz. Okulda kaldığı süre her hafta biraz uzar. Ne zaman ayrılacağınıza öğretmenle birlikte karar verirsiniz.</p>
   <div class="uyum" id="uyum-liste">
-    <p class="uyum-not"><span class="an"><i class="sw sw-dolu"></i><b>Dolu</b> okulda</span><span class="an"><i class="sw sw-cizgi"></i><b>Çizgili</b> evde</span></p>
   </div>
 </section>
 
@@ -699,14 +709,14 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
 
 <section class="b kap" id="adres" aria-labelledby="s-adres">
   <h2 id="s-adres" style="margin-bottom:24px">Adres ve yol tarifi</h2>
-  <div class="konum-ic"><figure class="kroki"><svg viewBox="0 0 620 340" role="img" aria-label="Kroki: Göztepe Marmaray durağından Tütüncü Mehmet Efendi Caddesi boyunca Bağdat Caddesi yönüne yürüyün; okul sağda, 41 numara">
+  <div class="konum-ic"><figure class="kroki"><svg viewBox="0 0 620 340" role="img" aria-label="Kroki: Göztepe Marmaray durağından Tütüncü Mehmet Efendi Caddesi boyunca Bağdat Caddesi yönüne yürüyün; okul solunuzda, 0 numara">
     <rect width="620" height="340" fill="#FFFDF8"/>
-    <rect x="0" y="40" width="620" height="34" fill="#EFE7D8"/>
+    <rect x="0" y="40" width="620" height="34" fill="#D9CDB8"/>
     <path d="M0 50 H620 M0 64 H620" stroke="#5A534A" stroke-width="3"/>
     <text x="420" y="30" class="k-ince">Marmaray hattı</text>
-    <rect x="0" y="292" width="620" height="40" fill="#EFE7D8"/>
+    <rect x="0" y="292" width="620" height="40" fill="#D9CDB8"/>
     <text x="400" y="320" class="k-ince">Bağdat Caddesi</text>
-    <rect x="216" y="74" width="48" height="218" fill="#EFE7D8"/>
+    <rect x="216" y="74" width="48" height="218" fill="#D9CDB8"/>
     <text x="200" y="150" text-anchor="end" class="k-ince">Tütüncü Mehmet</text>
     <text x="200" y="176" text-anchor="end" class="k-ince">Efendi Cad.</text>
     <rect x="170" y="28" width="140" height="58" rx="10" fill="#4B2A4D"/>
@@ -718,17 +728,17 @@ body.dugme-gorunur .cubuk,body.sayfa-basi .cubuk{transform:translateY(110%);visi
     <text x="332" y="122" class="k-yazi">Bağdat Caddesi yönüne</text>
     <text x="332" y="150" class="k-ince"><tspan data-v="yolMetre">400</tspan> m, <tspan data-v="yolDk">5</tspan> dakika yürüyüş</text>
     <rect x="270" y="206" width="150" height="70" rx="8" fill="#F6E7CF" stroke="#4B2A4D" stroke-width="3"/>
-    <text x="345" y="237" text-anchor="middle" class="k-yazi">No: 41</text>
+    <text x="345" y="237" text-anchor="middle" class="k-yazi">No: 0</text>
     <text x="345" y="264" text-anchor="middle" class="k-ince">bahçeli ev</text>
     <circle cx="444" cy="206" r="20" fill="#341C36"/><text x="444" y="214" text-anchor="middle" class="k-yazi k-ters">3</text>
   </svg><figcaption>Ölçeksiz kroki.</figcaption></figure>
   <ol class="rota" aria-label="Göztepe Marmaray'dan okula yürüme yolu">
     <li><svg class="ik rota-ik" aria-hidden="true"><use href="#i-tren"/></svg><b>1. Göztepe Marmaray</b><span>Durağın Tütüncü Mehmet Efendi Caddesi çıkışından çıkın.</span></li>
     <li><svg class="ik rota-ik" aria-hidden="true"><use href="#i-adim"/></svg><b>2. Bağdat Caddesi yönüne yürüyün</b><span><span data-v="yolMetre">400</span> metre, yaklaşık <span data-v="yolDk">5</span> dakika.</span></li>
-    <li><svg class="ik rota-ik" aria-hidden="true"><use href="#i-ev"/></svg><b>3. No: 41, bahçeli ev</b><span>Sağ tarafta, bahçe kapısında çam resimli tabela var.</span></li>
+    <li><svg class="ik rota-ik" aria-hidden="true"><use href="#i-ev"/></svg><b>3. No: 0, bahçeli ev</b><span>Yürürken solunuzda, bahçe kapısında çam resimli tabela var.</span></li>
   </ol></div>
   <dl class="bilgi">
-    <div><dt>Adres</dt><dd data-v="adres">Göztepe Mah. Tütüncü Mehmet Efendi Cad. No: 41, Kadıköy / İstanbul</dd></div>
+    <div><dt>Adres</dt><dd data-v="adres">Göztepe Mah. Tütüncü Mehmet Efendi Cad. No: 0, Kadıköy / İstanbul</dd></div>
     <div><dt>Telefon</dt><dd data-v="tel">0216 000 00 00</dd></div>
     <div><dt>Açık olduğu saatler</dt><dd><span data-v="gunler">Pazartesi–Cuma</span>, <span data-v="acilis">07:45</span> – <span data-v="kapanis">18:00</span></dd></div>
     <div><dt>MEB izni</dt><dd>Kurum kodu: 000000</dd></div>
@@ -756,7 +766,7 @@ if(KURUM.tel)$('#ara').href='tel:+90'+KURUM.tel.replace(/\D/g,'').replace(/^0/,'
 
 // TEK VERİ TABLOSU: saatler, sınıflar, öğretmenler, menü, uyum, ücret. Sayfadaki tüm sayılar buradan türer.
 const OKUL={
- adres:"Göztepe Mah. Tütüncü Mehmet Efendi Cad. No: 41, Kadıköy / İstanbul",
+ adres:"Göztepe Mah. Tütüncü Mehmet Efendi Cad. No: 0, Kadıköy / İstanbul",
  gunler:"Pazartesi–Cuma",acilis:"07:45",kapanis:"18:00",gunBas:"08:00",yarimBitis:"12:30",tamBitis:"16:30",
  ziyaretSaat:["10:00","17:00"],ziyaretGun:4,yol:{metre:400,dk:5},ingDk:20,kameraGun:30,
  ucret:{tamFark:9000,donemAy:10,pesinYuzde:6,taksit:10,ilkAy:8},
@@ -834,9 +844,9 @@ const aciklama=d=>({"@kah":menuEt("kah"),"@ogle":menuEt("ogle"),"@ikindi":menuEt
 function defterCiz(anim){
  const v=S[seciliYas];
  $('#defter-yas').textContent=`${v.lakap}, ${v.ad}`;
- $('#rozetler').innerHTML=`<span class="rozet"><svg aria-hidden="true"><use href="#i-cocuk"/></svg>En fazla ${v.mevcut} çocuk</span><span class="rozet"><svg aria-hidden="true"><use href="#i-ogretmen"/></svg>${v.ogr.map(hitap).join(" ve ")}</span><span class="rozet"><svg aria-hidden="true"><use href="#i-ay"/></svg>Uyku ${uyku(seciliYas)}</span>`;
+ $('#rozetler').innerHTML=`<span class="rozet"><svg aria-hidden="true"><use href="#i-cocuk"/></svg>En fazla ${v.mevcut} çocuk</span><span class="rozet"><svg aria-hidden="true"><use href="#i-ogretmen"/></svg>${v.ogr.map(hitap).join(" ve ")}</span>${gunTur==="yarim"?"":`<span class="rozet"><svg aria-hidden="true"><use href="#i-ay"/></svg>Uyku ${uyku(seciliYas)}</span>`}`;
  let satir=v.gun.map(g=>[g[0],g[1],g[2],aciklama(g[3])]);
- if(gunTur==="yarim"){satir=v.gun.filter(g=>dk(g[0])<dk(OKUL.yarimBitis));satir=[...satir,[OKUL.yarimBitis,"kapi","Veda","Öğle yemeğinden sonra alınır.",1]];}
+ if(gunTur==="yarim"){satir=satir.filter(g=>dk(g[0])<dk(OKUL.yarimBitis));satir=[...satir,[OKUL.yarimBitis,"kapi","Veda","Öğle yemeğinden sonra alınır.",1]];}
  else satir=satir.map(g=>g[2]==="Veda"?[g[0],g[1],g[2],`${g[3]} ${NOBET}`]:g);
  const s=new Date(),gn=s.getDay(),an=s.getHours()*60+s.getMinutes();
  let simdi=-1;if(gn>0&&gn<6)satir.forEach((g,i)=>{const b=dk(g[0]),son=i+1<satir.length?dk(satir[i+1][0]):b+30;if(an>=b&&an<son)simdi=i;});
@@ -889,11 +899,16 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-yas],[data
  if(b.dataset.yas)seciliYas=b.dataset.yas;if(b.dataset.yas2)seciliYas=b.dataset.yas2;if(b.dataset.gun)gunTur=b.dataset.gun;hepsi(true,!!b.dataset.yas2);});
 $('#kural').innerHTML=`<b>Aylık ücret</b> = yaş grubunun yarım gün ücreti, tam günse <b>+ ${tl(U.tamFark)}</b>. Dönem ${U.donemAy} aydır (Eylül–Haziran). Peşin ödemede <b>%${U.pesinYuzde} indirim</b>; kredi kartına ${U.taksit} taksit. Dönem ortasında başlayan yalnız kalan ayları öder. ${(()=>{const e=Object.values(S).reduce((a,v)=>v.yarim>a.yarim?v:a);const d=Object.values(S).reduce((a,v)=>v.yarim<a.yarim?v:a);return e.yarim>d.yarim?`${e.ad} sınıfı ${e.mevcut} çocukla daha küçüktür; bu yüzden yarım günü ${tl(e.yarim-d.yarim)} fazladır.`:"";})()}`;
 
-// uyum: şerit, açılış–kapanış ölçeğinde
-(function(){const a=dk(OKUL.gunBas),z=dk('17:00'),L=$('#uyum-liste');
- const yuz=t=>(t-a)/(z-a)*100,oc=[],cz=[];for(let h=Math.ceil(a/60)*60;h<=z;h+=60){cz.push(`<u style="left:${yuz(h)}%"></u>`);if(h/60===8)oc.push(`<span class="bas" style="left:0">08:00</span>`);if(h/60===12)oc.push(`<span style="left:${yuz(h)}%">12:00</span>`);}oc.push(`<span class="son" style="left:100%">17:00</span>`);
- OKUL.uyum.forEach((u,i)=>{const b=dk(u.bas),e=dk(u.bit);const d=document.createElement('div');d.className='uyum-satir';
-  d.innerHTML=`<div><span class="hafta">${i+1}. hafta</span><h3>${u.ad}</h3></div><div><div class="serit" aria-hidden="true">${cz.join('')}<i style="left:${(b-a)/(z-a)*100}%;width:${(e-b)/(z-a)*100}%"></i></div><div class="olcek-k" aria-hidden="true">${oc.join('')}</div><p class="serit-yazi" style="margin:6px 0 0">Okulda ${u.bas}–${u.bit}, ${sureYaz(e-b)}</p></div><dl><dt>Siz</dt><dd>${u.siz}</dd><dt>Öğretmen</dt><dd>${u.ogr}</dd></dl>`;
+// uyum: büyük "saat → saat" + okul günü şeridi (08:00–16:30); boş kısım = çocuk evde (Mahir 5195 + kör tur 12-05)
+(function(){const a=dk(OKUL.gunBas),z=dk(OKUL.tamBitis),L=$('#uyum-liste'),yuz=t=>((t-a)/(z-a)*100).toFixed(2);
+ const oc=[`<span class="bas" style="left:0">${OKUL.gunBas}</span>`,`<span style="left:${yuz(dk('12:00'))}%">12:00</span>`,`<span class="son" style="left:100%">${OKUL.tamBitis}</span>`].join('');
+ // üç hafta tek bakışta: aynı ölçekte üst üste (kör tur 12-05: "yavaş yavaş" iddiası yan yana görülsün)
+ {const k=document.createElement('div');k.className='uyum-kiyas';k.setAttribute('role','img');k.setAttribute('aria-label','Üç hafta: '+OKUL.uyum.map((u,i)=>`${i+1}. hafta ${u.bas}–${u.bit}`).join(', '));
+  k.innerHTML=`<p class="uk-bas">Okulda kalınan süre, hafta hafta (okul günü ${OKUL.gunBas}–${OKUL.tamBitis})</p>`+OKUL.uyum.map((u,i)=>{const b=dk(u.bas),e=dk(u.bit);return `<div class="uk-sat"><p><b>${i+1}. hafta</b> · ${u.bas} → ${u.bit} · <b>${sureYaz(e-b)}</b></p><div class="uk-iz"><i style="left:${yuz(b)}%;width:${yuz(e)-yuz(b)}%"></i></div></div>`;}).join('')+`<div class="olcek-k" aria-hidden="true">${oc}</div><p class="uyum-anahtar"><b>Dolu kısım:</b> çocuk okulda. <b>Boş kısım:</b> çocuk evde.</p>`;
+  L.appendChild(k);}
+ OKUL.uyum.forEach((u,i)=>{const b=dk(u.bas),e=dk(u.bit),gen=(e-b)/(z-a)*100,tam=b<=a&&e>=z;const d=document.createElement('div');d.className='uyum-satir';
+  const et=tam?`<span class="serit-et ic" style="left:0;width:100%;justify-content:center">Bütün gün okulda</span>`:`<span class="serit-et" style="left:${yuz(e)}%">◀ okulda</span>`;
+  d.innerHTML=`<div><span class="hafta">${i+1}. hafta</span><h3>${u.ad}</h3></div><div><p class="uyum-saat"><b>${u.bas} → ${u.bit}</b><span>${sureYaz(e-b)} okulda</span></p></div><dl><dt>Siz</dt><dd>${u.siz}</dd><dt>Öğretmen</dt><dd>${u.ogr}</dd></dl>`;
   L.appendChild(d);});})();
 
 // bahçe defteri: bu ay işaretli
@@ -955,9 +970,9 @@ if('IntersectionObserver' in window){
  [...harita.keys()].forEach(id=>{const s=document.getElementById(id);s&&io2.observe(s);});
  if(!AZ){
   const io3=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;io3.unobserve(x.target);
-   const i=x.target.querySelector('.serit i');i&&i.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:900,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});
+   x.target.querySelectorAll('.serit i,.uk-iz i').forEach((i,n)=>i.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:900,delay:n*350,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));
    x.target.animate([{opacity:.001,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});}),{threshold:.15});
-  $$('.uyum-satir,.mozaik>*,.menu-gun,.sinif-kart,.mudur,.yorum,.fis,.rota li,.sss-grup').forEach(el=>io3.observe(el));
+  $$('.uyum-kiyas,.uyum-satir,.mozaik>*,.menu-gun,.sinif-kart,.mudur,.yorum,.fis,.rota li,.sss-grup').forEach(el=>io3.observe(el));
  }
 }
 </script>

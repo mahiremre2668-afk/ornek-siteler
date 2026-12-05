@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="ornek-site" content="1">
-<title>Beşiktaş Yıldız Kız Öğrenci Yurdu, Odalar ve Ücretler | Sahanlık</title>
+<title>Sahanlık Kız Öğrenci Yurdu, Beşiktaş | Odalar ve Ücretler</title>
 <meta name="description" content="Beşiktaş Yıldız'da Gençlik ve Spor Bakanlığı izinli kız öğrenci yurdu. Okulunu seç, yürüme süresini gör. Oda tipini seç, kattaki yerini ve kalan ayların ücretini hesapla.">
 <meta property="og:title" content="Sahanlık Kız Öğrenci Yurdu, Beşiktaş Yıldız">
 <meta property="og:description" content="Okuluna kaç dakika, oda nasıl, ne kadar tutar: seç, hemen gör. Yerinde ya da görüntülü gezi.">
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Özel Sahanlık Kız Öğrenci Yurdu","description":"Beşiktaş Yıldız'da Gençlik ve Spor Bakanlığı izinli kız öğrenci yurdu: 1, 2 ve 4 kişilik odalar, kahvaltı ve akşam yemeği dahil.","telephone":"+902120000000","address":{"@type":"PostalAddress","streetAddress":"Abbasağa Mah. Yıldız Cad. No: 27","addressLocality":"Beşiktaş","addressRegion":"İstanbul","addressCountry":"TR"}}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Özel Sahanlık Kız Öğrenci Yurdu","description":"Beşiktaş Yıldız'da Gençlik ve Spor Bakanlığı izinli kız öğrenci yurdu: 1, 2 ve 4 kişilik odalar, kahvaltı ve akşam yemeği dahil.","telephone":"+902120000000","address":{"@type":"PostalAddress","streetAddress":"Abbasağa Mah. Yıldız Cad. No: 0","addressLocality":"Beşiktaş","addressRegion":"İstanbul","addressCountry":"TR"}}
 </script>
 <style>
 :root{
@@ -61,7 +61,7 @@ section.b{padding-top:72px}
 .dugme svg{flex:none}
 .secenekler{display:flex;flex-wrap:wrap;gap:10px;min-width:0}
 .sec{appearance:none;position:relative;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:8px 14px;background:var(--beyaz);color:var(--murekkep);border:2px solid var(--murekkep);border-radius:0;font:600 18px/1.25 var(--bas);cursor:pointer;text-align:left;transition:background .15s,color .15s}
-.sec:hover{background:var(--sari-acik)}
+@media (hover:hover){.sec:hover{box-shadow:inset 0 0 0 2px var(--murekkep)}}
 .sec input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
 .sec:has(input:checked),.sec[aria-pressed="true"]{background:var(--murekkep);color:#fff;box-shadow:inset 0 0 0 3px var(--murekkep),inset 0 0 0 5px #fff}
 .hizli-bas{margin:18px 0 10px;font-weight:700}.hizli{margin:0 0 8px}
@@ -93,6 +93,55 @@ fieldset{border:0;padding:0;margin:0;min-width:0}
 .rota-kutu .secenekler{gap:8px}
 .rota-kutu .sec{flex:1 1 170px;justify-content:flex-start}
 .rota-kutu .sec b,.rota-kutu .sec small{display:block}.rota-kutu .sec b{font-weight:800}
+
+/* ulaşım: yol levhası satırları + dakika ölçeği (Mahir 5198: harita soyuttu) */
+.rota-not{margin:12px 0 4px;font-weight:500;color:var(--murekkep-2)}
+.rota-kaynak{margin:8px 0 0;font-size:18px;color:var(--murekkep-2)}
+.levhalar{display:grid;gap:10px}
+.lv-eksen{position:relative;height:28px;margin:0 14px}
+.lv-eksen span{position:absolute;bottom:5px;transform:translateX(-50%);font:700 18px/1 var(--mono);white-space:nowrap}
+.lv-eksen span:first-child{transform:none}
+.lv-eksen::after{content:"";position:absolute;left:0;right:0;bottom:0;border-top:2px solid var(--murekkep)}
+.lv-eksen span::after{content:"";position:absolute;left:50%;top:100%;height:5px;border-left:2px solid var(--murekkep)}
+.lv-eksen span:first-child::after{left:0}
+.sec.levha{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;width:100%;padding:10px 12px 12px;text-align:left}
+.lv-ust{display:flex;align-items:baseline;gap:10px;min-width:0}
+.lv-ust b{font-weight:800;font-size:20px}
+.lv-dk{margin-left:auto;white-space:nowrap;font-weight:600}.lv-dk b{font-size:28px;line-height:1}
+.lv-cubuk{position:relative;display:flex;height:20px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%*10/35 - 2px),var(--cizgi) calc(100%*10/35 - 3px) calc(100%*10/35))}
+.lv-cubuk i{display:block;height:100%;flex:none;transform-origin:left center;border:2px solid currentColor}
+.lv-cubuk i+i{border-left-width:0}
+.lv-cubuk i.yuru{background:currentColor}
+.lv-cubuk i.otobus{background:repeating-linear-gradient(-45deg,currentColor 0 3px,transparent 3px 8px)}
+.lv-nokta{display:none;position:absolute;top:50%;left:0;width:22px;height:22px;border-radius:50%;background:var(--sari);border:3px solid var(--murekkep);box-shadow:0 0 0 2px #fff;transform:translate(-50%,-50%)}
+.levha .lv-nokta{display:none!important}
+.levha[aria-pressed="true"] .lv-cubuk{color:var(--murekkep);background-color:#fff;outline:3px solid #fff}
+.lv-alt{font-size:18px;font-weight:500;line-height:1.35}
+.rota-sonuc .dk{min-width:2.2ch}
+#ulasim .rota-sonuc{grid-template-columns:minmax(0,1fr)}
+.rota-kutu .sec .lv-dk b{display:inline}
+/* saatler: satır başına bir kural, ortak saat ölçeği (Mahir 5198) */
+.gc{position:relative;padding:44px 14px 12px}
+.gc-sat{position:relative;margin:0 0 14px}
+.gc-sat p{margin:0 0 8px;font-size:18px;line-height:1.3}.gc-sat p b{font-weight:800}
+.gc-iz{position:relative;height:22px;border:2px solid var(--murekkep);background:#fff}
+.gc-iz i{position:absolute;top:0;bottom:0;background:var(--murekkep);transform-origin:left center}
+.gc-iz i.sessiz{background:repeating-linear-gradient(-45deg,var(--murekkep) 0 3px,#fff 3px 8px)}
+.gc-alan{position:relative}
+.gc-c{position:absolute;top:-6px;bottom:-6px;width:0;z-index:2;pointer-events:none}
+.gc-c.gson{border-left:5px solid var(--murekkep);margin-left:-2px}
+.gc-c.gsimdi{border-left:3px solid var(--murekkep);margin-left:-1px;box-shadow:0 0 0 2px #fff}
+.gc-ince{position:absolute;top:0;bottom:0;border-left:2px solid var(--cizgi);z-index:0}
+.gc-c.gsimdi b{position:absolute;left:-8px;top:50%;width:13px;height:13px;margin-top:-7px;border-radius:50%;background:var(--sari);border:2px solid var(--murekkep)}
+.gc-et{position:absolute;white-space:nowrap;font:800 18px/1.2 var(--bas);background:#fff;border:2px solid var(--murekkep);padding:3px 7px}
+.gc-et.gson{top:6px}
+.gc-et.gsimdi{bottom:-50px;background:var(--sari)}
+.gc-eksen{position:relative;z-index:3;background:#fff;height:28px;border-top:2px solid var(--murekkep)}
+.gc-eksen span{position:absolute;top:6px;transform:translateX(-50%);font:700 18px/1 var(--mono);white-space:nowrap}
+.gc-eksen span::before{content:"";position:absolute;left:50%;top:-8px;height:6px;border-left:2px solid var(--murekkep)}
+.gc-eksen span.bas{transform:none}.gc-eksen span.bas::before{left:0}
+.gc-eksen span.son{transform:translateX(-100%)}.gc-eksen span.son::before{left:100%}
+.gc-pay{height:50px}
 .rota-sonuc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;margin:14px 0 0;min-height:84px}
 .rota-sonuc .dk{font:800 44px/1 var(--bas);white-space:nowrap;margin:0}
 .rota-sonuc .dk small{font-size:20px}
@@ -169,7 +218,7 @@ select,input[type=text]{width:100%;min-height:56px;font:400 18px var(--bas);colo
 .kart-bas{background:var(--murekkep);color:#fff;padding:12px 16px;font:600 18px var(--mono);letter-spacing:.06em;box-shadow:inset 0 -4px 0 var(--sari);margin:0}
 .kart-ic{padding:16px}
 .kart-ana{font:800 28px/1.2 var(--bas);margin:0 0 12px}
-.kart-ana.bos{font:600 19px/1.5 var(--bas);color:var(--murekkep-2);border:2px dashed var(--murekkep-2);padding:12px}
+.kart-ana.bos{font:600 19px/1.5 var(--bas);color:var(--murekkep-2);border:2px solid var(--murekkep-2);padding:12px}
 .kart dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0 0 14px}
 .kart dt{font-weight:800}.kart dd{margin:0}
 .mesajda{background:var(--kagit);border-left:6px solid var(--murekkep);padding:10px 12px;margin:0 0 14px;overflow-wrap:break-word}
@@ -325,14 +374,9 @@ body.dugme-gorunur .cubuk{transform:translateY(110%);visibility:hidden}
   <div class="rota-kutu" id="ulasim" aria-labelledby="s-rota">
     <p class="pafta"><i>■</i>Ulaşım</p>
     <h2 id="s-rota" style="font-size:clamp(26px,5.4vw,34px)">Okulunu seç: yolunu ve süresini gör</h2>
-    <div class="secenekler" id="uniler" role="group" aria-label="Üniversite seç" style="margin-top:14px"></div>
-    <div class="cizim" style="margin-top:16px"><div id="rota"></div>
-      <p class="antet"><span>Çizim: Sahanlık'tan kampüslere</span><span>Ölçeksiz şema</span></p>
-    </div>
-    <ul class="lejant" aria-label="Çizgi türleri">
-      <li><svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true"><line x1="2" y1="6" x2="42" y2="6" stroke="#132B4F" stroke-width="5"/></svg>Düz çizgi: yürüme</li>
-      <li><svg width="44" height="12" viewBox="0 0 44 12" aria-hidden="true"><line x1="2" y1="6" x2="42" y2="6" stroke="#132B4F" stroke-width="5" stroke-dasharray="10 6"/></svg>Kesikli çizgi: otobüs</li>
-    </ul>
+    <p class="rota-not">Çubuk yolun süresi. Dolu parça yürüme, çizgili parça otobüs; altında sırası yazar.</p>
+    <div class="levhalar" id="uniler" role="group" aria-label="Üniversite seç"></div>
+    <p class="rota-kaynak">Süreler kapıdan kapıya, trafiksiz ortalama.</p>
     <div class="rota-sonuc" id="rota-sonuc" aria-live="polite"></div>
   </div>
 </section>
@@ -341,14 +385,13 @@ body.dugme-gorunur .cubuk{transform:translateY(110%);visibility:hidden}
 <section class="b kap" id="odalar" aria-labelledby="s-oda">
   <p class="pafta"><i>■</i>Odalar</p>
   <h2 id="s-oda">Oda tipini seç: katta yerini gör</h2>
-  <p class="giris-yazi"><span data-v="katSayi">4</span> katın hepsi aynı plan. Seçtiğin oda tipi planda taralı ve ✓ işaretli görünür.</p>
+  <p class="giris-yazi"><span data-v="katSayi">4</span> katın hepsi aynı plan. Seçtiğin oda tipi planda çizgili ve "SEÇTİĞİN" yazılı görünür.</p>
   <div class="secenekler" id="oda-sec" role="group" aria-label="Oda tipi" style="margin-top:16px"></div>
   <div class="oda-duzen">
     <div>
       <div class="cizim"><div id="plan"></div>
         <p class="antet"><span>Çizim: kat planı</span><span>Katlar: 1–<span data-v="katSayi">4</span></span><span>Zemin kat: ortak alanlar</span></p>
       </div>
-      <ul class="lejant" id="plan-lejant" aria-label="Plandaki işaretler"></ul>
       <dl class="ozellik" id="oda-ozellik"></dl>
     </div>
     <div class="oda-kart" id="oda-kart" aria-live="polite"></div>
@@ -421,12 +464,12 @@ body.dugme-gorunur .cubuk{transform:translateY(110%);visibility:hidden}
 <section class="b kap" id="saatler" aria-labelledby="s-saat">
   <p class="pafta"><i>■</i>Saatler</p>
   <h2 id="s-saat">Bir günün saatleri</h2>
-  <p class="giris-yazi">Gün türünü seç. Çubukta yemek, ziyaret, sessiz saat ve son giriş birlikte görünür. Sessiz saat son girişten yarım saat önce başlar: geç gelen sessizce odasına geçer.</p>
+  <p class="giris-yazi">Gün türünü seç. Her satır bir kural: çubuk, saat ölçeğinde ne zaman olduğunu gösterir. Sessiz saat son girişten yarım saat önce başlar: geç gelen sessizce odasına geçer.</p>
   <div class="saat-duzen">
     <div>
       <div class="secenekler" id="gun-turu" role="group" aria-label="Gün türü" style="margin-bottom:16px"></div>
       <div class="cizim"><div id="saat-cizim"></div>
-        <p class="antet"><span>Çizim: 24 saat</span><span>07:00'den ertesi 07:00'ye</span></p>
+        <p class="antet"><span>Çizim: 24 saat, sabah 07:00'den ertesi sabah 07:00'ye</span></p>
       </div>
     </div>
     <div>
@@ -482,7 +525,7 @@ body.dugme-gorunur .cubuk{transform:translateY(110%);visibility:hidden}
   <div class="kap">
     <p class="tabela" style="margin:0"><b>Özel Sahanlık Kız Öğrenci Yurdu</b><span>Beşiktaş Yıldız</span></p>
     <dl class="alt-bilgi">
-      <div><dt>Adres</dt><dd data-v="adres">Abbasağa Mah. Yıldız Cad. No: 27, Beşiktaş / İstanbul</dd></div>
+      <div><dt>Adres</dt><dd data-v="adres">Abbasağa Mah. Yıldız Cad. No: 0, Beşiktaş / İstanbul</dd></div>
       <div><dt>Telefon</dt><dd data-v="tel">0212 000 00 00</dd></div>
       <div><dt>İzin</dt><dd>Gençlik ve Spor Bakanlığı izni: <span data-v="izinNo">000000</span></dd></div>
       <div><dt>Veri sorumlusu</dt><dd>Sahanlık Kız Öğrenci Yurdu</dd></div>
@@ -506,7 +549,7 @@ if(KURUM.tel)$('#ara').href='tel:+90'+KURUM.tel.replace(/\D/g,'').replace(/^0/,'
 // TEK VERİ TABLOSU: odalar, saatler, kampüs süreleri, yemek, dahil/ek, depozito. Sayfadaki bütün sayılar buradan türer.
 const YURT={
  resmiAd:"Özel Sahanlık Kız Öğrenci Yurdu",
- adres:"Abbasağa Mah. Yıldız Cad. No: 27, Beşiktaş / İstanbul",
+ adres:"Abbasağa Mah. Yıldız Cad. No: 0, Beşiktaş / İstanbul",
  izinNo:"000000",depremTarih:"00.00.0000",mudur:"Ayşe Demirci",katSayi:4,kameraGun:30,
  oda:{
   tek:{ad:"1 kişilik",kisi:1,perKat:2,boy:3,m2:12,aylik:54000,bos:2,banyo:"Odada, duşlu",calisma:"Pencere önünde 1 masa",dolap:"1 boy dolap",
@@ -554,7 +597,7 @@ const V={izinNo:YURT.izinNo,ytuDk:YURT.kampus.find(c=>c.k==="ytu").dk,odaTipleri
  sonGirisIci:S.ici.sonGiris,katSayi:YURT.katSayi,turDk:YURT.turDk,mudur:YURT.mudur,adres:YURT.adres,tel:KURUM.tel,kameraGun:YURT.kameraGun};
 $$('[data-v]').forEach(e=>{if(V[e.dataset.v]!==undefined)e.textContent=V[e.dataset.v];});
 
-const secim={dokundu:false,uni:"",oda:"iki",ay:"",odeme:"aylik",tur:"",gun:"",saat:"",gunTuru:([0,6].includes(new Date().getDay())?"sonu":"ici")};
+const secim={dokundu:false,uni:"",oda:"iki",ay:"",odeme:"aylik",tur:"",gun:"",saat:"",gunTuru:(()=>{const d=new Date(),g=d.getDay(),h=d.getHours();return g===6||(g===5&&h>=18)||(g===0&&h<18)?"sonu":"ici";})()};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const metinGen=(t,px=18,w=600)=>{const c=metinGen.c||(metinGen.c=document.createElement('canvas').getContext('2d'));c.font=`${w} ${px}px Overpass, system-ui, sans-serif`;return c.measureText(t).width;};
 function dugmeler(kap,liste,ad){kap.innerHTML=liste.map(([d,ic])=>`<button type="button" class="sec" data-${ad}="${d}" aria-pressed="false">${ic}</button>`).join('');}
@@ -563,59 +606,23 @@ function radyolar(kap,liste,ad){kap.innerHTML=liste.map(([d,ic])=>`<label class=
 function basili(ad,deger){$$(`[data-${ad}]`).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[ad]===deger)));}
 
 /* ---------- ROTA ---------- */
-dugmeler($('#uniler'),YURT.kampus.map((c,i)=>[c.k,`<span class="no" aria-hidden="true">${i+1}</span><span><b>${c.ad}</b><small>${c.dk} dk, ${c.tur==='yuru'?'yürüyerek':'otobüsle'}</small></span>`]),'uni');
-let rotaDongu=null;
+// süre parçaları (dk): yürüme + otobüs; toplam = kampüs dk (Mahir 5198: harita yerine ölçekli süre çubuğu)
+const PARCA={gsu:[["yuru",6],["otobus",10]],msgsu:[["yuru",9],["otobus",10],["yuru",3]],bou:[["yuru",6],["otobus",20],["yuru",6]]};
+const parca=c=>PARCA[c.k]||[["yuru",c.dk]];
+const RMAX=35;
+const parcaYaz=c=>parca(c).map(([t,d])=>t==='yuru'?`${d} dk yürü`:`${d} dk otobüs (${c.hat})`).join(' → ');
+YURT.kampus.forEach(c=>{const t=parca(c).reduce((a,[,d])=>a+d,0);if(t!==c.dk)console.warn('süre tutmuyor',c.k,t,c.dk);});
+$('#uniler').innerHTML=`<div class="lv-eksen" aria-hidden="true">${[0,10,20,30].map(m=>`<span style="left:${(m/RMAX*100).toFixed(2)}%">${m===30?'30 dk':m}</span>`).join('')}</div>`+
+ YURT.kampus.map(c=>`<button type="button" class="sec levha" data-uni="${c.k}" aria-pressed="false"><span class="lv-ust"><b>${c.ad}</b><span class="lv-dk"><b>${c.dk}</b> dk</span></span><span class="lv-cubuk" aria-hidden="true">${parca(c).map(([t,d])=>`<i class="${t}" style="width:${(d/RMAX*100).toFixed(2)}%"></i>`).join('')}<span class="lv-nokta"></span></span><span class="lv-alt">${parcaYaz(c)}</span></button>`).join('');
 function rotaCiz(){
- const kap=$('#rota');const W=Math.max(220,Math.round(kap.clientWidth));const H=Math.round(W*(W<340?1.2:W<600?0.98:0.74));const p=14;
- const X=x=>p+x*(W-2*p), Y=y=>p+y*(H-2*p), P=([x,y])=>`${X(x).toFixed(1)},${Y(y).toFixed(1)}`;
- const kiyi=[[-.05,1.05],[.05,1.0],[.30,.97],[.50,.88],[.64,.80],[.76,.62],[.86,.42],[.93,.20],[.98,.04],[1.05,-.05]];
- const yol=[[.05,.93],[.30,.89],[.48,.80],[.58,.71],[.68,.60],[.77,.45],[.84,.27],[.89,.10]];
  const c=YURT.kampus.find(k=>k.k===secim.uni);
- const yazi=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-family="Overpass, system-ui, sans-serif" font-size="18" font-weight="${o.w||600}" fill="${o.f||'#132B4F'}" text-anchor="${o.a||'start'}"${o.h?' stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke"':''}>${esc(t)}</text>`;
- let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${c?`Şema: Sahanlık'tan ${esc(c.tam)}, ${c.dk} dakika`:'Şema: Sahanlık ve yakın kampüsler'}"><defs>
-  <pattern id="su-d" width="22" height="12" patternUnits="userSpaceOnUse"><path d="M2 6h9" stroke="#8FA0B5" stroke-width="2"/></pattern>
-  <pattern id="park-d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#8FA0B5"/></pattern></defs>`;
- s+=`<rect width="${W}" height="${H}" fill="#fff"/>`;
- const kp=`M${kiyi.map(P).join(' L')} L${X(1.05)},${Y(1.05)} Z`;
- s+=`<path d="${kp}" fill="#D6E1EC"/><path d="${kp}" fill="url(#su-d)"/><path d="M${kiyi.map(P).join(' L')}" fill="none" stroke="#132B4F" stroke-width="2"/>`;
- s+=`<path d="M${yol.map(P).join(' L')}" fill="none" stroke="#C8D2DE" stroke-width="10" stroke-linejoin="round"/>`;
- const park=[[.47,.30],[.62,.27],[.70,.43],[.57,.49]];
- s+=`<path d="M${park.map(P).join(' L')} Z" fill="url(#park-d)" stroke="#8FA0B5" stroke-width="2"/>`;
- if(W>=520)s+=yazi(X(.585),Y(.39),"Yıldız Parkı",{a:'middle',w:600,f:'#3B4D66',h:1});
- s+=yazi(X(.90),Y(.82),"Boğaz",{a:'middle',w:800,h:1});
- if(c){c.bacak.forEach(([t,pt])=>{s+=`<polyline points="${pt.map(P).join(' ')}" fill="none" stroke="#132B4F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"${t==='otobus'?' stroke-dasharray="12 8"':''}/>`;});}
- YURT.kampus.forEach((k,i)=>{const sec=k===c,x=X(k.x),y=Y(k.y);
-  s+=`<rect x="${x-15}" y="${y-15}" width="30" height="30" fill="${sec?'#132B4F':'#fff'}" stroke="#132B4F" stroke-width="2"/>`+yazi(x,y+6,String(i+1),{a:'middle',w:700,f:sec?'#fff':'#132B4F'});});
- const kx=X(YURT.sahanlik[0]),ky=Y(YURT.sahanlik[1]);
- s+=`<rect id="sahanlik-halka" x="${kx-19}" y="${ky-19}" width="38" height="38" fill="none" stroke="#132B4F" stroke-width="2" style="transform-box:fill-box;transform-origin:center"/>`;
- s+=`<rect x="${kx-15}" y="${ky-15}" width="30" height="30" fill="#F5C518" stroke="#132B4F" stroke-width="3"/>`+yazi(kx,ky+6,"S",{a:'middle',w:800});
- // plakalar kampüs işaretlerinin de üstüne binmesin: işaretler engel listesinde (rakip kıyası 12-05: telefonda "4" Sahanlık plakasının altında kalıyordu)
- const kut=[...YURT.kampus.map(k=>[k.x,k.y]),YURT.sahanlik].map(([x,y])=>({x:X(x)-21,y:Y(y)-21,w:42,h:42}));
- const carpar=(bx,by,w,h)=>kut.some(b=>bx<b.x+b.w&&bx+w>b.x&&by<b.y+b.h&&by+h>b.y);
- const plaka=(x,y,satir,yon)=>{const w=Math.max(...satir.map(t=>metinGen(t,18,800)))+20,h=satir.length*24+12;
-  const sig=v=>Math.max(4,Math.min(W-w-4,v)),by0=Math.max(4,Math.min(H-h-4,y-h/2));
-  const yanlar=(yon==='sol'?[x-24-w,x+24]:[x+24,x-24-w]).map(sig);
-  let bx=yanlar[0],by=by0;const bul=()=>{for(const d of [0,.5,-.5,1,-1,1.5,-1.5,2,-2,3,-3])for(const v of [...yanlar,sig(x-w/2)]){const yy=Math.max(4,Math.min(H-h-4,by0+d*(h+8)));if(!carpar(v,yy,w,h))return [v,yy];}return null;};
-  const yer=bul();if(yer)[bx,by]=yer;
-  kut.push({x:bx,y:by,w,h});
-  return `<rect x="${bx}" y="${by}" width="${w}" height="${h}" fill="#fff" stroke="#132B4F" stroke-width="2"/>`+satir.map((t,i)=>yazi(bx+10,by+24+i*24,t,{w:i===0?800:600})).join('');};
- s+=plaka(kx,ky,["Sahanlık"],'sol');
- if(c){s+=plaka(X(c.x),Y(c.y),[c.ad,c.tur==='yuru'?`${c.dk} dk yürü`:`${c.dk} dk, otobüsle`],X(c.x)>W/2?'sol':'sag');
-  s+=`<circle id="yolcu" r="8" fill="#F5C518" stroke="#132B4F" stroke-width="3"/>`;}
- kap.innerHTML=s+`</svg>`;
- // sürekli hareket: K halkası (WAAPI) + yolcu noktası rota boyunca (rAF)
- if(!AZ){const h=$('#sahanlik-halka');h&&h.animate([{transform:'scale(1)',opacity:1},{transform:'scale(1.9)',opacity:0}],{duration:2200,iterations:Infinity,easing:'ease-out'});}
- cancelAnimationFrame(rotaDongu);
- if(c){const nok=c.bacak.flatMap(([,pt],i)=>(i?pt.slice(1):pt)).map(([x,y])=>[X(x),Y(y)]);const dot=$('#yolcu');
-  if(AZ){const [x,y]=nok[nok.length-1];dot.style.transform=`translate(${x}px,${y}px)`;}
-  else{const uz=[0];for(let i=1;i<nok.length;i++)uz.push(uz[i-1]+Math.hypot(nok[i][0]-nok[i-1][0],nok[i][1]-nok[i-1][1]));
-   const top=uz[uz.length-1],sure=Math.max(2200,top*9),t0=performance.now();
-   const adim=t=>{let f=((t-t0)%(sure+700))/sure;if(f>1)f=1;const d=f*top;let i=1;while(i<uz.length-1&&uz[i]<d)i++;
-    const r=(d-uz[i-1])/((uz[i]-uz[i-1])||1),x=nok[i-1][0]+(nok[i][0]-nok[i-1][0])*r,y=nok[i-1][1]+(nok[i][1]-nok[i-1][1])*r;
-    dot.style.transform=`translate(${x}px,${y}px)`;rotaDongu=requestAnimationFrame(adim);};rotaDongu=requestAnimationFrame(adim);}}
+ if(c&&!AZ){const b=$(`.levha[data-uni="${c.k}"]`);let gec=0;
+  b.querySelectorAll('.lv-cubuk i').forEach(e=>{const d=Math.max(260,parseFloat(e.style.width)*14);e.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:d,delay:gec,easing:'linear',fill:'backwards'});gec+=d;});
+}
  const r=$('#rota-sonuc');
- if(c)r.innerHTML=`<p class="dk">${c.dk}<small> dk</small></p><div><p><b>${esc(c.tam)}</b></p><p>${c.tur==='yuru'?'Yürüyerek. ':`${c.yuruDk} dk yürüme, sonra otobüs. `}${esc(c.tarif)}</p></div>`;
- else r.innerHTML=`<p class="dk" aria-hidden="true">?</p><div><p><b>Bir okul seç.</b></p><p>Sahanlık'tan o kampüse yol çizilir, süresi yazılır.</p></div>`;
+ if(c){r.innerHTML=`<p class="dk"><span id="dk-say">${c.dk}</span><small> dk</small></p><div><p><b>${esc(c.tam)}</b></p><p>${esc(c.tarif)}</p></div>`;
+  if(!AZ){const el=$('#dk-say'),t0=performance.now(),T=700;const ad=t=>{const f=Math.min(1,(t-t0)/T);el.textContent=Math.round(c.dk*f);if(f<1)requestAnimationFrame(ad);};requestAnimationFrame(ad);}}
+ else r.innerHTML=`<p class="dk" aria-hidden="true">?</p><div><p><b>Bir okul seç.</b></p><p>Yolun parça parça çizilir, süresi yazılır.</p></div>`;
 }
 
 /* ---------- KAT PLANI ---------- */
@@ -626,17 +633,8 @@ dugmeler($('#oda-sec3'),ODA_SIRA.map(k=>[k,O[k].ad]),'oda');
 const KAT={A:["tek","iki","iki","dort","banyo"],B:["tek","iki","iki","dort","merdiven"],boy:{banyo:3.4,merdiven:3.4},D:4.5,K:1.8};
 const boyu=t=>O[t]?O[t].boy:KAT.boy[t];
 // eşyalar yerel ölçüde: u = koridor boyunca (m), v = pencere duvarından derinlik (m)
-function esya(t,L){const r=[];
- const yatak=(u,v,cift)=>{r.push(['rect',u,v,.9,2,'#fff']);r.push(['rect',u+.1,v+.1,.7,.35,'#fff']);if(cift)r.push(['line',u,v,u+.9,v+2]);};
- const dolap=(u,v,w,h)=>{r.push(['rect',u,v,w,h,'#fff']);r.push(['line',u,v,u+w,v+h]);r.push(['line',u+w,v,u,v+h]);};
- const banyo=(u,v,w,h)=>{r.push(['rect',u,v,w,h,'#fff',2.5]);r.push(['rect',u+.1,v+.1,.7,.7,'#fff']);r.push(['line',u+.1,v+.1,u+.8,v+.8]);r.push(['circ',u+w-.35,v+h-.35,.2]);};
- if(t==='tek'){yatak(.1,.3);r.push(['rect',1.25,.1,1.2,.6,'#fff']);dolap(L-.7,1.4,.6,1.1);banyo(.1,2.9,1.5,1.5);}
- if(t==='iki'){yatak(.1,.9);yatak(L-1,.9);r.push(['rect',1.1,.1,.85,.6,'#fff']);r.push(['rect',2.05,.1,.85,.6,'#fff']);dolap(1.2,3.8,.6,.6);dolap(1.8,3.8,.6,.6);banyo(.1,3,1,1.4);}
- if(t==='dort'){yatak(.1,.6,1);yatak(L-1,.6,1);r.push(['rect',1.2,.1,2.8,.6,'#fff']);for(let i=0;i<4;i++)dolap(1.2+i*.6,3.8,.6,.6);}
- if(t==='banyo'){for(let i=0;i<3;i++){r.push(['rect',.1+i*1.05,.1,.95,.95,'#fff',2.5]);r.push(['line',.1+i*1.05,.1,1.05+i*1.05,1.05]);}for(let i=0;i<3;i++)r.push(['circ',.6+i*1.05,1.9,.22]);}
- if(t==='merdiven'){for(let i=0;i<=10;i++){r.push(['line',.3+i*.28,.3,.3+i*.28,2.0]);r.push(['line',.3+i*.28,2.3,.3+i*.28,4.0]);}r.push(['line',.3,2.15,3.1,2.15]);}
- if(O[t])r.push(['kapi',L-1.0,.85]);
- return r;}
+// kat planı: büyük etiketli oda blokları, eşya simgesi yok (Mahir 5198: simgeler telefonda küçüktü, "✓ 1 kişi" belirsizdi)
+const ALT={tek:"banyo odada",iki:"banyo odada",dort:"kat banyosu",banyo:"3 duş",merdiven:"kat çıkışı"};
 function planCiz(){
  const kap=$('#plan');const W=Math.max(200,Math.round(kap.clientWidth));const dikey=W<600;const p=12,ek=dikey?34:0;
  const L=KAT.A.reduce((t,x)=>t+boyu(x),0),Dk=KAT.D*2+KAT.K;
@@ -645,41 +643,31 @@ function planCiz(){
   if(!dikey)return yan==='A'?[p+U,p+Vv]:[p+U,p+Dk*sc-Vv];
   return yan==='A'?[p+Vv,p+ek+U]:[p+Dk*sc-Vv,p+ek+U];};
  const kut=(m,u,v,w,h)=>{const a=m(u,v),b=m(u+w,v+h);return [Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.abs(b[0]-a[0]),Math.abs(b[1]-a[1])];};
- const yazi=(x,y,t,a='middle')=>`<text x="${x}" y="${y}" font-family="Overpass, system-ui, sans-serif" font-size="18" font-weight="700" fill="#132B4F" text-anchor="${a}">${esc(t)}</text>`;
- let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${secim.oda?`Kat planı: ${O[secim.oda].ad} odalar taralı, bu katta ${O[secim.oda].perKat} tane`:'Kat planı: her katta 8 oda, kat banyosu ve merdiven'}"><defs><pattern id="tarama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#132B4F" stroke-width="2.5"/></pattern></defs><rect width="${W}" height="${H}" fill="#fff"/>`;
+ const yazi=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-family="Overpass, system-ui, sans-serif" font-size="${o.px||18}" font-weight="${o.w||700}" fill="${o.f||'#132B4F'}" text-anchor="${o.a||'middle'}"${o.r?` transform="rotate(-90 ${x} ${y})"`:''}>${esc(t)}</text>`;
+ const secAd=secim.oda?O[secim.oda].ad:'';
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${secim.oda?`Kat planı: ${secAd} odalar çizgili, bu katta ${O[secim.oda].perKat} tane`:'Kat planı: her katta 8 oda, kat banyosu ve merdiven'}"><defs><pattern id="tarama" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#132B4F" stroke-width="3"/></pattern></defs><rect width="${W}" height="${H}" fill="#fff"/>`;
  const kor=dikey?[p+KAT.D*sc,p+ek,KAT.K*sc,L*sc]:[p,p+KAT.D*sc,L*sc,KAT.K*sc];
  s+=`<rect x="${kor[0]}" y="${kor[1]}" width="${kor[2]}" height="${kor[3]}" fill="#EEF2F5"/>`;
+ {const cx=kor[0]+kor[2]/2,cy=kor[1]+kor[3]/2;s+=dikey?yazi(cx+6,cy,"KORİDOR",{px:16,w:700,f:'#2E3E55',r:1}):yazi(cx,cy+6,"KORİDOR",{px:16,w:700,f:'#2E3E55'});}
  const plakalar=[];
- ['A','B'].forEach(yan=>{let u0=0;KAT[yan].forEach(t=>{const Lb=boyu(t),m=harita(yan,u0);const [x,y,w,h]=kut(m,0,0,Lb,KAT.D);const sec=t===secim.oda;
-  if(sec)s+=`<rect class="tara" x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#tarama)" opacity=".38"/>`;
-  esya(t,Lb).forEach(e=>{
-   if(e[0]==='rect'){const [a,b,c,d]=kut(m,e[1],e[2],e[3],e[4]);s+=`<rect x="${a}" y="${b}" width="${c}" height="${d}" fill="${e[5]}" stroke="#132B4F" stroke-width="${e[6]||1.5}"/>`;}
-   if(e[0]==='line'){const a=m(e[1],e[2]),b=m(e[3],e[4]);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#132B4F" stroke-width="1.2"/>`;}
-   if(e[0]==='circ'){const a=m(e[1],e[2]);s+=`<circle cx="${a[0]}" cy="${a[1]}" r="${e[3]*sc}" fill="#fff" stroke="#132B4F" stroke-width="1.5"/>`;}
-   if(e[0]==='kapi'){const a=m(e[1],KAT.D),b=m(e[1]+e[2],KAT.D),c=m(e[1],KAT.D-e[2]);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="6"/><line x1="${a[0]}" y1="${a[1]}" x2="${c[0]}" y2="${c[1]}" stroke="#132B4F" stroke-width="1.5"/><path d="M${c[0]} ${c[1]} Q${b[0]+(c[0]-a[0])} ${b[1]+(c[1]-a[1])} ${b[0]} ${b[1]}" fill="none" stroke="#132B4F" stroke-width="1.2" stroke-dasharray="4 3"/>`;}
-  });
-  {const a=m(Lb*.25,0),b=m(Lb*.75,0);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="7"/><line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#132B4F" stroke-width="1.5"/>`;}
-  s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#132B4F" stroke-width="${sec?4:2.5}"/>`;
-  const etiket=O[t]?(sec?`✓ ${O[t].kisi} kişi`:`${O[t].kisi} kişi`):(t==='banyo'?'Banyo':'Merdiven');
-  const cm=m(Lb/2,O[t]?KAT.D*.5:KAT.D*.68);plakalar.push([cm[0],cm[1],etiket,sec]);
+ ['A','B'].forEach(yan=>{let u0=0;KAT[yan].forEach(t=>{const Lb=boyu(t),m=harita(yan,u0);const [x,y,w,h]=kut(m,0,0,Lb,KAT.D);const sec=t===secim.oda,oda=!!O[t];
+  if(sec)s+=`<rect class="tara" x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#tarama)" opacity=".3"/>`;
+  else if(!oda)s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#EEF2F5"/>`;
+  {const a=m(Lb*.2,0),b=m(Lb*.8,0);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="8"/><line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#132B4F" stroke-width="2"/>`;}
+  if(oda){const a=m(Lb-1.0,KAT.D),b=m(Lb-.2,KAT.D);s+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#fff" stroke-width="7"/>`;}
+  s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#132B4F" stroke-width="${sec?5:2.5}"/>`;
+  const bas=oda?O[t].ad:(t==='banyo'?'Banyo':'Merdiven');
+  plakalar.push([x+w/2,y+h/2,bas,sec?'SEÇTİĞİN':ALT[t],sec,Math.min(w,h)]);
   u0+=Lb;});});
- plakalar.forEach(([x,y,t,sec])=>{const w=metinGen(t,18,800)+16,h=30,bx=Math.max(2,Math.min(W-w-2,x-w/2));
-  s+=`<rect class="plaka" x="${bx}" y="${y-h/2}" width="${w}" height="${h}" fill="${sec?'#132B4F':'#fff'}" stroke="#132B4F" stroke-width="2"/><text x="${bx+w/2}" y="${y+6}" font-family="Overpass, system-ui, sans-serif" font-size="18" font-weight="800" fill="${sec?'#fff':'#132B4F'}" text-anchor="middle">${esc(t)}</text>`;});
+ plakalar.forEach(([x,y,a,b,sec,oy])=>{const enDar=(dikey?KAT.D:Math.min(...[...KAT.A].map(boyu)))*sc-8;const ham=Math.max(metinGen(a,19,800),metinGen(b,16,sec?800:600))+16;const k=Math.min(1,enDar/ham);const w=ham*k,h=52,bx=Math.max(2,Math.min(W-w-2,x-w/2));
+  s+=`<rect class="plaka" x="${bx}" y="${y-h/2}" width="${w}" height="${h}" fill="${sec?'#132B4F':'#fff'}" stroke="#132B4F" stroke-width="2"/>`+yazi(bx+w/2,y-3,a,{px:Math.round(19*k),w:800,f:sec?'#fff':'#132B4F'})+yazi(bx+w/2,y+18,b,{px:Math.round(16*k),w:sec?800:600,f:sec?'#fff':'#2E3E55'});});
  s+=`<rect x="${p}" y="${p+ek}" width="${dikey?Dk*sc:L*sc}" height="${dikey?L*sc:Dk*sc}" fill="none" stroke="#132B4F" stroke-width="5"/>`;
  if(dikey){const cx=kor[0]+kor[2]/2;s+=`<line x1="${kor[0]+4}" y1="${p+ek}" x2="${kor[0]+kor[2]-4}" y2="${p+ek}" stroke="#fff" stroke-width="7"/><line x1="${kor[0]+4}" y1="${p+ek+L*sc}" x2="${kor[0]+kor[2]-4}" y2="${p+ek+L*sc}" stroke="#fff" stroke-width="7"/>`+yazi(cx,p+20,"↑ Çıkış")+yazi(cx,H-p+2,"↓ Yangın çıkışı");}
- else{const cy=kor[1]+kor[3]/2;s+=`<line x1="${p}" y1="${kor[1]+4}" x2="${p}" y2="${kor[1]+kor[3]-4}" stroke="#fff" stroke-width="7"/><line x1="${p+L*sc}" y1="${kor[1]+4}" x2="${p+L*sc}" y2="${kor[1]+kor[3]-4}" stroke="#fff" stroke-width="7"/>`+yazi(p+10,cy+6,"← Çıkış",'start')+yazi(p+L*sc-10,cy+6,"Yangın çıkışı →",'end');}
+ else{const cy=kor[1]+kor[3]/2;s+=`<line x1="${p}" y1="${kor[1]+4}" x2="${p}" y2="${kor[1]+kor[3]-4}" stroke="#fff" stroke-width="7"/><line x1="${p+L*sc}" y1="${kor[1]+4}" x2="${p+L*sc}" y2="${kor[1]+kor[3]-4}" stroke="#fff" stroke-width="7"/>`;}
  kap.innerHTML=s+`</svg>`;
- if(!AZ&&secim.oda)$$('#plan .tara').forEach((e,i)=>e.animate([{opacity:0},{opacity:.38}],{duration:500,delay:i*90,easing:'ease-out',fill:'backwards'}));
+ if(!AZ&&secim.oda){$$('#plan .tara').forEach((e,i)=>e.animate([{opacity:0},{opacity:.3}],{duration:500,delay:i*90,easing:'ease-out',fill:'backwards'}));
+  $$('#plan .plaka').forEach(e=>{if(e.getAttribute('fill')==='#132B4F')e.animate([{transform:'scale(.6)'},{transform:'none'}],{duration:420,easing:'cubic-bezier(.3,1.5,.5,1)',transformBox:'fill-box'});});}
 }
-$('#plan-lejant').innerHTML=[
- ['Yatak','<rect x="3" y="2" width="14" height="20" fill="#fff" stroke="#132B4F" stroke-width="1.5"/><rect x="5" y="4" width="10" height="5" fill="#fff" stroke="#132B4F" stroke-width="1.5"/>'],
- ['Ranza','<rect x="3" y="2" width="14" height="20" fill="#fff" stroke="#132B4F" stroke-width="1.5"/><line x1="3" y1="2" x2="17" y2="22" stroke="#132B4F" stroke-width="1.2"/>'],
- ['Masa','<rect x="1" y="8" width="20" height="9" fill="#fff" stroke="#132B4F" stroke-width="1.5"/>'],
- ['Dolap','<rect x="3" y="4" width="16" height="16" fill="#fff" stroke="#132B4F" stroke-width="1.5"/><path d="M3 4 19 20M19 4 3 20" stroke="#132B4F" stroke-width="1.2"/>'],
- ['Duş','<rect x="3" y="4" width="16" height="16" fill="#fff" stroke="#132B4F" stroke-width="2.5"/><path d="M3 4 19 20" stroke="#132B4F" stroke-width="1.2"/>'],
- ['Pencere','<line x1="1" y1="8" x2="21" y2="8" stroke="#132B4F" stroke-width="2.5"/><line x1="1" y1="12" x2="21" y2="12" stroke="#132B4F" stroke-width="1.5"/><line x1="1" y1="16" x2="21" y2="16" stroke="#132B4F" stroke-width="2.5"/>'],
- ['Seçili oda','<rect x="2" y="2" width="20" height="20" fill="url(#lj-t)" stroke="#132B4F" stroke-width="3"/>']
-].map(([a,g])=>`<li><svg width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Plan işareti: ${a}">${a==='Seçili oda'?'<defs><pattern id="lj-t" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#132B4F" stroke-width="2"/></pattern></defs>':''}${g}</svg>${a}</li>`).join('');
 
 function odaKartCiz(){
  const k=secim.oda,c=$('#oda-kart');
@@ -704,7 +692,7 @@ function girisAylari(){const b=new Date();let y=b.getFullYear(),m=b.getMonth();i
   const kalan=mm>=8?(12-mm)+6:6-mm;r.push({v:`${yy}-${mm}`,ad:AYLAR[mm],yil:yy,ay:mm,kalan});}return r;}
 const AY_SEC=girisAylari();secim.ay=AY_SEC[0].v;
 dugmeler($('#aylar'),AY_SEC.map(a=>[a.v,`${a.ad} <small>${a.kalan} ay</small>`]),'ay');
-const ODEME={pesin:`Peşin <small>%${YURT.donem.pesinYuzde} indirim</small>`,aylik:"Her ay",taksit:`${YURT.donem.taksit} taksit`};
+const ODEME={pesin:`Peşin <small>%${YURT.donem.pesinYuzde} indirim</small>`,aylik:"Aylık öde",taksit:`${YURT.donem.taksit} taksit`};
 dugmeler($('#odemeler'),Object.entries(ODEME),'odeme');
 $('#kiyas tbody').innerHTML=ODA_SIRA.map(k=>`<tr><th scope="row">${O[k].ad}</th><td class="tl">${tl(O[k].aylik)}</td><td>${O[k].neden} ${O[k].m2} m².</td></tr>`).join('');
 $('#dahil').innerHTML=YURT.dahil.map(d=>`<li><span>${d}</span></li>`).join('');
@@ -719,7 +707,7 @@ function hesapKural(r){const D=YURT.donem;return `<p class="kural"><b>Kural:</b>
 function odemeTutar(){// ödeme düğmelerinde tutar (kör tur 12-05: 'düğmede tutar yok, sonuç aşağıda')
  $$('#odemeler [data-odeme]').forEach(btn=>{const od=btn.dataset.odeme;let s=btn.querySelector('.tutar');if(!s){s=document.createElement('small');s.className='tutar';btn.append(s);}
   if(!secim.oda){s.textContent='';return;}const r=hesap(secim.oda,secim.ay,od);
-  s.textContent=od==='pesin'?`tek sefer ${tl(r.odenecek)}`:od==='aylik'?`ayda ${tl(r.aylik)}`:`${YURT.donem.taksit} × ${tl(r.tk)}`;});}
+  s.textContent=od==='pesin'?`tek sefer ${tl(r.odenecek)}`:od==='aylik'?`${tl(r.aylik)}`:`${YURT.donem.taksit} × ${tl(r.tk)}`;});}
 function hesapCiz(){const h=$('#hesap'),D=YURT.donem;odemeTutar();
  if(!secim.oda){h.innerHTML=`<div class="hesap-bas"><b>Hesap</b><span>KDV dahil</span></div><p class="kural" style="border-top:0">Önce oda tipini seç. Aylık ücret, kalan ay, indirim, taksit ve depozito burada hesaplanır.</p>`+hesapKural();return;}
  const r=hesap(secim.oda,secim.ay,secim.odeme),o=O[secim.oda],son=AYLAR[(D.basAy+D.ay-1)%12];
@@ -775,31 +763,26 @@ const dk=hm=>{const [h,m]=hm.split(':').map(Number);return h*60+m;};
 const kay=hm=>{let v=dk(hm)/60-7;if(v<0)v+=24;return v;};           // 07:00 → 0
 const kaySon=hm=>{const v=kay(hm);return v===0?24:v;};
 function saatCiz(){
- const kap=$('#saat-cizim'),W=Math.max(200,Math.round(kap.clientWidth)),G=S[secim.gunTuru],dar=W<330,bir=22,ust=16,H=24*bir+ust*2;
- const cokDar=W<260,x0=dar?10:76,bw=cokDar?36:60,lw=bw/3,y=v=>ust+v*bir;
- const yazi=(x,yy,t,o={})=>`<text x="${x}" y="${yy}" font-family="${o.m?'Overpass, system-ui, sans-serif':'Overpass, system-ui, sans-serif'}" font-size="18" font-weight="${o.w||600}" fill="#132B4F" text-anchor="${o.a||'start'}">${esc(t)}</text>`;
- let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${G.ad}: kahvaltı ${G.kahvalti.join('–')}, ziyaret ${G.ziyaret.join('–')}, akşam yemeği ${G.aksam.join('–')}, sessiz saat ${G.sessiz[0]}'da başlar, son giriş ${G.sonGiris}"><defs>
-  <pattern id="d-yemek" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#132B4F"/></pattern>
-  <pattern id="d-sessiz" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#132B4F" stroke-width="2.5"/></pattern></defs><rect width="${W}" height="${H}" fill="#fff"/>`;
- for(let h=0;h<=24;h+=3){const yy=y(h);s+=`<line x1="${x0}" y1="${yy}" x2="${x0+bw}" y2="${yy}" stroke="#C8D2DE" stroke-width="1"/>`;if(!dar)s+=yazi(x0-10,yy+6,`${String((h+7)%24).padStart(2,'0')}:00`,{m:1,a:'end',w:500});}
- const parca=(lane,a,b,f)=>{const ya=y(kay(a)),yb=y(kaySon(b));return `<rect x="${x0+lane*lw}" y="${ya}" width="${lw}" height="${yb-ya}" fill="${f}" stroke="#132B4F" stroke-width="1.5"/>`;};
- s+=parca(0,...G.kahvalti,'url(#d-yemek)')+parca(0,...G.aksam,'url(#d-yemek)')+parca(1,...G.ziyaret,'#C8D2DE')+parca(2,...G.sessiz,'url(#d-sessiz)');
- s+=`<rect x="${x0}" y="${ust}" width="${bw}" height="${24*bir}" fill="none" stroke="#132B4F" stroke-width="2.5"/>`;
- const ys=y(kay(G.sonGiris));s+=`<line x1="${x0-6}" y1="${ys}" x2="${x0+bw+6}" y2="${ys}" stroke="#132B4F" stroke-width="5"/>`;
- const n=new Date(),nv=kay(`${n.getHours()}:${n.getMinutes()}`);s+=`<path d="M${x0+bw+2} ${y(nv)} l12 -8 v16 z" fill="#F5C518" stroke="#132B4F" stroke-width="2"/>`;
- const et=[[kay(G.kahvalti[0]),'Kahvaltı',G.kahvalti.join('–'),'yemek'],[kay(G.ziyaret[0]),'Ziyaret saati',G.ziyaret.join('–'),'ziyaret'],[kay(G.aksam[0]),'Akşam yemeği',G.aksam.join('–'),'yemek'],[kay(G.sessiz[0]),'Sessiz saat',`${G.sessiz[0]}–${G.sessiz[1]}`,'sessiz'],[kay(G.sonGiris),'Son giriş',G.sonGiris,'son']].sort((a,b)=>a[0]-b[0]);
- const lx=x0+bw+(dar?22:34);let son=-99;
- et.forEach(([v,ad,zaman,d])=>{const ly=Math.max(y(v)-6,son+54);son=ly;
-  const sw=d==='son'?`<rect x="${lx}" y="${ly+3}" width="18" height="18" fill="#fff"/><line x1="${lx}" y1="${ly+12}" x2="${lx+18}" y2="${ly+12}" stroke="#132B4F" stroke-width="5"/>`:`<rect x="${lx}" y="${ly+3}" width="18" height="18" fill="${d==='yemek'?'url(#d-yemek)':d==='sessiz'?'url(#d-sessiz)':'#C8D2DE'}" stroke="#132B4F" stroke-width="1.5"/>`;
-  s+=`<path d="M${x0+bw+(d==='son'?6:0)} ${y(v)} L${lx-6} ${ly+12}" stroke="#3B4D66" stroke-width="1.2" fill="none"/>`+sw+(cokDar?'':yazi(lx+26,ly+19,ad,{w:800})+yazi(lx+26,ly+42,zaman,{m:1,w:500}));});
- // çok dar ekranda (≤260 px) yazılar çizimin altında HTML listede: 18 px korunur, taşma olmaz
- kap.innerHTML=s+`</svg>`+(cokDar?`<ul class="lejant" style="padding:0 10px 10px;flex-direction:column">${et.map(([,ad,zaman])=>`<li><b>${ad}</b> ${zaman}</li>`).join('')}</ul>`:'');
+ const kap=$('#saat-cizim'),G=S[secim.gunTuru],yz=v=>(v/24*100).toFixed(2)+'%';
+ const n=new Date(),nv=kay(`${n.getHours()}:${n.getMinutes()}`);
+ const saatYaz0=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`;
+ const sat=[['Kahvaltı',G.kahvalti,''],['Ziyaret saati',G.ziyaret,''],['Akşam yemeği',G.aksam,''],['Sessiz saat',G.sessiz,'sessiz']];
+ const yer=v=>v>.78?'translateX(-100%)':v<.22?'none':'translateX(-50%)';
+ const sv=kay(G.sonGiris)/24,nv1=nv/24;
+ const eksen=[['07:00',0,'bas'],['13:00',6,''],['19:00',12,''],['01:00',18,''],['07:00',24,'son']];
+ kap.innerHTML=`<div class="gc"><div class="gc-et gson" style="left:calc(14px + (100% - 28px)*${sv.toFixed(4)});transform:${yer(sv)}">Son giriş ${G.sonGiris}</div>
+  <div class="gc-alan">
+   ${sat.map(([ad,[a,b],t])=>`<div class="gc-sat"><p><b>${ad}</b> ${a}–${b}</p><div class="gc-iz"><i class="${t}" style="left:${yz(kay(a))};width:${yz(kaySon(b)-kay(a))}"></i><span class="gc-c gson" style="left:${yz(kay(G.sonGiris))}"></span><span class="gc-c gsimdi" style="left:${yz(nv)}"><b></b></span>${eksen.slice(1,-1).map(([,v])=>`<span class="gc-ince" style="left:${yz(v)}"></span>`).join('')}</div></div>`).join('')}
+   <div class="gc-eksen">${eksen.map(([t,v,k])=>`<span class="${k}" style="left:${yz(v)}">${t}</span>`).join('')}</div>
+   <div class="gc-et gsimdi" style="left:${yz(nv)};transform:${yer(nv1)}">Şu an ${saatYaz0}</div>
+  </div><div class="gc-pay"></div></div>`;
+ if(!AZ)$$('#saat-cizim .gc-iz i').forEach((e,i)=>e.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:420,delay:i*110,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}));
  const nd=n.getHours()*60+n.getMinutes(),ara=([a,b])=>{const A=dk(a),B=dk(b);return A<=B?nd>=A&&nd<B:nd>=A||nd<B;};
  const saatYaz=`${String(n.getHours()).padStart(2,'0')}:${String(n.getMinutes()).padStart(2,'0')}`,gunAd=n.toLocaleDateString('tr-TR',{weekday:'long'});
  const durum=[];if(ara(G.kahvalti))durum.push(`kahvaltı ${G.kahvalti[1]}'a kadar`);if(ara(G.aksam))durum.push(`akşam yemeği ${G.aksam[1]}'a kadar`);
  durum.push(ara(G.ziyaret)?`ziyaret saati açık, ${G.ziyaret[1]}'e kadar`:`ziyaret saati kapalı, ${G.ziyaret[0]}'da açılır`);if(ara(G.sessiz))durum.push('sessiz saat');
  saatTablo();
- $('#simdi').innerHTML=`<b>ŞU AN ${saatYaz}, ${gunAd.toLocaleUpperCase('tr-TR')}</b>${G.ad} saatlerine göre ${durum.join('; ')}. Çubuktaki sarı üçgen şu anı gösterir.`;
+ $('#simdi').innerHTML=`<b>ŞU AN ${saatYaz}, ${gunAd.toLocaleUpperCase('tr-TR')}</b>${G.ad} saatlerine göre ${durum.join('; ')}. Çubuklarda yuvarlak başlı ince çizgi şu anı, kalın düz çizgi son girişi gösterir.`;
 }
 function saatTablo(){const sat=[['Kahvaltı',g=>g.kahvalti.join('–')],['Akşam yemeği',g=>g.aksam.join('–')],['Ziyaret',g=>g.ziyaret.join('–')],['Sessiz saat',g=>g.sessiz.join('–')],['Son giriş',g=>g.sonGiris]];
  $('#saat-tablo').innerHTML=`<thead><tr><th scope="col"></th>${Object.entries(S).map(([k,g])=>`<th scope="col"><span${k===secim.gunTuru?' class="isaretli"':''}>${g.ad}</span></th>`).join('')}</tr></thead><tbody>${sat.map(([a,f])=>`<tr><th scope="row">${a}</th>${Object.entries(S).map(([k,g])=>`<td class="tl"${k===secim.gunTuru?' style="font-weight:800"':''}>${f(g)}</td>`).join('')}</tr>`).join('')}</tbody>`;}
@@ -843,7 +826,7 @@ $('#sss-liste').innerHTML=[
 ].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 /* ---------- TEK SEÇİM DURUMU ---------- */
-function hepsi(){basili('uni',secim.uni);basili('oda',secim.oda);basili('ay',secim.ay);basili('odeme',secim.odeme);basili('gunturu',secim.gunTuru);$('#uni').value=secim.uni;}
+function hepsi(){basili('uni',secim.uni);basili('oda',secim.oda);if(!secim.odaSecildi)$$('#oda-sec3 [data-oda]').forEach(b=>b.setAttribute('aria-pressed','false'));basili('ay',secim.ay);basili('odeme',secim.odeme);basili('gunturu',secim.gunTuru);$('#uni').value=secim.uni;}
 document.addEventListener('click',e=>{const b=e.target.closest('.sec');if(!b)return;const d=b.dataset;
  if(d.uni!==undefined){secim.uni=d.uni;rotaCiz();kartCiz(false);}
  if(d.oda!==undefined){secim.oda=d.oda;secim.odaSecildi=true;planCiz();odaKartCiz();hesapCiz();kartCiz(false);}
