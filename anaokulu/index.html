@@ -290,7 +290,7 @@ p{margin:0 0 14px;text-wrap:pretty}
 .uyum-satir .hafta{font-weight:800;color:var(--kiremit-yazi)}
 .uyum-satir h3{margin:2px 0 0}
 .serit{position:relative;height:46px;border:2px solid var(--murekkep);border-radius:10px;background:#fff;overflow:hidden}
-.uyum-saat{margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}.uyum-saat b{font:800 30px/1.1 var(--bas,inherit);font-variant-numeric:tabular-nums;letter-spacing:-.01em}.uyum-saat span{font-size:18px;font-weight:700;color:var(--murekkep)}
+.uyum-saat{margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}.uyum-saat b{font:800 30px/1.1 var(--govde);font-variant-numeric:tabular-nums;letter-spacing:-.01em}.uyum-saat span{font-size:18px;font-weight:700;color:var(--murekkep)}
 .serit-et{position:absolute;top:0;bottom:0;display:flex;align-items:center;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 10px;color:var(--murekkep)}
 .serit-et.ic{color:#fff}
 .uyum-anahtar{margin:4px 0 0;font-size:18px;color:var(--murekkep-2);font-weight:500}.uyum-anahtar b{color:var(--murekkep)}
@@ -416,6 +416,9 @@ p{margin:0 0 14px;text-wrap:pretty}
 .k-ters{fill:#fff}
 .rota{list-style:none;margin:0 0 26px;padding:0;display:grid;counter-reset:r}
 .rota li{position:relative;padding:0 0 20px 58px}
+/* saat ve numaralar düz rakamla (Young Serif eski tarz rakamı "09" → "o9" okunuyordu, kör tur3) */
+.rota li b,.kroki text,.uk-sat p{font-family:var(--govde)!important;font-variant-numeric:lining-nums tabular-nums}
+.defter::after{display:none}
 .rota .rota-ik{position:absolute;left:0;top:0;width:44px;height:44px;padding:9px;border:2px solid var(--murdum);border-radius:12px;background:var(--kagit,#fffdf8);color:var(--murdum);box-sizing:border-box}
 .rota li:not(:last-child)::after{content:"";position:absolute;left:21px;top:50px;bottom:6px;width:0;border-left:3px solid var(--murdum)}
 .rota b{display:block;font:400 22px/1.25 var(--bas)}
